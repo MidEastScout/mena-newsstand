@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:16:59.809793+00:00",
+  "updated": "2026-12-05T18:19:51.121437+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -167,16 +167,16 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-05T18:14:48.788202+00:00"
+      "headlines_updated": "2026-12-05T18:17:59.542487+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 7,
+        "dropped_stale": 5,
         "dropped_no_english": 34,
         "title_translated": 1,
-        "title_native": 84,
+        "title_native": 86,
         "in": 126,
-        "kept": 85
+        "kept": 87
       },
       "translator": {
         "configured": true,
@@ -198,18 +198,8 @@
           "reason": "stale (older than 48h)"
         },
         {
-          "source": "The New Arab",
-          "title": "Six Israeli MPs quit Bennett's party, pursue talks with Eisenkot",
-          "reason": "stale (older than 48h)"
-        },
-        {
           "source": "Syria Direct",
           "title": "Italy’s ambassador: Rebuilding Syria means more than lifting sanctions",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "Arab News",
-          "title": "Syrian officers killed in accident during joint naval exercise in Saudi Arabia",
           "reason": "stale (older than 48h)"
         },
         {
@@ -395,7 +385,7 @@
       ]
     },
     "relevance": {
-      "in": 85,
+      "in": 87,
       "kept": 54,
       "dropped": [
         {
@@ -449,6 +439,13 @@
         },
         {
           "source": "The New Arab",
+          "title": "After propping up dictator Assad, Iran demands Syria repay debts",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "The New Arab",
           "title": "France detains pro-Palestinian Swedish academic Andreas Malm",
           "sec": 0,
           "off": 0,
@@ -484,13 +481,6 @@
         },
         {
           "source": "Jordan Times",
-          "title": "Jordan Times Interview: The Kingdom University of Health Sciences",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "Jordan Times",
           "title": "Jordan braces for new low-pressure system, with temperatures plunging on Tuesday",
           "sec": 0,
           "off": 0,
@@ -501,6 +491,13 @@
           "title": "Plane drops leaflets over Cuba urging freedom from communist rule",
           "sec": 0,
           "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Jordan Times",
+          "title": "Bitcoin tumbles nearly 14% as encryption alert dents sentiment",
+          "sec": 0,
+          "off": 1,
           "reason": "no security/geopolitics signal"
         },
         {
@@ -539,8 +536,8 @@
           "reason": "no security/geopolitics signal"
         },
         {
-          "source": "WAFA News",
-          "title": "Israeli colonists vandalize power distribution substation near Tubas",
+          "source": "SANA",
+          "title": "OIC offers condolences to Syria over martyrdom 0f officers in KSA training accident",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -558,6 +555,13 @@
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Arab News",
+          "title": "Child in Gaza drowns in rainwater as second storm in a month floods tents",
+          "sec": 0,
+          "off": 0,
+          "reason": "disaster/accident with no conflict dimension"
         },
         {
           "source": "Daily Sabah",
@@ -619,15 +623,16 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 29,
+      "clusters": 30,
       "sizes": [
-        8,
+        7,
         6,
         5,
         4,
         4,
         3,
         2,
+        1,
         1,
         1,
         1,
@@ -679,7 +684,7 @@
             "levant",
             "turkish"
           ],
-          "members": 8,
+          "members": 7,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -705,13 +710,13 @@
               },
               {
                 "source": "SANA",
-                "title": "Yemen expresses solidarity with Syria after officers martyred in Saudi Arabia tr",
+                "title": "Syria holds funerals for army officers martyred during training in Saudi Arabia",
                 "rejected_by": "loaded/partisan wording"
               },
               {
-                "source": "SANA",
-                "title": "Syria holds funerals for army officers martyred during training in Saudi Arabia",
-                "rejected_by": "loaded/partisan wording"
+                "source": "Arab News",
+                "title": "Syria buries four army officers killed in Saudi training accident as allies offe",
+                "rejected_by": "older than the story's newest wave"
               }
             ]
           }
@@ -1028,6 +1033,24 @@
         },
         {
           "selected_rank": null,
+          "headline": "Israeli forces detain nurse in Anata north of occupied Jerusalem",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-05T14:34+00:00"
+          },
+          "outlet_names": [
+            "WAFA News"
+          ],
+          "camps": [
+            "levant"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "Palestinian woman dies of brain hemorrhage following Israeli forces' raid on home in Salfit",
           "rank_key": {
             "outlets": 1,
@@ -1171,25 +1194,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "selected_rank": null,
-          "headline": "Saudi-led coalition downed missile headed for Riyadh",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-05T02:07+00:00"
-          },
-          "outlet_names": [
-            "Gulf News"
-          ],
-          "camps": [
-            "gulf"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "note": "10 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "11 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1207,7 +1212,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-05T18:17:02.888722+00:00",
+    "last_success": "2026-12-05T18:19:52.044326+00:00",
     "last_failure": null
   },
   "ok": true
