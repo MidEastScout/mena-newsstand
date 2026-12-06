@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:53:06.999339+00:00",
+  "updated": "2026-12-06T05:24:43.529285+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-06T04:51:13.152781+00:00"
+      "headlines_updated": "2026-12-06T05:22:26.772209+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 10,
+        "dropped_stale": 9,
         "dropped_no_english": 35,
-        "title_native": 81,
+        "title_native": 82,
         "in": 126,
-        "kept": 81
+        "kept": 82
       },
       "translator": {
         "configured": true,
@@ -199,11 +199,6 @@
         {
           "source": "The New Arab",
           "title": "Houthis say Saudi, Syrian officers killed in new wave of attacks",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "The New Arab",
-          "title": "Lebanese president slams Hezbollah street protests",
           "reason": "stale (older than 48h)"
         },
         {
@@ -248,17 +243,17 @@
         },
         {
           "source": "Kan 11",
+          "title": "נתניהו וכ\"ץ בהודעה: יעד התקיפה בעזה הוא ראש הזרוע הצבאית של חמאס ברצועה נאפז סביח",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Kan 11",
           "title": "רוכב אופנוע בן 29 נהרג בתאונה עם משאית על כביש 1 סמוך למעלה אדומים",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
           "source": "Kan 11",
           "title": "צה\"ל ושב\"כ תקפו מחבל בכיר בחמאס ברצועת עזה",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Kan 11",
-          "title": "שלושה תושבי מזרח ירושלים נעצרו בחשד לרצח בכפר הפלסטיני סוואחרה שבאזור",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -414,19 +409,12 @@
       ]
     },
     "relevance": {
-      "in": 81,
-      "kept": 52,
+      "in": 82,
+      "kept": 54,
       "dropped": [
         {
-          "source": "Al Jazeera",
-          "title": "5 , Who is Mike Waltz, Donald Trump’s new White House press secretary?",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
           "source": "Middle East Eye",
-          "title": "Syria's Sharaa says Israel walked away from deals 'at the last moment'",
+          "title": "Exclusive: Macron overruled French foreign ministry to drop objection to Lana Nusseibeh",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -624,18 +612,19 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 26,
+      "clusters": 27,
       "sizes": [
-        9,
+        10,
+        5,
         4,
         4,
-        4,
-        3,
         3,
         3,
         2,
         2,
         2,
+        2,
+        1,
         1,
         1,
         1,
@@ -684,7 +673,7 @@
             "levant",
             "turkish"
           ],
-          "members": 9,
+          "members": 10,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -723,6 +712,52 @@
         },
         {
           "selected_rank": 2,
+          "headline": "Militants seize 30 hostages in deadly Pakistan mine attack",
+          "rank_key": {
+            "outlets": 4,
+            "camps": 4,
+            "newest": "2026-12-05T12:05+00:00"
+          },
+          "outlet_names": [
+            "Arab News",
+            "Egypt Independent",
+            "TRT World",
+            "The New Arab"
+          ],
+          "camps": [
+            "gulf",
+            "panarab",
+            "levant",
+            "turkish"
+          ],
+          "members": 5,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "The New Arab",
+            "title": "Militants seize 30 hostages in deadly Pakistan mine attack",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Arab News",
+                "title": "Militants attack Barrick gold mine in southwest Pakistan, take foreign hostages",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "Arab News",
+                "title": "Militants seize 30 hostages including Australians in Pakistan mine attack",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 3,
           "headline": "Saudi-led coalition launches decisive military response against Houthis",
           "rank_key": {
             "outlets": 4,
@@ -763,7 +798,7 @@
           }
         },
         {
-          "selected_rank": 3,
+          "selected_rank": 4,
           "headline": "US military executes former army major Nidal Hasan by firing squad",
           "rank_key": {
             "outlets": 4,
@@ -796,14 +831,14 @@
             "passed_over": [
               {
                 "source": "Al Jazeera",
-                "title": "4 , US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+                "title": "3 , US Army executes Fort Hood gunman Nidal Hasan by firing squad",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
           }
         },
         {
-          "selected_rank": 4,
+          "selected_rank": 5,
           "headline": "Israeli forces injure 9 Palestinians, arrest 2 brothers in occupied West Bank raids",
           "rank_key": {
             "outlets": 3,
@@ -843,56 +878,17 @@
           }
         },
         {
-          "selected_rank": 5,
-          "headline": "Pakistan PM says freeing hostages is 'top priority' after mine attack",
-          "rank_key": {
-            "outlets": 3,
-            "camps": 3,
-            "newest": "2026-12-05T09:58+00:00"
-          },
-          "outlet_names": [
-            "Arab News",
-            "Egypt Independent",
-            "TRT World"
-          ],
-          "camps": [
-            "gulf",
-            "levant",
-            "turkish"
-          ],
-          "members": 4,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "TRT World",
-            "title": "Pakistan PM says freeing hostages is 'top priority' after mine attack",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "Arab News",
-                "title": "Militants seize 30 hostages including Australians in Pakistan mine attack",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
-        },
-        {
           "selected_rank": null,
-          "headline": "Hezbollah chief warns of danger of West-backed ‘Greater Israel’ project",
+          "headline": "Iran, Saudi Arabia FMs meet in Doha for mutual talks (+VIDEO)",
           "rank_key": {
             "outlets": 3,
             "camps": 2,
-            "newest": "2026-12-05T14:48+00:00"
+            "newest": "2026-12-05T16:28+00:00"
           },
           "outlet_names": [
             "Al Jazeera",
             "IRNA",
-            "Iran International"
+            "Mehr News"
           ],
           "camps": [
             "panarab",
@@ -902,24 +898,19 @@
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "IRNA",
-            "title": "Hezbollah chief warns of danger of West-backed ‘Greater Israel’ project",
+            "source": "Mehr News",
+            "title": "Iran, Saudi Arabia FMs meet in Doha for mutual talks (+VIDEO)",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (hezbollah)",
+              "names 1 of the story's dominant entities (qatar)",
               "state/partisan outlet (last resort)",
               "outlet's own English headline"
             ],
             "passed_over": [
               {
                 "source": "Al Jazeera",
-                "title": "1 , Iran says five oil tankers on fire in Hormuz; Hezbollah protests in Beirut",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "Iran International",
-                "title": "INSIGHT Hezbollah's street protests test Lebanon's drive to end Iran's grip",
+                "title": "1 , Saudi, Iran and 4 regional powers meet in Doha, back intensified diplomacy",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -1035,36 +1026,36 @@
         },
         {
           "selected_rank": null,
-          "headline": "Iran, Saudi Arabia FMs meet in Doha for mutual talks (+VIDEO)",
+          "headline": "Hezbollah chief warns of danger of West-backed ‘Greater Israel’ project",
           "rank_key": {
             "outlets": 2,
             "camps": 1,
-            "newest": "2026-12-05T16:28+00:00"
+            "newest": "2026-12-05T14:48+00:00"
           },
           "outlet_names": [
             "IRNA",
-            "Mehr News"
+            "Iran International"
           ],
           "camps": [
             "iranian"
           ],
-          "members": 3,
+          "members": 2,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Mehr News",
-            "title": "Iran, Saudi Arabia FMs meet in Doha for mutual talks (+VIDEO)",
+            "source": "IRNA",
+            "title": "Hezbollah chief warns of danger of West-backed ‘Greater Israel’ project",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (qatar)",
+              "names 1 of the story's dominant entities (hezbollah)",
               "state/partisan outlet (last resort)",
               "outlet's own English headline"
             ],
             "passed_over": [
               {
-                "source": "Mehr News",
-                "title": "Iran FM Araghchi arrives in Qatar to take part in Doha Forum",
+                "source": "Iran International",
+                "title": "INSIGHT Hezbollah's street protests test Lebanon's drive to end Iran's grip",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -1234,7 +1225,25 @@
         },
         {
           "selected_rank": null,
-          "headline": "3 , New Yorkers march to honour Chinese chef killed in subway attack",
+          "headline": "5 , Eight killed including three foreigners: Can Pakistan protect its mines?",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": null
+          },
+          "outlet_names": [
+            "Al Jazeera"
+          ],
+          "camps": [
+            "panarab"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
+          "headline": "4 , New Yorkers march to honour Chinese chef killed in subway attack",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
@@ -1269,25 +1278,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "selected_rank": null,
-          "headline": "1 Tens of thousands rally in Baghdad as Iraq turns on Iran-backed militias",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": null
-          },
-          "outlet_names": [
-            "Iran International"
-          ],
-          "camps": [
-            "iranian"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "note": "4 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "5 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1305,7 +1296,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-06T04:53:10.146255+00:00",
+    "last_success": "2026-12-06T05:24:46.075269+00:00",
     "last_failure": null
   },
   "ok": true
