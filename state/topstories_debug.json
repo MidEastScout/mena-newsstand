@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:18:48.240541+00:00",
+  "updated": "2026-12-08T05:50:57.390962+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -127,13 +127,13 @@
         "Arab News": {
           "headlines": 5,
           "lang": "en",
-          "stale": false,
+          "stale": true,
           "error": null
         },
         "Gulf News": {
           "headlines": 5,
           "lang": "en",
-          "stale": true,
+          "stale": false,
           "error": null
         },
         "Al-Masirah": {
@@ -157,7 +157,7 @@
         "Hürriyet Daily News": {
           "headlines": 5,
           "lang": "en",
-          "stale": false,
+          "stale": true,
           "error": null
         },
         "TRT World": {
@@ -167,25 +167,35 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-08T05:16:25.643327+00:00"
+      "headlines_updated": "2026-12-08T05:48:23.803551+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 9,
-        "dropped_no_english": 35,
-        "title_native": 82,
+        "dropped_stale": 10,
+        "dropped_no_english": 33,
+        "title_native": 83,
         "in": 126,
-        "kept": 82
+        "kept": 83
       },
       "translator": {
         "configured": true,
         "region": "uaenorth",
-        "requested": 34,
+        "requested": 32,
         "translated": 0,
         "cached": 702,
         "error": "HTTP 401: {\"error\":{\"code\":401001,\"message\":\"The request is not authorized because credentials are missing or invalid.\"}}"
       },
       "dropped": [
+        {
+          "source": "N12",
+          "title": "בדירת מסתור: צה\"ל תקף את ראש הזרוע הצבאית של חמאס בעזה",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "Channel 13",
+          "title": "בפעם החמישית מתחילת המלחמה: חוסל ראש הזרוע הצבאית של חמאס",
+          "reason": "stale (older than 48h)"
+        },
         {
           "source": "Middle East Eye",
           "title": "US military executes former army major Nidal Hasan by firing squad",
@@ -218,17 +228,12 @@
         },
         {
           "source": "Gulf News",
-          "title": "Saudi-led coalition launches decisive military response against Houthis",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "Gulf News",
           "title": "Former US Army major Nidal Hasan executed for 2009 Fort Hood mass shooting",
           "reason": "stale (older than 48h)"
         },
         {
           "source": "Gulf News",
-          "title": "US-Iran war: F-16 pilot rescued near Strait of Hormuz – what we know so far",
+          "title": "Saudi-led coalition launches decisive military response against Houthis",
           "reason": "stale (older than 48h)"
         },
         {
@@ -258,6 +263,11 @@
         },
         {
           "source": "N12",
+          "title": "מהמחבלים הוותיקים שנותרו, והיה מקורב גם לג'עברי: זה ראש הזרוע הצבאית של חמאס שהותקף",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "N12",
           "title": "\"בגלל דבר פעוט\": פרטים חדשים על מותו הטרגי של המסעדן הישראלי בבריטניה",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
@@ -269,16 +279,6 @@
         {
           "source": "N12",
           "title": "סערה סביב טיסות ארקיע: על אף הלחץ הכבד – באיסלנד מבהירים כי לא יבטלו את הפטור מוויזה לישראלים",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "N12",
-          "title": "בלגיה: רוצחת החליפה בגדים עם בתה בת ה-15",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "N12",
-          "title": "מבנים הושמדו מהיסוד: עשרות פצועים ונזק כבד בסופת טורנדו עוצמתית בארה\"ב",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -302,13 +302,13 @@
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
-          "source": "Channel 13",
-          "title": "\"היתרון הכי טוב במשחק\": עדן פלח מוצא את פסלון החסינות",
+          "source": "Al Mayadeen",
+          "title": "المشهد الداخلي الإسرائيلي في اليوم التالي لبنيامين نتنياهو",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
           "source": "Al Mayadeen",
-          "title": "المشهد الداخلي الإسرائيلي في اليوم التالي لبنيامين نتنياهو",
+          "title": "تقرير: الجيش الأميركي استعدّ لتنفيذ عملية ضد إيران قبل إلغائها.. لا يوجد استراتيجية",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -324,11 +324,6 @@
         {
           "source": "Al Mayadeen",
           "title": "فانس: المخاطر على القوات الأميركية لا تبرّر حالياً عمليات قتالية كبرى ضد إيران",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Al Mayadeen",
-          "title": "إعلام أميركي: التحقيقات تكشف عن احتمال إسقاط مقاتلة \"إف-16\" قرب هرمز بنيران صديقة",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -409,8 +404,8 @@
       ]
     },
     "relevance": {
-      "in": 82,
-      "kept": 47,
+      "in": 83,
+      "kept": 46,
       "dropped": [
         {
           "source": "Al Jazeera",
@@ -457,13 +452,6 @@
         {
           "source": "The New Arab",
           "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "The New Arab",
-          "title": "UN appeals for $37b to tackle humanitarian crises in Middle East",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -595,6 +583,13 @@
           "reason": "no security/geopolitics signal"
         },
         {
+          "source": "Anadolu Agency",
+          "title": "Trump says 'good chance' Cuban government could fall",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
           "source": "Daily Sabah",
           "title": "Why does European far-right's compass point to Israel?",
           "sec": 0,
@@ -656,23 +651,35 @@
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "TRT World",
+          "title": "Türkiye's Fidan discusses bilateral ties, regional security with Iraqi leadership",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "TRT World",
+          "title": "Türkiye aims to complete new chip production infrastructure by 2027, minister says",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
         }
       ]
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 31,
+      "clusters": 29,
       "sizes": [
-        8,
+        6,
+        4,
         3,
         3,
         3,
         2,
         2,
         2,
-        1,
-        1,
-        1,
         1,
         1,
         1,
@@ -703,15 +710,14 @@
       "candidates": [
         {
           "selected_rank": 1,
-          "headline": "Palestinian woman dies, 4 injured as storm-damaged wall collapses on Gaza tent",
+          "headline": "Israeli airstrike kills two Palestinians in Gaza’s Sheikh Radwan neighborhood",
           "rank_key": {
-            "outlets": 6,
+            "outlets": 5,
             "camps": 4,
-            "newest": "2026-12-08T00:11+00:00"
+            "newest": "2026-12-07T08:54+00:00"
           },
           "outlet_names": [
             "Al Arabiya",
-            "Anadolu Agency",
             "Arab News",
             "SANA",
             "TRT World",
@@ -723,17 +729,17 @@
             "levant",
             "turkish"
           ],
-          "members": 8,
+          "members": 6,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Anadolu Agency",
-            "title": "Palestinian woman dies, 4 injured as storm-damaged wall collapses on Gaza tent",
+            "source": "SANA",
+            "title": "Israeli airstrike kills two Palestinians in Gaza’s Sheikh Radwan neighborhood",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
               "names 1 of the story's dominant entities (gaza)",
-              "mainstream outlet phrasing",
+              "neutral-by-default outlet",
               "outlet's own English headline"
             ],
             "passed_over": [
@@ -748,13 +754,13 @@
                 "rejected_by": "older than the story's newest wave"
               },
               {
-                "source": "SANA",
-                "title": "Israeli airstrike kills two Palestinians in Gaza’s Sheikh Radwan neighborhood",
+                "source": "Arab News",
+                "title": "Israeli airstrike kills Hamas’ military chief in Gaza, Israel and Hamas say",
                 "rejected_by": "older than the story's newest wave"
               },
               {
-                "source": "Arab News",
-                "title": "Israeli airstrike kills Hamas’ military chief in Gaza, Israel and Hamas say",
+                "source": "TRT World",
+                "title": "Israeli airstrike on Gaza home kills 2 Palestinians, wounds several others",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -762,74 +768,6 @@
         },
         {
           "selected_rank": 2,
-          "headline": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-          "rank_key": {
-            "outlets": 3,
-            "camps": 3,
-            "newest": "2026-12-06T23:17+00:00"
-          },
-          "outlet_names": [
-            "Al Arabiya",
-            "Arab News",
-            "TRT World"
-          ],
-          "camps": [
-            "gulf",
-            "panarab",
-            "turkish"
-          ],
-          "members": 3,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Al Arabiya",
-            "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (hormuz)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": []
-          }
-        },
-        {
-          "selected_rank": 3,
-          "headline": "Lebanon’s Aoun warns against escalation after pro-Hezbollah protests",
-          "rank_key": {
-            "outlets": 3,
-            "camps": 3,
-            "newest": "2026-12-06T09:06+00:00"
-          },
-          "outlet_names": [
-            "Al Arabiya",
-            "Arab News",
-            "TRT World"
-          ],
-          "camps": [
-            "gulf",
-            "panarab",
-            "turkish"
-          ],
-          "members": 3,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Al Arabiya",
-            "title": "Lebanon’s Aoun warns against escalation after pro-Hezbollah protests",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (hezbollah)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": []
-          }
-        },
-        {
-          "selected_rank": 4,
           "headline": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
           "rank_key": {
             "outlets": 3,
@@ -862,12 +800,50 @@
           }
         },
         {
-          "selected_rank": 5,
-          "headline": "Houthi militia attacks power plant in southwestern Saudi Arabia, coalition says",
+          "selected_rank": 3,
+          "headline": "Israeli forces detain ex-detainee in Jaba' south of Jenin",
           "rank_key": {
             "outlets": 2,
             "camps": 2,
-            "newest": "2026-12-07T11:14+00:00"
+            "newest": "2026-12-08T01:10+00:00"
+          },
+          "outlet_names": [
+            "Al Arabiya",
+            "WAFA News"
+          ],
+          "camps": [
+            "panarab",
+            "levant"
+          ],
+          "members": 3,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "WAFA News",
+            "title": "Israeli forces detain ex-detainee in Jaba' south of Jenin",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (westbank)",
+              "neutral-by-default outlet",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Al Arabiya",
+                "title": "Trump administration to use millions from TikTok settlement for triumphal arch",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 4,
+          "headline": "Tankers on fire in Hormuz, Saudi coalition strikes Yemen",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2026-12-07T19:38+00:00"
           },
           "outlet_names": [
             "SANA",
@@ -877,17 +853,17 @@
             "panarab",
             "levant"
           ],
-          "members": 2,
+          "members": 3,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "SANA",
-            "title": "Houthi militia attacks power plant in southwestern Saudi Arabia, coalition says",
+            "source": "The New Arab",
+            "title": "Tankers on fire in Hormuz, Saudi coalition strikes Yemen",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
               "names 1 of the story's dominant entities (yemen)",
-              "neutral-by-default outlet",
+              "mainstream outlet phrasing",
               "outlet's own English headline"
             ],
             "passed_over": [
@@ -895,8 +871,93 @@
                 "source": "The New Arab",
                 "title": "Houthis strike Saudi skyscraper, Red Sea power plant",
                 "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "SANA",
+                "title": "Houthi militia attacks power plant in southwestern Saudi Arabia, coalition says",
+                "rejected_by": "older than the story's newest wave"
               }
             ]
+          }
+        },
+        {
+          "selected_rank": 5,
+          "headline": "Lebanon government stands firm as Hezbollah supporters block roads, 115 soldiers injured",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2026-12-07T12:01+00:00"
+          },
+          "outlet_names": [
+            "Arab News",
+            "L'Orient Today"
+          ],
+          "camps": [
+            "gulf",
+            "levant"
+          ],
+          "members": 4,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Arab News",
+            "title": "Lebanon government stands firm as Hezbollah supporters block roads, 115 soldiers injured",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (hezbollah)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "L'Orient Today",
+                "title": "LIVE Ring Bridge: Security forces fire tear gas in response to firecrackers; hea",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "EDITORIAL Between the state and Hezbollah, there is no third way",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "Arab News",
+                "title": "Lebanon’s Aoun warns against escalation after pro-Hezbollah protests",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": null,
+          "headline": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2026-12-06T21:37+00:00"
+          },
+          "outlet_names": [
+            "Al Arabiya",
+            "Arab News"
+          ],
+          "camps": [
+            "gulf",
+            "panarab"
+          ],
+          "members": 2,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Al Arabiya",
+            "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (hormuz)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": []
           }
         },
         {
@@ -938,6 +999,24 @@
         },
         {
           "selected_rank": null,
+          "headline": "NASA unveils first images from Roman Space Telescope, revealing 300 million stars in a single shot",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-08T03:32+00:00"
+          },
+          "outlet_names": [
+            "Gulf News"
+          ],
+          "camps": [
+            "gulf"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "Hegseth drafts order to halt US aid to Ukraine, pull troops from Europe if government shuts down: Re",
           "rank_key": {
             "outlets": 1,
@@ -967,24 +1046,6 @@
           ],
           "camps": [
             "turkish"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "Israeli forces detain ex-detainee in Jaba' south of Jenin",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-08T01:10+00:00"
-          },
-          "outlet_names": [
-            "WAFA News"
-          ],
-          "camps": [
-            "levant"
           ],
           "members": 1,
           "qualified": false,
@@ -1153,7 +1214,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "13 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "10 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1171,7 +1232,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-08T05:18:52.232083+00:00",
+    "last_success": "2026-12-08T05:51:08.679864+00:00",
     "last_failure": null
   },
   "ok": true
