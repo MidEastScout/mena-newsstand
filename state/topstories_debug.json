@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:11:29.578245+00:00",
+  "updated": "2026-12-10T23:42:48.652025+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -73,7 +73,7 @@
         "Jordan Times": {
           "headlines": 5,
           "lang": "en",
-          "stale": false,
+          "stale": true,
           "error": null
         },
         "L'Orient Today": {
@@ -167,21 +167,21 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-10T23:09:18.656116+00:00"
+      "headlines_updated": "2026-12-10T23:40:52.340096+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 7,
+        "dropped_stale": 8,
         "dropped_no_english": 34,
         "title_translated": 1,
-        "title_native": 84,
+        "title_native": 83,
         "in": 126,
-        "kept": 85
+        "kept": 84
       },
       "translator": {
         "configured": true,
         "region": "uaenorth",
-        "requested": 34,
+        "requested": 33,
         "translated": 0,
         "cached": 702,
         "error": "HTTP 401: {\"error\":{\"code\":401001,\"message\":\"The request is not authorized because credentials are missing or invalid.\"}}"
@@ -205,6 +205,11 @@
         {
           "source": "Arab News",
           "title": "Netanyahu calls for anti-Eisenkot protest outside Israeli parliament Wednesday",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "Arab News",
+          "title": "Trump’s sharp-tongued defender Steven Cheung to leave White House",
           "reason": "stale (older than 48h)"
         },
         {
@@ -239,12 +244,12 @@
         },
         {
           "source": "Kan 11",
-          "title": "שר החוץ יאיר לפיד שוחח עם מזכיר המדינה האמריקני מרקו רוביו, השניים סיכמו להיפגש בקרוב",
+          "title": "הממשלה אישרה בישיבתה הראשונה את הרכב הקבינט המדיני ביטחוני",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
           "source": "Kan 11",
-          "title": "הזמר והיוצר דון מקלין (\"אמריקן פאי\") הלך לעולמו בגיל 81",
+          "title": "שר החוץ יאיר לפיד שוחח עם מזכיר המדינה האמריקני מרקו רוביו, השניים סיכמו להיפגש בקרוב",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -299,22 +304,22 @@
         },
         {
           "source": "Al Mayadeen",
+          "title": "\"أم صلال\".. ماذا حقّقت قطر في مجلس الأمن وكيف ردّت إيران على الاتهام؟",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Al Mayadeen",
+          "title": "\"كنيست\" الاحتلال الإسرائيلي يمنح الثقة لحكومة آيزنكوت",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Al Mayadeen",
           "title": "\"كنيست\" الاحتلال الإسرائيلي يمنح الثقة لحكومة آيزنكوت",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
           "source": "Al Mayadeen",
           "title": "سلام لأهل جنوب لبنان والضاحية: أنتم أهل الأرض وشركاء أصيلون في تقرير مصير البلاد",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Al Mayadeen",
-          "title": "\"تسنيم\" تكذب الأنباء الإسرائيلية: لا صحة لإطلاق إيران مسيّرة باتجاه الأراضي المحتلة",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Al Mayadeen",
-          "title": "القوات المسلحة اليمنية: استهداف معسكر اللواء 11 في جيزان وسقوط قتلى وجرحى سعوديين",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -395,8 +400,8 @@
       ]
     },
     "relevance": {
-      "in": 85,
-      "kept": 42,
+      "in": 84,
+      "kept": 41,
       "dropped": [
         {
           "source": "Channel 13",
@@ -414,7 +419,7 @@
         },
         {
           "source": "Al Jazeera",
-          "title": "4 , Concerns as India replaces colonial-era laws with new criminal codes",
+          "title": "5 , Mapping which countries recognise Palestine in 2024",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -595,13 +600,6 @@
           "reason": "no security/geopolitics signal"
         },
         {
-          "source": "Arab News",
-          "title": "Trump’s sharp-tongued defender Steven Cheung to leave White House",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
           "source": "Gulf News",
           "title": "Nvidia CEO Jensen Huang agrees to $1 annual salary, forfeits $189 million in stock awards",
           "sec": 0,
@@ -611,6 +609,13 @@
         {
           "source": "Gulf News",
           "title": "UK prosecutors charge Andrew Tate with sexual acts with underage girl",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Anadolu Agency",
+          "title": "Canada congratulates Gadi Eisenkot on becoming Israel's new prime minister",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -703,17 +708,18 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 27,
+      "clusters": 28,
       "sizes": [
-        5,
         3,
         3,
         3,
+        3,
         2,
         2,
         2,
         2,
         2,
+        1,
         1,
         1,
         1,
@@ -939,7 +945,7 @@
             "gulf",
             "levant"
           ],
-          "members": 5,
+          "members": 3,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -956,16 +962,6 @@
               {
                 "source": "L'Orient Today",
                 "title": "LIVE Aoun welcomes Salam’s address and urges against 'shaking civil peace'; Hezb",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "L'Orient Today",
-                "title": "FOCUS Israel waits to see how Beirut responds to Hezbollah mobilization",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "L'Orient Today",
-                "title": "FOCUS As it faces Hezbollah, are divisions emerging at the state’s highest level",
                 "rejected_by": "older than the story's newest wave"
               },
               {
@@ -1077,29 +1073,11 @@
             "passed_over": [
               {
                 "source": "Al Jazeera",
-                "title": "5 , Iran war updates: Tehran says US strengthening military presence in region",
+                "title": "4 , Iran war updates: Tehran says US strengthening military presence in region",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
           }
-        },
-        {
-          "selected_rank": null,
-          "headline": "US congressman congratulates Gadi Eisenkot on forming new Israeli government",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-10T22:44+00:00"
-          },
-          "outlet_names": [
-            "Anadolu Agency"
-          ],
-          "camps": [
-            "turkish"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
         },
         {
           "selected_rank": null,
@@ -1300,7 +1278,25 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "6 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "selected_rank": null,
+          "headline": "Israel's Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-09T15:53+00:00"
+          },
+          "outlet_names": [
+            "Gulf News"
+          ],
+          "camps": [
+            "gulf"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "note": "7 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1318,7 +1314,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-10T23:11:30.988114+00:00",
+    "last_success": "2026-12-10T23:42:48.835699+00:00",
     "last_failure": null
   },
   "ok": true
