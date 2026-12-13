@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:23:46.097716+00:00",
+  "updated": "2026-12-13T04:55:22.820254+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-13T04:21:43.936029+00:00"
+      "headlines_updated": "2026-12-13T04:53:12.541061+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 20,
+        "dropped_stale": 19,
         "dropped_no_english": 35,
-        "title_native": 71,
+        "title_native": 72,
         "in": 126,
-        "kept": 71
+        "kept": 72
       },
       "translator": {
         "configured": true,
@@ -186,11 +186,6 @@
         "error": "HTTP 401: {\"error\":{\"code\":401001,\"message\":\"The request is not authorized because credentials are missing or invalid.\"}}"
       },
       "dropped": [
-        {
-          "source": "Middle East Eye",
-          "title": "Israel's Eisenkot enters prime minister's office",
-          "reason": "stale (older than 48h)"
-        },
         {
           "source": "Middle East Eye",
           "title": "Israeli parliament approves Gadi Eisenkot's new government, ending Netanyahu's premiership",
@@ -373,17 +368,17 @@
         },
         {
           "source": "Al Mayadeen",
+          "title": "حرس الثورة: تعرض ناقلتي نفط مخالفتين لانفجار إثر اصطدامهما بألغام بحرية في مضيق هرمز",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Al Mayadeen",
+          "title": "أوروبا، رجل العالم المريض",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Al Mayadeen",
           "title": "قبيل تسليم السلطة اليوم.. نتنياهو يدعو لتظاهرات ضد حكومة آيزنكوت غداً",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Al Mayadeen",
-          "title": "\"فورين بوليسي\": الولايات المتحدة عالقة في الشرق الأوسط إلى أجل غير مسمّى",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Al Mayadeen",
-          "title": "بقائي: سلاح المقاومة في لبنان يتعلق بالمقاومة.. ونحن لا نتدخل في هذا الأمر",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -443,6 +438,11 @@
         },
         {
           "source": "Falastin al-Youm",
+          "title": "الحرس الثوري الإيراني: انفجارات وحرائق في ناقلتي نفط بعد اصطدامهما بألغام بحرية في مضيق هرمز",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Falastin al-Youm",
           "title": "د. الهندي: إسرائيل متعطشة للدماء ولا فرق بين حكوماتها",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
@@ -455,28 +455,16 @@
           "source": "Falastin al-Youm",
           "title": "حماس: منطق الاشتراطات من أبرز معضلات الحوار الو",
           "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Falastin al-Youm",
-          "title": "شهيد متأثرًا بإصابته في استهداف قرب مفترق الطيران",
-          "reason": "no English text obtainable (title/translation/snippet)"
         }
       ]
     },
     "relevance": {
-      "in": 71,
-      "kept": 42,
+      "in": 72,
+      "kept": 45,
       "dropped": [
         {
           "source": "Al Jazeera",
           "title": "2 , Tehran hits back after US taunts Iran over energy shortages and blackouts",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "5 , Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -554,13 +542,6 @@
         {
           "source": "L'Orient Today",
           "title": "LEBANON Máni, a new private club at Beirut Waterfront",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "L'Orient Today",
-          "title": "COMMENTARY Salam’s speech: A democrat speaking to the deaf",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -674,14 +655,16 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 34,
+      "clusters": 36,
       "sizes": [
+        4,
         3,
-        3,
         2,
         2,
         2,
         2,
+        1,
+        1,
         1,
         1,
         1,
@@ -767,7 +750,7 @@
             "levant",
             "turkish"
           ],
-          "members": 3,
+          "members": 4,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -784,6 +767,11 @@
               {
                 "source": "L'Orient Today",
                 "title": "FOCUS In Lebanon, digital intimidation is gaining dangerous ground",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "WRAP UP Evening recap: 12th day of Hezbollah mobilization in Lebanon; Joseph Aou",
                 "rejected_by": "older than the story's newest wave"
               },
               {
@@ -1024,6 +1012,24 @@
         },
         {
           "selected_rank": null,
+          "headline": "'Family could hear his screams': Israeli forces kill Palestinian groom hours after engagement",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-12T15:25+00:00"
+          },
+          "outlet_names": [
+            "Middle East Eye"
+          ],
+          "camps": [
+            "panarab"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "Erdogan and Saudi crown prince discuss regional tensions after Houthi militia attacks",
           "rank_key": {
             "outlets": 1,
@@ -1131,25 +1137,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "selected_rank": null,
-          "headline": "Erdoğan to meet Trump on sidelines of Miami G20 summit",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-12T11:11+00:00"
-          },
-          "outlet_names": [
-            "Daily Sabah"
-          ],
-          "camps": [
-            "turkish"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "note": "16 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "18 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1167,7 +1155,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-13T04:23:46.349397+00:00",
+    "last_success": "2026-12-13T04:55:23.009051+00:00",
     "last_failure": null
   },
   "ok": true
