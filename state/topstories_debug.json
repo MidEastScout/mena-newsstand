@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T00:35:59.479228+00:00",
+  "updated": "2026-12-15T01:07:16.394454+00:00",
   "stages": {
     "fetch": {
       "items": 127,
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-15T00:33:59.360831+00:00"
+      "headlines_updated": "2026-12-15T01:05:21.835726+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 6,
+        "dropped_stale": 7,
         "dropped_no_english": 34,
-        "title_native": 87,
+        "title_native": 86,
         "in": 127,
-        "kept": 87
+        "kept": 86
       },
       "translator": {
         "configured": true,
@@ -194,6 +194,11 @@
         {
           "source": "The New Arab",
           "title": "Baby delivered in critical condition after Israeli strike",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "The New Arab",
+          "title": "Houthis say 55 killed in prison strike in Yemen",
           "reason": "stale (older than 48h)"
         },
         {
@@ -313,11 +318,6 @@
         },
         {
           "source": "Al-Akhbar",
-          "title": "ترامب يستبعد زيلينسكي من «قمة الـ20» | روسيا - أوكرانيا: توافق على هدنات موسمية",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Al-Akhbar",
           "title": "لجنة تحقيق رسمية في «السابع من أكتوبر» | نتنياهو يطلق معركته: عائدون إلى السلطة",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
@@ -334,6 +334,11 @@
         {
           "source": "Al-Akhbar",
           "title": "مورينيو يحطم رقم غوارديولا التاريخي بالدوري الإسباني",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Al-Akhbar",
+          "title": "فضل الله: التحرّكات ستتوسّع إذا لم تستجب السلطة للمطالب... وعقارب الساعة لن تعود إلى الوراء",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -389,8 +394,8 @@
       ]
     },
     "relevance": {
-      "in": 87,
-      "kept": 60,
+      "in": 86,
+      "kept": 59,
       "dropped": [
         {
           "source": "Al Jazeera",
@@ -408,14 +413,7 @@
         },
         {
           "source": "The New Arab",
-          "title": "Dutch police remove pro-Palestine university protesters",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "The New Arab",
-          "title": "Palestinian student faces six months without trial",
+          "title": "“We didn’t come here to beg”: Developing states hit back at EU",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -464,7 +462,14 @@
         },
         {
           "source": "Jordan Times",
-          "title": "New Israel FM reaches out to world, vows to address Palestinian suffering",
+          "title": "Xi says China is 'not the source' of issues facing Europe — state media",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Jordan Times",
+          "title": "Crown Prince attends launch of AI readiness workshop",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -585,18 +590,16 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 38,
+      "clusters": 36,
       "sizes": [
         10,
         6,
         3,
         3,
+        3,
         2,
         2,
         2,
-        2,
-        1,
-        1,
         1,
         1,
         1,
@@ -670,7 +673,7 @@
             "passed_over": [
               {
                 "source": "Al Jazeera",
-                "title": "2 , Iran war updates: Tehran says eight tankers strike mines in Hormuz Strait",
+                "title": "3 , Iran war updates: Tehran says eight tankers strike mines in Hormuz Strait",
                 "rejected_by": "older than the story's newest wave"
               },
               {
@@ -825,6 +828,44 @@
         },
         {
           "selected_rank": 5,
+          "headline": "Beirut blast probe advances as judge summons 30, including former PM",
+          "rank_key": {
+            "outlets": 3,
+            "camps": 2,
+            "newest": "2026-12-14T12:13+00:00"
+          },
+          "outlet_names": [
+            "Arab News",
+            "Gulf News",
+            "L'Orient Today"
+          ],
+          "camps": [
+            "gulf",
+            "levant"
+          ],
+          "members": 3,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Gulf News",
+            "title": "Beirut blast probe advances as judge summons 30, including former PM",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "L'Orient Today",
+                "title": "INVESTIGATION Judge Bitar summons 27 defendants in Aug. 4 blast probe",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": null,
           "headline": "Türkiye wants 'a large number' of F-35 jets, sides are 'negotiating': Trump",
           "rank_key": {
             "outlets": 2,
@@ -882,72 +923,6 @@
               "outlet's own English headline"
             ],
             "passed_over": []
-          }
-        },
-        {
-          "selected_rank": null,
-          "headline": "Beirut blast probe advances as judge summons 30, including former PM",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 1,
-            "newest": "2026-12-14T12:13+00:00"
-          },
-          "outlet_names": [
-            "Arab News",
-            "Gulf News"
-          ],
-          "camps": [
-            "gulf"
-          ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Gulf News",
-            "title": "Beirut blast probe advances as judge summons 30, including former PM",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": []
-          }
-        },
-        {
-          "selected_rank": null,
-          "headline": "LIVE 9 arrested over fireworks fired at security forces; Hezbollah MP warns that ‘confrontation is e",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 1,
-            "newest": "2026-12-13T13:56+00:00"
-          },
-          "outlet_names": [
-            "L'Orient Today",
-            "SANA"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "L'Orient Today",
-            "title": "LIVE 9 arrested over fireworks fired at security forces; Hezbollah MP warns that ‘confrontation is escalating’ | LIVE",
-            "title_source": "native",
-            "why": [
-              "names 1 of the story's dominant entities (hezbollah)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "SANA",
-                "title": "ISIS member blows himself up in Aleppo raid, Syrian security force member is mar",
-                "rejected_by": "loaded/partisan wording"
-              }
-            ]
           }
         },
         {
@@ -1096,24 +1071,6 @@
         },
         {
           "selected_rank": null,
-          "headline": "India coal mine explosion kills two, traps dozens",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-14T19:12+00:00"
-          },
-          "outlet_names": [
-            "Jordan Times"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
           "headline": "Erdogan joins world leaders as G20 summit kicks off in Florida",
           "rank_key": {
             "outlets": 1,
@@ -1167,7 +1124,25 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "18 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "selected_rank": null,
+          "headline": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-14T13:48+00:00"
+          },
+          "outlet_names": [
+            "Egypt Independent"
+          ],
+          "camps": [
+            "levant"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "note": "17 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1185,7 +1160,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-15T00:36:01.518838+00:00",
+    "last_success": "2026-12-15T01:07:24.167314+00:00",
     "last_failure": null
   },
   "ok": true
