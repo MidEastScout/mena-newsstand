@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T05:23:49.373268+00:00",
+  "updated": "2026-12-15T05:55:51.989519+00:00",
   "stages": {
     "fetch": {
       "items": 127,
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-15T05:21:28.174419+00:00"
+      "headlines_updated": "2026-12-15T05:53:36.143983+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 8,
+        "dropped_stale": 9,
         "dropped_no_english": 35,
-        "title_native": 84,
+        "title_native": 83,
         "in": 127,
-        "kept": 84
+        "kept": 83
       },
       "translator": {
         "configured": true,
@@ -186,6 +186,11 @@
         "error": "HTTP 401: {\"error\":{\"code\":401001,\"message\":\"The request is not authorized because credentials are missing or invalid.\"}}"
       },
       "dropped": [
+        {
+          "source": "Middle East Eye",
+          "title": "Israeli defence minister restores detention without trial for West Bank settlers",
+          "reason": "stale (older than 48h)"
+        },
         {
           "source": "The New Arab",
           "title": "Trump tying Saudi nuclear deal to Israel normalisation: report",
@@ -404,8 +409,8 @@
       ]
     },
     "relevance": {
-      "in": 84,
-      "kept": 53,
+      "in": 83,
+      "kept": 52,
       "dropped": [
         {
           "source": "Al Jazeera",
@@ -424,13 +429,6 @@
         {
           "source": "The New Arab",
           "title": "Trump's G20 to feature Putin on Zoom, dinner with Xi",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "The New Arab",
-          "title": "Horrific fire on Egypt’s Ring Road",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -619,6 +617,13 @@
         },
         {
           "source": "TRT World",
+          "title": "Europe's competitiveness would weaken without Türkiye: President Erdogan",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "TRT World",
           "title": "Canada, India conclude landmark free trade deal covering over 95 percent of bilateral trade",
           "sec": 0,
           "off": 0,
@@ -628,7 +633,7 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 32,
+      "clusters": 31,
       "sizes": [
         9,
         8,
@@ -637,7 +642,6 @@
         2,
         2,
         2,
-        1,
         1,
         1,
         1,
@@ -671,11 +675,11 @@
       "candidates": [
         {
           "selected_rank": 1,
-          "headline": "Two more tankers explode after hitting naval mines in Hormuz",
+          "headline": "Two tankers hit sea mines in Strait of Hormuz: IRGC Navy",
           "rank_key": {
             "outlets": 6,
             "camps": 3,
-            "newest": "2026-12-14T20:43+00:00"
+            "newest": "2026-12-15T05:32+00:00"
           },
           "outlet_names": [
             "Al Arabiya",
@@ -694,8 +698,8 @@
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Mehr News",
-            "title": "Two more tankers explode after hitting naval mines in Hormuz",
+            "source": "IRNA",
+            "title": "Two tankers hit sea mines in Strait of Hormuz: IRGC Navy",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
@@ -706,12 +710,12 @@
             "passed_over": [
               {
                 "source": "Al Arabiya",
-                "title": "Iran says three tankers struck mines, caught fire in Strait of Hormuz",
+                "title": "US denies any ships hit after Iran claims mines hit five tankers in Strait of Ho",
                 "rejected_by": "older than the story's newest wave"
               },
               {
                 "source": "Al Arabiya",
-                "title": "US denies any ships hit after Iran claims mines hit five tankers in Strait of Ho",
+                "title": "Iran says three tankers struck mines, caught fire in Strait of Hormuz",
                 "rejected_by": "older than the story's newest wave"
               },
               {
@@ -721,7 +725,7 @@
               },
               {
                 "source": "IRNA",
-                "title": "Another offending tanker catches fire in Strait of Hormuz: Iranian Navy",
+                "title": "Fifth violating tanker catches fire in Strait of Hormuz: Iranian Navy",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -984,6 +988,24 @@
         },
         {
           "selected_rank": null,
+          "headline": "Israeli settlers set fire to West Bank church",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-14T23:14+00:00"
+          },
+          "outlet_names": [
+            "The New Arab"
+          ],
+          "camps": [
+            "panarab"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "Elon Musk's election loss may not be China's gain",
           "rank_key": {
             "outlets": 1,
@@ -1127,25 +1149,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "selected_rank": null,
-          "headline": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-14T13:48+00:00"
-          },
-          "outlet_names": [
-            "Egypt Independent"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "note": "14 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "13 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1163,7 +1167,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-15T05:23:53.192638+00:00",
+    "last_success": "2026-12-15T05:55:57.020957+00:00",
     "last_failure": null
   },
   "ok": true
