@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:14:04.941883+00:00",
+  "updated": "2026-12-16T21:45:43.203810+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -167,20 +167,21 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-16T21:11:55.621881+00:00"
+      "headlines_updated": "2026-12-16T21:43:36.118715+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 13,
-        "dropped_no_english": 35,
-        "title_native": 78,
+        "dropped_stale": 14,
+        "dropped_no_english": 34,
+        "title_translated": 1,
+        "title_native": 77,
         "in": 126,
         "kept": 78
       },
       "translator": {
         "configured": true,
         "region": "uaenorth",
-        "requested": 34,
+        "requested": 33,
         "translated": 0,
         "cached": 702,
         "error": "HTTP 401: {\"error\":{\"code\":401001,\"message\":\"The request is not authorized because credentials are missing or invalid.\"}}"
@@ -189,6 +190,11 @@
         {
           "source": "Middle East Eye",
           "title": "Israel foreign minister rules out Palestinian state as settlement expansion continues",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian",
           "reason": "stale (older than 48h)"
         },
         {
@@ -228,12 +234,12 @@
         },
         {
           "source": "Arab News",
-          "title": "Kuwait calls Iranian drone attack ‘dangerous escalation’",
+          "title": "Pro-Hezbollah protesters block roads near Lebanon’s Central Bank as rallies expand",
           "reason": "stale (older than 48h)"
         },
         {
           "source": "Arab News",
-          "title": "Pro-Hezbollah protesters block roads near Lebanon’s Central Bank as rallies expand",
+          "title": "Kuwait calls Iranian drone attack ‘dangerous escalation’",
           "reason": "stale (older than 48h)"
         },
         {
@@ -314,11 +320,6 @@
         {
           "source": "Channel 13",
           "title": "מחאות אלימות בצפון: נערים חסמו אוטובוס ותקפו נהג, 10 נעצרו",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Channel 13",
-          "title": "יעקב אשר על הסיכוי שהפטור יעבור: \"גם למשפטנים יש פוזיציה\"",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -430,8 +431,15 @@
     },
     "relevance": {
       "in": 78,
-      "kept": 45,
+      "kept": 44,
       "dropped": [
+        {
+          "source": "Channel 13",
+          "title": "News 13 | News - All the news and updates from Israel and around the world",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
         {
           "source": "Al Jazeera",
           "title": "2 , Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
@@ -483,14 +491,7 @@
         },
         {
           "source": "Iran International",
-          "title": "5 Khamenei’s refusal of clerical rank raises questions over religious funds",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "Jordan Times",
-          "title": "Morocco appoints first ever ambassador to Israel",
+          "title": "5 Many Iranians tighten their belts but won't give up Yalda",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -504,6 +505,13 @@
         },
         {
           "source": "Jordan Times",
+          "title": "Gov’t advances infrastructure, economic and digital reforms in November — report",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Jordan Times",
           "title": "Industrial production rises 1.21% in 10 months — official figures",
           "sec": 0,
           "off": 0,
@@ -511,7 +519,7 @@
         },
         {
           "source": "Jordan Times",
-          "title": "Crown Prince briefed on government efforts to improve public services",
+          "title": "Thailand bids grand farewell to late Queen Mother Sirikit",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -608,6 +616,13 @@
           "reason": "no security/geopolitics signal"
         },
         {
+          "source": "Anadolu Agency",
+          "title": "US lawmakers urge Trump to sign second Epstein files transparency bill before deadline",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
           "source": "Daily Sabah",
           "title": "Türkiye's new defense footprint in Asia-Pacific",
           "sec": 0,
@@ -617,13 +632,6 @@
         {
           "source": "Daily Sabah",
           "title": "Skip another progressive: Chicago needs someone like Mamdani",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "Daily Sabah",
-          "title": "Muslim teen Maryam Nasim becomes Australia's youngest-ever lawmaker",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -675,7 +683,7 @@
         3,
         2,
         2,
-        2,
+        1,
         1,
         1,
         1,
@@ -708,6 +716,47 @@
       "candidates": [
         {
           "selected_rank": 1,
+          "headline": "Türkiye condemns Israel's unlawful attack on UN post in Syria",
+          "rank_key": {
+            "outlets": 4,
+            "camps": 3,
+            "newest": "2026-12-16T21:29+00:00"
+          },
+          "outlet_names": [
+            "Al Arabiya",
+            "Anadolu Agency",
+            "Daily Sabah",
+            "WAFA News"
+          ],
+          "camps": [
+            "panarab",
+            "levant",
+            "turkish"
+          ],
+          "members": 5,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Daily Sabah",
+            "title": "Türkiye condemns Israel's unlawful attack on UN post in Syria",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (syria)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Al Arabiya",
+                "title": "Israeli military says it inadvertently struck UN facility in southern Syria",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 2,
           "headline": "Iran says 4 oil tankers hit by explosions, catch fire near Strait of Hormuz",
           "rank_key": {
             "outlets": 4,
@@ -760,40 +809,6 @@
                 "rejected_by": "older than the story's newest wave"
               }
             ]
-          }
-        },
-        {
-          "selected_rank": 2,
-          "headline": "Türkiye condemns Israeli attack on UN peacekeepers in southern Syria",
-          "rank_key": {
-            "outlets": 3,
-            "camps": 3,
-            "newest": "2026-12-16T20:50+00:00"
-          },
-          "outlet_names": [
-            "Al Arabiya",
-            "Anadolu Agency",
-            "WAFA News"
-          ],
-          "camps": [
-            "panarab",
-            "levant",
-            "turkish"
-          ],
-          "members": 5,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Anadolu Agency",
-            "title": "Türkiye condemns Israeli attack on UN peacekeepers in southern Syria",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (syria)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": []
           }
         },
         {
@@ -953,40 +968,21 @@
         },
         {
           "selected_rank": null,
-          "headline": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation",
+          "headline": "UN Security Council deadlocked over Guterres successor after 11 polls",
           "rank_key": {
-            "outlets": 2,
+            "outlets": 1,
             "camps": 1,
-            "newest": "2026-12-14T21:38+00:00"
+            "newest": "2026-12-16T21:04+00:00"
           },
           "outlet_names": [
-            "Al Jazeera",
-            "Middle East Eye"
+            "Daily Sabah"
           ],
           "camps": [
-            "panarab"
+            "turkish"
           ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Middle East Eye",
-            "title": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (yemen)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "Al Jazeera",
-                "title": "1 , Tanker hit, sinks off Djibouti; Houthis strike Saudi power plant",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
         },
         {
           "selected_rank": null,
@@ -1044,24 +1040,6 @@
         },
         {
           "selected_rank": null,
-          "headline": "Google to let schools disable AI in search after FTC settlement",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-16T18:07+00:00"
-          },
-          "outlet_names": [
-            "Daily Sabah"
-          ],
-          "camps": [
-            "turkish"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
           "headline": "'Mother of all deals': EU, India formally sign landmark trade deal after two decades of talks",
           "rank_key": {
             "outlets": 1,
@@ -1073,6 +1051,24 @@
           ],
           "camps": [
             "turkish"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
+          "headline": "Jordan condemns deadly attack in Pakistan’s Balochistan",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-16T16:24+00:00"
+          },
+          "outlet_names": [
+            "Jordan Times"
+          ],
+          "camps": [
+            "levant"
           ],
           "members": 1,
           "qualified": false,
@@ -1170,24 +1166,6 @@
         },
         {
           "selected_rank": null,
-          "headline": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-16T11:23+00:00"
-          },
-          "outlet_names": [
-            "Jordan Times"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
           "headline": "Trump meets, shakes hands with President Sisi after conclusion of G20 Summit in Miami",
           "rank_key": {
             "outlets": 1,
@@ -1205,7 +1183,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "11 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "12 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1223,7 +1201,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-16T21:14:07.703079+00:00",
+    "last_success": "2026-12-16T21:45:46.015957+00:00",
     "last_failure": null
   },
   "ok": true
