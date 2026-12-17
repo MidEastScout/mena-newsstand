@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:21:56.659977+00:00",
+  "updated": "2026-12-17T00:53:14.473873+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -167,16 +167,16 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-17T00:20:01.787859+00:00"
+      "headlines_updated": "2026-12-17T00:51:19.870730+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 16,
+        "dropped_stale": 19,
         "dropped_no_english": 34,
         "title_translated": 1,
-        "title_native": 75,
+        "title_native": 72,
         "in": 126,
-        "kept": 76
+        "kept": 73
       },
       "translator": {
         "configured": true,
@@ -219,6 +219,16 @@
         },
         {
           "source": "The New Arab",
+          "title": "Iran issues orders aimed at breaking the US naval blockade",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "The New Arab",
+          "title": "Israeli military says struck Hezbollah site in eastern Lebanon",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "The New Arab",
           "title": "Trump will host new Israeli PM Eisenkot for talks in Florida",
           "reason": "stale (older than 48h)"
         },
@@ -255,6 +265,11 @@
         {
           "source": "Gulf News",
           "title": "Warren Buffett’s will: Millions for family, $100,000-plus for Berkshire employees",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "TRT World",
+          "title": "US, India sign trade deal on sidelines of G20 summit in Miami",
           "reason": "stale (older than 48h)"
         },
         {
@@ -440,8 +455,8 @@
       ]
     },
     "relevance": {
-      "in": 76,
-      "kept": 40,
+      "in": 73,
+      "kept": 37,
       "dropped": [
         {
           "source": "Channel 13",
@@ -578,14 +593,14 @@
         },
         {
           "source": "WAFA News",
-          "title": "Siamese twins die four days after birth in Gaza due to lack of medical resources",
+          "title": "UN General Assembly adopts resolution affirming Palestinian people's right to self-determination",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
         },
         {
           "source": "WAFA News",
-          "title": "UN General Assembly adopts resolution affirming Palestinian people's right to self-determination",
+          "title": "Siamese twins die four days after birth in Gaza due to lack of medical resources",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -699,14 +714,12 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 30,
+      "clusters": 28,
       "sizes": [
         4,
-        4,
         3,
         3,
-        1,
-        1,
+        3,
         1,
         1,
         1,
@@ -736,7 +749,7 @@
     "rank": {
       "rule": "distinct outlets → camp spread → recency",
       "min_outlets": 2,
-      "selected": 4,
+      "selected": 3,
       "candidates": [
         {
           "selected_rank": 1,
@@ -844,54 +857,6 @@
               "outlet's own English headline"
             ],
             "passed_over": []
-          }
-        },
-        {
-          "selected_rank": 4,
-          "headline": "Israeli military says struck Hezbollah site in eastern Lebanon",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 2,
-            "newest": "2026-12-15T00:31+00:00"
-          },
-          "outlet_names": [
-            "L'Orient Today",
-            "The New Arab"
-          ],
-          "camps": [
-            "panarab",
-            "levant"
-          ],
-          "members": 4,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "The New Arab",
-            "title": "Israeli military says struck Hezbollah site in eastern Lebanon",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (hezbollah)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "L'Orient Today",
-                "title": "Evening recap: Hezbollah lifts Costa Brava blockade, Houthis threaten to hunt Sa",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "L'Orient Today",
-                "title": "HEZBOLLAH PROTESTS Houthi official insults Nawaf Salam, threatens to 'track him ",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "L'Orient Today",
-                "title": "HEZBOLLAH PROTESTS Mufti Derian fears an 'attempted coup through the spread of w",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
           }
         },
         {
@@ -1111,7 +1076,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "14 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "13 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1129,7 +1094,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-17T00:21:59.084883+00:00",
+    "last_success": "2026-12-17T00:53:16.060944+00:00",
     "last_failure": null
   },
   "ok": true
