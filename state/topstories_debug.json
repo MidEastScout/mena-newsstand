@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:08:37.264635+00:00",
+  "updated": "2026-12-18T23:16:38.666774+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -167,20 +167,21 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-18T23:06:49.919620+00:00"
+      "headlines_updated": "2026-12-18T23:14:22.183967+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 13,
-        "dropped_no_english": 34,
-        "title_native": 79,
+        "dropped_stale": 12,
+        "dropped_no_english": 33,
+        "title_native": 80,
+        "title_translated": 1,
         "in": 126,
-        "kept": 79
+        "kept": 81
       },
       "translator": {
         "configured": true,
         "region": "uaenorth",
-        "requested": 34,
+        "requested": 33,
         "translated": 0,
         "cached": 702,
         "error": "HTTP 401: {\"error\":{\"code\":401001,\"message\":\"The request is not authorized because credentials are missing or invalid.\"}}"
@@ -234,11 +235,6 @@
         {
           "source": "Arab News",
           "title": "Israeli military strike kills 4 peacekeepers at UN facility in Syria",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "Arab News",
-          "title": "Kushner calls on Russia, Ukraine, Europe to ‘take some risks’ to end war",
           "reason": "stale (older than 48h)"
         },
         {
@@ -413,19 +409,14 @@
         },
         {
           "source": "Falastin al-Youm",
-          "title": "مسؤولة أممية: 1098 من حفظة السلام الأمميين قتلوا منذ عام 1948",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Falastin al-Youm",
           "title": "تحليل مليارا المقاصة.. خطوة للتمويل أم التفاف على التعهدات الدولية وإدارة غزة؟",
           "reason": "no English text obtainable (title/translation/snippet)"
         }
       ]
     },
     "relevance": {
-      "in": 79,
-      "kept": 43,
+      "in": 81,
+      "kept": 47,
       "dropped": [
         {
           "source": "Al Jazeera",
@@ -435,15 +426,15 @@
           "reason": "no security/geopolitics signal"
         },
         {
-          "source": "Al Arabiya",
-          "title": "Iran warns over high gas consumptions, extends online classes amid shortages",
+          "source": "Al Jazeera",
+          "title": "4 , Luigi Mangione sentenced to more than 35 years after health exec killing",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
         },
         {
           "source": "Al Arabiya",
-          "title": "Netanyahu urges more protests but takes distance from anti-Arab violence",
+          "title": "Iran warns over high gas consumptions, extends online classes amid shortages",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -561,8 +552,8 @@
           "reason": "no security/geopolitics signal"
         },
         {
-          "source": "WAFA News",
-          "title": "Ministers of Arab-Islamic Committee discuss Gaza humanitarian situation",
+          "source": "Falastin al-Youm",
+          "title": "Current Events",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -598,13 +589,6 @@
         {
           "source": "Gulf News",
           "title": "House votes 415-5 to override Trump veto on Epstein files bill",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "Gulf News",
-          "title": "Guided by technology, rooted in care:\nAster’s ecosystem connects every stage of recovery",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -671,28 +655,20 @@
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "TRT World",
-          "title": "UK's Burnham pledges to abolish House of Lords, replace it with elected Senate",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
         }
       ]
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 29,
+      "clusters": 28,
       "sizes": [
         10,
+        4,
+        4,
         2,
         2,
         2,
         2,
-        2,
-        1,
-        1,
         1,
         1,
         1,
@@ -783,6 +759,109 @@
         },
         {
           "selected_rank": 2,
+          "headline": "Houthis attack electricity distribution station in Saudi Arabia’s Jazan: Coalition",
+          "rank_key": {
+            "outlets": 4,
+            "camps": 4,
+            "newest": "2026-12-18T19:05+00:00"
+          },
+          "outlet_names": [
+            "Al Jazeera",
+            "Anadolu Agency",
+            "Arab News",
+            "Jordan Times"
+          ],
+          "camps": [
+            "gulf",
+            "panarab",
+            "levant",
+            "turkish"
+          ],
+          "members": 4,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Anadolu Agency",
+            "title": "Houthis attack electricity distribution station in Saudi Arabia’s Jazan: Coalition",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (yemen)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Al Jazeera",
+                "title": "1 , Iran says two tankers on fire in Hormuz, Houthis hit Jazan power plant",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "Jordan Times",
+                "title": "Saudi says shot down two Houthi missiles targeting kingdom",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "Arab News",
+                "title": "Taiz faces ‘humanitarian catastrophe’ as Houthi siege traps 1m Yemenis in city, ",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 3,
+          "headline": "Nepalis protest at Israeli embassy against attack that killed UN peacekeepers in Syria",
+          "rank_key": {
+            "outlets": 4,
+            "camps": 3,
+            "newest": "2026-12-18T07:28+00:00"
+          },
+          "outlet_names": [
+            "Al Arabiya",
+            "Arab News",
+            "Gulf News",
+            "TRT World"
+          ],
+          "camps": [
+            "gulf",
+            "panarab",
+            "turkish"
+          ],
+          "members": 4,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "TRT World",
+            "title": "Nepalis protest at Israeli embassy against attack that killed UN peacekeepers in Syria",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (syria)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Al Arabiya",
+                "title": "Syria says Israeli attacks threaten regional stability after UN peacekeepers kil",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "Arab News",
+                "title": "Nepal demands accountability after deadly Israeli attack on UN peacekeepers in S",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "Gulf News",
+                "title": "4 Nepalese UN peacekeepers killed in Israeli strike in Syria — Eisenkot expresse",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 4,
           "headline": "Iraq's Kataeb Hezbollah defies government order to disarm and disband",
           "rank_key": {
             "outlets": 2,
@@ -820,7 +899,7 @@
           }
         },
         {
-          "selected_rank": 3,
+          "selected_rank": 5,
           "headline": "Gaza infant dies from hypothermia as winter death toll reaches 19",
           "rank_key": {
             "outlets": 2,
@@ -852,7 +931,7 @@
           }
         },
         {
-          "selected_rank": 4,
+          "selected_rank": null,
           "headline": "Israeli drone strike kills two children in Gaza as infant dies from cold",
           "rank_key": {
             "outlets": 2,
@@ -884,7 +963,7 @@
           }
         },
         {
-          "selected_rank": 5,
+          "selected_rank": null,
           "headline": "Zelenskyy sees Christmas ceasefires as chance to end Russia-Ukraine war",
           "rank_key": {
             "outlets": 2,
@@ -915,42 +994,10 @@
             "passed_over": [
               {
                 "source": "Al Jazeera",
-                "title": "4 , Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+                "title": "5 , Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
-          }
-        },
-        {
-          "selected_rank": null,
-          "headline": "UN rights chief warns of ‘humanitarian catastrophe’ in Taiz siege in Yemen",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 2,
-            "newest": "2026-12-17T16:54+00:00"
-          },
-          "outlet_names": [
-            "Al Arabiya",
-            "Arab News"
-          ],
-          "camps": [
-            "gulf",
-            "panarab"
-          ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Al Arabiya",
-            "title": "UN rights chief warns of ‘humanitarian catastrophe’ in Taiz siege in Yemen",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (yemen)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": []
           }
         },
         {
@@ -999,24 +1046,6 @@
           },
           "outlet_names": [
             "Daily Sabah"
-          ],
-          "camps": [
-            "turkish"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "Houthis attack electricity distribution station in Saudi Arabia’s Jazan: Coalition",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-18T19:05+00:00"
-          },
-          "outlet_names": [
-            "Anadolu Agency"
           ],
           "camps": [
             "turkish"
@@ -1117,6 +1146,24 @@
         },
         {
           "selected_rank": null,
+          "headline": "Nepalis protest at Israeli embassy against strike that killed peacekeepers",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-18T07:06+00:00"
+          },
+          "outlet_names": [
+            "Al Arabiya"
+          ],
+          "camps": [
+            "panarab"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "Baghaei warns of risks from US troops in Persian Gulf hotels",
           "rank_key": {
             "outlets": 1,
@@ -1170,7 +1217,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "11 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "9 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1188,7 +1235,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-18T23:08:39.875885+00:00",
+    "last_success": "2026-12-18T23:16:41.451155+00:00",
     "last_failure": null
   },
   "ok": true
