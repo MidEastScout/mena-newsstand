@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:20:08.336904+00:00",
+  "updated": "2026-12-19T00:52:08.390124+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -133,7 +133,7 @@
         "Gulf News": {
           "headlines": 5,
           "lang": "en",
-          "stale": false,
+          "stale": true,
           "error": null
         },
         "Al-Masirah": {
@@ -167,16 +167,16 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-19T00:18:15.278410+00:00"
+      "headlines_updated": "2026-12-19T00:50:10.762329+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 11,
+        "dropped_stale": 10,
         "dropped_no_english": 34,
-        "title_native": 80,
+        "title_native": 81,
         "title_translated": 1,
         "in": 126,
-        "kept": 81
+        "kept": 82
       },
       "translator": {
         "configured": true,
@@ -187,11 +187,6 @@
         "error": "HTTP 401: {\"error\":{\"code\":401001,\"message\":\"The request is not authorized because credentials are missing or invalid.\"}}"
       },
       "dropped": [
-        {
-          "source": "Al Arabiya",
-          "title": "Israeli military strike kills two UN peacekeepers at a UN facility in Syria, Israeli media",
-          "reason": "stale (older than 48h)"
-        },
         {
           "source": "The New Arab",
           "title": "Palestinians targeted in Jerusalem by racist Israeli protesters",
@@ -244,6 +239,11 @@
         },
         {
           "source": "Kan 11",
+          "title": "לואיג'י מנג'יונה נידון ליותר מ-35 שנות מאסר בגין הריגת מנכ\"ל חברת ביטוח בניו יורק",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Kan 11",
           "title": "מועצת הביטחון של האו\"ם אישרה את סיום פעילות יוניפי\"ל בלבנון בסוף 2027",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
@@ -263,8 +263,8 @@
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
-          "source": "Kan 11",
-          "title": "גורמים במשרד הביטחון: \"אם נצטרך לכבוש קרקעית את עזה מחדש",
+          "source": "N12",
+          "title": "\"הרוצח החתיך\" נידון ליותר מ-35 שנות מאסר",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -275,11 +275,6 @@
         {
           "source": "N12",
           "title": "מערכת הביטחון ביצעה ניסוי שיגור ממרכז הארץ: שובל עשן נצפה בשמיים",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "N12",
-          "title": "\"הרוצח החתיך\" נידון ליותר מ-35 שנות מאסר",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -334,12 +329,12 @@
         },
         {
           "source": "Al Mayadeen",
-          "title": "مجلس النواب الأميركي يقر بشكل نهائي مشروع قانون يحظر استيراد السيارات الصينية",
+          "title": "كشف عن رسالة للصين وروسيا بشأن لبنان.. عراقتشي: سنواصل دعم حزب الله",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
           "source": "Al Mayadeen",
-          "title": "كشف عن رسالة للصين وروسيا بشأن لبنان.. عراقتشي: سنواصل دعم حزب الله",
+          "title": "\"ذا أتلانتيك\": خطط لعمل عسكري أميركي ضد كوبا تنتظر موافقة ترامب وروبيو",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -384,12 +379,12 @@
         },
         {
           "source": "Al Manar",
-          "title": "مجلس النواب الأميركي يصوّت لتجاوز فيتو ترامب على مشروع قانون ملفات إبستين",
+          "title": "حدارة يدعو إلى المشاركة في تحرّك الأحد في رياض الصلح رفضًا لقرارات الحكومة",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
           "source": "Al Manar",
-          "title": "حدارة يدعو إلى المشاركة في تحرّك الأحد في رياض الصلح رفضًا لقرارات الحكومة",
+          "title": "أسير إسرائيلي",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -415,12 +410,19 @@
       ]
     },
     "relevance": {
-      "in": 81,
-      "kept": 47,
+      "in": 82,
+      "kept": 45,
       "dropped": [
         {
           "source": "Al Jazeera",
-          "title": "2 , In the country that renamed Christmas, what place is left for the Church?",
+          "title": "1 , In the country that renamed Christmas, what place is left for the Church?",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "2 , Iran accuses US of arming dissidents, seizes nearly 500 smuggled weapons",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -428,6 +430,13 @@
         {
           "source": "Al Arabiya",
           "title": "Iran warns over high gas consumptions, extends online classes amid shortages",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Al Arabiya",
+          "title": "Netanyahu urges more protests but takes distance from anti-Arab violence",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -546,7 +555,7 @@
         },
         {
           "source": "WAFA News",
-          "title": "Aid groups see no easing of Gaza aid restrictions under new Israeli government",
+          "title": "Ministers of Arab-Islamic Committee discuss Gaza humanitarian situation",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -651,7 +660,14 @@
         },
         {
           "source": "TRT World",
-          "title": "Canada's Carney warns cyberattacks could cut off urban centres",
+          "title": "US Congress overrides Trump's veto of Epstein files bill",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "TRT World",
+          "title": "US Department of State takes multiple computer systems offline amid cyberattack concerns",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -660,15 +676,16 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 28,
+      "clusters": 29,
       "sizes": [
-        10,
+        9,
         4,
-        4,
         2,
         2,
         2,
         2,
+        2,
+        1,
         1,
         1,
         1,
@@ -701,7 +718,7 @@
           "selected_rank": 1,
           "headline": "Oil tanker catches fire after striking naval mine east of Strait of Hormuz: Iranian navy",
           "rank_key": {
-            "outlets": 7,
+            "outlets": 6,
             "camps": 4,
             "newest": "2026-12-18T19:56+00:00"
           },
@@ -711,8 +728,7 @@
             "Gulf News",
             "IRNA",
             "Iran International",
-            "Mehr News",
-            "TRT World"
+            "Mehr News"
           ],
           "camps": [
             "gulf",
@@ -720,7 +736,7 @@
             "iranian",
             "turkish"
           ],
-          "members": 10,
+          "members": 9,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -736,7 +752,7 @@
             "passed_over": [
               {
                 "source": "Al Jazeera",
-                "title": "3 , How long can US hold out in Hormuz as Iran pushes back against blockade?",
+                "title": "4 , How long can US hold out in Hormuz as Iran pushes back against blockade?",
                 "rejected_by": "older than the story's newest wave"
               },
               {
@@ -759,58 +775,6 @@
         },
         {
           "selected_rank": 2,
-          "headline": "Houthis attack electricity distribution station in Saudi Arabia’s Jazan: Coalition",
-          "rank_key": {
-            "outlets": 4,
-            "camps": 4,
-            "newest": "2026-12-18T19:05+00:00"
-          },
-          "outlet_names": [
-            "Al Jazeera",
-            "Anadolu Agency",
-            "Arab News",
-            "Jordan Times"
-          ],
-          "camps": [
-            "gulf",
-            "panarab",
-            "levant",
-            "turkish"
-          ],
-          "members": 4,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Anadolu Agency",
-            "title": "Houthis attack electricity distribution station in Saudi Arabia’s Jazan: Coalition",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (yemen)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "Al Jazeera",
-                "title": "1 , Iran war updates: IRGC says 2 tankers on fire in Hormuz, Houthis hit Jazan",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "Jordan Times",
-                "title": "Saudi says shot down two Houthi missiles targeting kingdom",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "Arab News",
-                "title": "Taiz faces ‘humanitarian catastrophe’ as Houthi siege traps 1m Yemenis in city, ",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": 3,
           "headline": "Nepalis protest at Israeli embassy against attack that killed UN peacekeepers in Syria",
           "rank_key": {
             "outlets": 4,
@@ -861,7 +825,7 @@
           }
         },
         {
-          "selected_rank": 4,
+          "selected_rank": 3,
           "headline": "Iraq's Kataeb Hezbollah defies government order to disarm and disband",
           "rank_key": {
             "outlets": 2,
@@ -892,14 +856,14 @@
             "passed_over": [
               {
                 "source": "L'Orient Today",
-                "title": "HEZBOLLAH PROTESTS Geagea denounces a state that 'flees problems'; Qabalan calls",
+                "title": "HEZBOLLAH PROTESTS Hezbollah prepares for major rally on Sunday at Riad al-Solh;",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
           }
         },
         {
-          "selected_rank": 5,
+          "selected_rank": 4,
           "headline": "Gaza infant dies from hypothermia as winter death toll reaches 19",
           "rank_key": {
             "outlets": 2,
@@ -931,7 +895,7 @@
           }
         },
         {
-          "selected_rank": null,
+          "selected_rank": 5,
           "headline": "Israeli drone strike kills two children in Gaza as infant dies from cold",
           "rank_key": {
             "outlets": 2,
@@ -994,10 +958,42 @@
             "passed_over": [
               {
                 "source": "Al Jazeera",
-                "title": "5 , Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+                "title": "5 , Drones hit three ships off Romania, leaving one captain missing",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
+          }
+        },
+        {
+          "selected_rank": null,
+          "headline": "UN rights chief warns of ‘humanitarian catastrophe’ in Taiz siege in Yemen",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2026-12-17T16:54+00:00"
+          },
+          "outlet_names": [
+            "Al Arabiya",
+            "Arab News"
+          ],
+          "camps": [
+            "gulf",
+            "panarab"
+          ],
+          "members": 2,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Al Arabiya",
+            "title": "UN rights chief warns of ‘humanitarian catastrophe’ in Taiz siege in Yemen",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (yemen)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": []
           }
         },
         {
@@ -1046,6 +1042,24 @@
           },
           "outlet_names": [
             "Daily Sabah"
+          ],
+          "camps": [
+            "turkish"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
+          "headline": "Houthis attack electricity distribution station in Saudi Arabia’s Jazan: Coalition",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-18T19:05+00:00"
+          },
+          "outlet_names": [
+            "Anadolu Agency"
           ],
           "camps": [
             "turkish"
@@ -1146,24 +1160,6 @@
         },
         {
           "selected_rank": null,
-          "headline": "Nepalis protest at Israeli embassy against strike that killed peacekeepers",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-18T07:06+00:00"
-          },
-          "outlet_names": [
-            "Al Arabiya"
-          ],
-          "camps": [
-            "panarab"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
           "headline": "Baghaei warns of risks from US troops in Persian Gulf hotels",
           "rank_key": {
             "outlets": 1,
@@ -1217,7 +1213,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "9 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "10 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1235,7 +1231,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-19T00:20:11.309067+00:00",
+    "last_success": "2026-12-19T00:52:11.413830+00:00",
     "last_failure": null
   },
   "ok": true
