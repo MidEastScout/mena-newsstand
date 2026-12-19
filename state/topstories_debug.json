@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:27:57.569282+00:00",
+  "updated": "2026-12-19T09:59:48.476798+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -167,16 +167,16 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-19T09:25:48.132512+00:00"
+      "headlines_updated": "2026-12-19T09:57:53.785895+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 12,
+        "dropped_stale": 10,
         "dropped_no_english": 34,
         "title_translated": 1,
-        "title_native": 79,
+        "title_native": 81,
         "in": 126,
-        "kept": 80
+        "kept": 82
       },
       "translator": {
         "configured": true,
@@ -187,11 +187,6 @@
         "error": "HTTP 401: {\"error\":{\"code\":401001,\"message\":\"The request is not authorized because credentials are missing or invalid.\"}}"
       },
       "dropped": [
-        {
-          "source": "Al Arabiya",
-          "title": "Israeli military strike kills two UN peacekeepers at a UN facility in Syria, Israeli media",
-          "reason": "stale (older than 48h)"
-        },
         {
           "source": "The New Arab",
           "title": "Palestinians targeted in Jerusalem by racist Israeli protesters",
@@ -235,11 +230,6 @@
         {
           "source": "Syria Direct",
           "title": "‘The revolution must continue’: Manbij’s unfulfilled aspirations",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "Arab News",
-          "title": "Israeli military strike kills two UN peacekeepers at a UN facility in Syria, Israeli media reports",
           "reason": "stale (older than 48h)"
         },
         {
@@ -399,6 +389,11 @@
         },
         {
           "source": "Falastin al-Youm",
+          "title": "شتاء غزة وهندسة الألم",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Falastin al-Youm",
           "title": "أطعمة عليك تناولها يومياً",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
@@ -411,17 +406,12 @@
           "source": "Falastin al-Youm",
           "title": "زلزال بحري بقوة 7.2 درجة يضرب شرق هوكايدو اليابانية",
           "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Falastin al-Youm",
-          "title": "حزب الله في مواجهة معركة \"وجودية\".. علامَ يراهن؟",
-          "reason": "no English text obtainable (title/translation/snippet)"
         }
       ]
     },
     "relevance": {
-      "in": 80,
-      "kept": 46,
+      "in": 82,
+      "kept": 49,
       "dropped": [
         {
           "source": "Channel 13",
@@ -452,6 +442,13 @@
           "reason": "no security/geopolitics signal"
         },
         {
+          "source": "Al Arabiya",
+          "title": "Iran warns over high gas consumptions, extends online classes amid shortages",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
           "source": "The New Arab",
           "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
           "sec": 0,
@@ -475,13 +472,6 @@
         {
           "source": "Iran International",
           "title": "ANALYSIS Who in Tehran can make a deal with Washington and make it stick?",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "Iran International",
-          "title": "INSIGHT Khatami assailed for hinting at limits to Iran leader's powers",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -606,13 +596,6 @@
           "reason": "no security/geopolitics signal"
         },
         {
-          "source": "Daily Sabah",
-          "title": "Regional powers convene in Berlin under Türkiye’s R4 initiative",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
           "source": "Hürriyet Daily News",
           "title": "PHOTO Best restaurants in Istanbul, ranked",
           "sec": 0,
@@ -669,13 +652,13 @@
       "sizes": [
         10,
         4,
+        4,
         3,
         2,
         2,
         2,
         2,
         2,
-        1,
         1,
         1,
         1,
@@ -762,6 +745,57 @@
         },
         {
           "selected_rank": 2,
+          "headline": "UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria's Golan Heigh",
+          "rank_key": {
+            "outlets": 4,
+            "camps": 3,
+            "newest": "2026-12-19T02:22+00:00"
+          },
+          "outlet_names": [
+            "Al Arabiya",
+            "Anadolu Agency",
+            "Arab News",
+            "TRT World"
+          ],
+          "camps": [
+            "gulf",
+            "panarab",
+            "turkish"
+          ],
+          "members": 4,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Anadolu Agency",
+            "title": "UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria's Golan Heights",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (syria)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Al Arabiya",
+                "title": "Syria says Israeli attacks threaten regional stability after UN peacekeepers kil",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "Arab News",
+                "title": "Nepal demands accountability after deadly Israeli attack on UN peacekeepers in S",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "TRT World",
+                "title": "Nepalis protest at Israeli embassy against attack that killed UN peacekeepers in",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 3,
           "headline": "Israeli army tightens restrictions, closes roads across occupied West Bank",
           "rank_key": {
             "outlets": 3,
@@ -795,51 +829,89 @@
           }
         },
         {
-          "selected_rank": 3,
-          "headline": "UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria's Golan Heigh",
+          "selected_rank": 4,
+          "headline": "Iraq's Kataeb Hezbollah defies government order to disarm and disband",
           "rank_key": {
             "outlets": 3,
-            "camps": 2,
-            "newest": "2026-12-19T02:22+00:00"
+            "camps": 3,
+            "newest": "2026-12-18T20:23+00:00"
           },
           "outlet_names": [
-            "Al Arabiya",
-            "Anadolu Agency",
-            "TRT World"
+            "Iran International",
+            "L'Orient Today",
+            "Middle East Eye"
           ],
           "camps": [
             "panarab",
-            "turkish"
+            "iranian",
+            "levant"
           ],
           "members": 3,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Anadolu Agency",
-            "title": "UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria's Golan Heights",
+            "source": "Middle East Eye",
+            "title": "Iraq's Kataeb Hezbollah defies government order to disarm and disband",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (syria)",
+              "names 1 of the story's dominant entities (hezbollah)",
               "mainstream outlet phrasing",
               "outlet's own English headline"
             ],
             "passed_over": [
               {
-                "source": "Al Arabiya",
-                "title": "Syria says Israeli attacks threaten regional stability after UN peacekeepers kil",
+                "source": "Iran International",
+                "title": "4 Iraqi militia leader vows to defend Tehran amid Baghdad’s push to disarm facti",
                 "rejected_by": "older than the story's newest wave"
               },
               {
-                "source": "TRT World",
-                "title": "Nepalis protest at Israeli embassy against attack that killed UN peacekeepers in",
+                "source": "L'Orient Today",
+                "title": "HEZBOLLAH PROTESTS Hezbollah prepares for major rally on Sunday at Riad al-Solh;",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
           }
         },
         {
-          "selected_rank": 4,
+          "selected_rank": 5,
+          "headline": "Fidan calls for coordinated action on mounting regional conflicts",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2026-12-19T09:34+00:00"
+          },
+          "outlet_names": [
+            "Daily Sabah",
+            "Jordan Times"
+          ],
+          "camps": [
+            "levant",
+            "turkish"
+          ],
+          "members": 2,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Daily Sabah",
+            "title": "Fidan calls for coordinated action on mounting regional conflicts",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Jordan Times",
+                "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": null,
           "headline": "Newborn girl dies from extreme cold in Gaza, bringing child death toll to three this winter",
           "rank_key": {
             "outlets": 2,
@@ -871,44 +943,6 @@
               {
                 "source": "Middle East Eye",
                 "title": "Gaza infant dies from hypothermia as winter death toll reaches 19",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": 5,
-          "headline": "Iraq's Kataeb Hezbollah defies government order to disarm and disband",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 2,
-            "newest": "2026-12-18T20:23+00:00"
-          },
-          "outlet_names": [
-            "L'Orient Today",
-            "Middle East Eye"
-          ],
-          "camps": [
-            "panarab",
-            "levant"
-          ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Middle East Eye",
-            "title": "Iraq's Kataeb Hezbollah defies government order to disarm and disband",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (hezbollah)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "L'Orient Today",
-                "title": "HEZBOLLAH PROTESTS Hezbollah prepares for major rally on Sunday at Riad al-Solh;",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -1008,6 +1042,24 @@
         },
         {
           "selected_rank": null,
+          "headline": "Türkiye charts 5-stage path to F-35 return via S-400 transfer deal",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-19T09:09+00:00"
+          },
+          "outlet_names": [
+            "Daily Sabah"
+          ],
+          "camps": [
+            "turkish"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC",
           "rank_key": {
             "outlets": 1,
@@ -1098,24 +1150,6 @@
         },
         {
           "selected_rank": null,
-          "headline": "Ukraine hits Crimea bridge to Russia with fresh strike",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-18T20:13+00:00"
-          },
-          "outlet_names": [
-            "Jordan Times"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
           "headline": "Egyptian, German FMs hold phone calls with Araghchi",
           "rank_key": {
             "outlets": 1,
@@ -1127,24 +1161,6 @@
           ],
           "camps": [
             "iranian"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "Iran's economy is under siege, but resisting collapse",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-18T13:57+00:00"
-          },
-          "outlet_names": [
-            "Daily Sabah"
-          ],
-          "camps": [
-            "turkish"
           ],
           "members": 1,
           "qualified": false,
@@ -1223,7 +1239,25 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "7 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "selected_rank": null,
+          "headline": "Nepalis protest at Israeli embassy against strike that killed peacekeepers",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-18T07:06+00:00"
+          },
+          "outlet_names": [
+            "Al Arabiya"
+          ],
+          "camps": [
+            "panarab"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "note": "6 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1241,7 +1275,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-19T09:27:59.649770+00:00",
+    "last_success": "2026-12-19T09:59:51.444591+00:00",
     "last_failure": null
   },
   "ok": true
