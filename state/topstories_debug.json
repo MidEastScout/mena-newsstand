@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:36:52.040428+00:00",
+  "updated": "2026-12-20T01:08:11.954016+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -167,12 +167,12 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-20T00:35:03.449141+00:00"
+      "headlines_updated": "2026-12-20T01:06:15.720568+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 26,
-        "dropped_no_english": 32,
+        "dropped_stale": 27,
+        "dropped_no_english": 31,
         "title_translated": 1,
         "title_native": 67,
         "in": 126,
@@ -181,7 +181,7 @@
       "translator": {
         "configured": true,
         "region": "uaenorth",
-        "requested": 32,
+        "requested": 31,
         "translated": 0,
         "cached": 702,
         "error": "HTTP 401: {\"error\":{\"code\":401001,\"message\":\"The request is not authorized because credentials are missing or invalid.\"}}"
@@ -190,6 +190,11 @@
         {
           "source": "N12",
           "title": "\"מה חיזבאללה זומם?\": האזהרה מפני השתלטות על לבנון",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "Channel 13",
+          "title": "המשטרה בכוננות שיא: צפי ל-20 אלף מפגינים במוצ\"ש בתל אביב",
           "reason": "stale (older than 48h)"
         },
         {
@@ -319,7 +324,12 @@
         },
         {
           "source": "Kan 11",
-          "title": "המשטרה: 29 שוטרים נפצעו בדרגות שונות, יותר מ-20 מפרי סדר נעצרו",
+          "title": "המשטרה: מפגינים הציתו ניידת בתל אביב",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Kan 11",
+          "title": "תינוקת בת ארבעה חודשים נהרגה בתאונת דרכים בצפון",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -330,11 +340,6 @@
         {
           "source": "Kan 11",
           "title": "דיווח: ממשל טראמפ פועל לעקוף את התנגדות הקונגרס ולאשר מכירת נשק לישראל",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Kan 11",
-          "title": "תינוקת בת ארבעה חודשים נהרגה בתאונת דרכים בצפון",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -364,7 +369,7 @@
         },
         {
           "source": "Channel 13",
-          "title": "עימותים קשים באיילון: יותר מ-10 שוטרים נפצעו, 11 מוחים נעצרו",
+          "title": "תינוקת נהרגה בתאונת דרכים בגליל המערבי, 3 נפצעו וקשה",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -378,18 +383,8 @@
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
-          "source": "Channel 13",
-          "title": "\"התיק הזה לא סגור, הוא עדיין פתוח\": 30 שנה לרצח אסף שטיירמן",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
           "source": "Al Mayadeen",
           "title": "إدارة ترامب تمضي في إرسال أسلحة لـ \"إسرائيل\".. واعتراضات داخل \"الكونغرس\"",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Al Mayadeen",
-          "title": "لبنان: بدء التحضيرات للتجمع الشعبي في رياض الصلح غداً رفضاً لسياسات الحكومة",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -404,7 +399,12 @@
         },
         {
           "source": "Al Mayadeen",
-          "title": "النائب اللبناني ينال صلح: البقاع يستعد للمشاركة في مسيرة ساحة رياض الصلح يوم الأحد",
+          "title": "وزير خارجية نيبال يزور سوريا والأراضي الفلسطينية المحتلة وسط احتجاجات على استهداف جنود حفظ سلام",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Al Mayadeen",
+          "title": "غزة: 7 شهداء بينهم طفلة وامرأة بنيران الاحتلال في القطاع",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -481,7 +481,7 @@
     },
     "relevance": {
       "in": 68,
-      "kept": 40,
+      "kept": 41,
       "dropped": [
         {
           "source": "Channel 13",
@@ -493,13 +493,6 @@
         {
           "source": "Al Jazeera",
           "title": "3 , In the country that renamed Christmas, what place is left for the Church?",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "5 , French police arrest hundreds as cost-of-living protests sweep country",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -683,17 +676,19 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 26,
+      "clusters": 28,
       "sizes": [
-        5,
+        6,
         3,
-        3,
         2,
         2,
         2,
         2,
         2,
         2,
+        1,
+        1,
+        1,
         1,
         1,
         1,
@@ -722,12 +717,13 @@
           "selected_rank": 1,
           "headline": "2 more oil tankers rocked by explosions in eastern Strait of Hormuz: Iran",
           "rank_key": {
-            "outlets": 4,
+            "outlets": 5,
             "camps": 4,
             "newest": "2026-12-19T17:11+00:00"
           },
           "outlet_names": [
             "Al Arabiya",
+            "Al Jazeera",
             "Anadolu Agency",
             "Gulf News",
             "IRNA"
@@ -738,7 +734,7 @@
             "iranian",
             "turkish"
           ],
-          "members": 5,
+          "members": 6,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -752,6 +748,11 @@
               "outlet's own English headline"
             ],
             "passed_over": [
+              {
+                "source": "Al Jazeera",
+                "title": "5 , Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+                "rejected_by": "older than the story's newest wave"
+              },
               {
                 "source": "IRNA",
                 "title": "IRGC Navy sternly warns violating vessels in Strait of Hormuz",
@@ -799,7 +800,7 @@
         },
         {
           "selected_rank": 3,
-          "headline": "Four Palestinians killed in Israeli airstrike on Khan Younis",
+          "headline": "Palestinian killed by Israeli gunfire in Khan Younis, today's death toll in Gaza rises to 10",
           "rank_key": {
             "outlets": 2,
             "camps": 2,
@@ -813,12 +814,12 @@
             "panarab",
             "levant"
           ],
-          "members": 3,
+          "members": 2,
           "qualified": true,
           "why_not": null,
           "representative": {
             "source": "WAFA News",
-            "title": "Four Palestinians killed in Israeli airstrike on Khan Younis",
+            "title": "Palestinian killed by Israeli gunfire in Khan Younis, today's death toll in Gaza rises to 10",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
@@ -905,7 +906,7 @@
             "passed_over": [
               {
                 "source": "Al Jazeera",
-                "title": "1 , Iran war updates: Houthis threaten Saudi ports after coalition hits Ras Isa",
+                "title": "4 , Iran war updates: Houthis threaten Saudi ports after coalition hits Ras Isa",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -974,6 +975,24 @@
             ],
             "passed_over": []
           }
+        },
+        {
+          "selected_rank": null,
+          "headline": "Two Palestinians injured in attack by colonists northwest of Nablus",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-20T00:25+00:00"
+          },
+          "outlet_names": [
+            "WAFA News"
+          ],
+          "camps": [
+            "levant"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
         },
         {
           "selected_rank": null,
@@ -1174,25 +1193,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "selected_rank": null,
-          "headline": "Araghchi: We will never forgive nor forget US crime in Minab",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-19T09:58+00:00"
-          },
-          "outlet_names": [
-            "IRNA"
-          ],
-          "camps": [
-            "iranian"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "note": "7 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "9 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1210,7 +1211,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-20T00:36:54.166007+00:00",
+    "last_success": "2026-12-20T01:08:14.391358+00:00",
     "last_failure": null
   },
   "ok": true
