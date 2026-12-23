@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:37:20.688939+00:00",
+  "updated": "2026-12-23T21:44:31.156293+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -151,7 +151,7 @@
         "Daily Sabah": {
           "headlines": 5,
           "lang": "en",
-          "stale": true,
+          "stale": false,
           "error": null
         },
         "Hürriyet Daily News": {
@@ -167,16 +167,16 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-23T21:35:03.116232+00:00"
+      "headlines_updated": "2026-12-23T21:42:35.669047+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 8,
+        "dropped_stale": 7,
         "dropped_no_english": 34,
-        "title_native": 83,
+        "title_native": 84,
         "title_translated": 1,
         "in": 126,
-        "kept": 84
+        "kept": 85
       },
       "translator": {
         "configured": true,
@@ -190,6 +190,11 @@
         {
           "source": "Middle East Eye",
           "title": "At least three Iranians killed in Iraq drone strike Baghdad calls 'flagrant violation'",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "Al Arabiya",
+          "title": "US forces behind Iraq strike that killed Iran-backed militia commander: Official",
           "reason": "stale (older than 48h)"
         },
         {
@@ -215,16 +220,6 @@
         {
           "source": "Gulf News",
           "title": "UAE strongly condemns Houthi attack on Jazan Port",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "Gulf News",
-          "title": "Egypt’s legendary singer Mohamed Mounir dies aged 72",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "TRT World",
-          "title": "Security Council picks Catherine Pollard as interim UN secretary-general",
           "reason": "stale (older than 48h)"
         },
         {
@@ -400,8 +395,8 @@
       ]
     },
     "relevance": {
-      "in": 84,
-      "kept": 54,
+      "in": 85,
+      "kept": 52,
       "dropped": [
         {
           "source": "Al Jazeera",
@@ -454,7 +449,7 @@
         },
         {
           "source": "Iran International",
-          "title": "5 Bessent says Iran threatens world but cannot keep lights on at home",
+          "title": "4 Bessent says Iran threatens world but cannot keep lights on at home",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -468,14 +463,14 @@
         },
         {
           "source": "Jordan Times",
-          "title": "Lower House passes 2026 amendments to Social Security Law",
+          "title": "Prime Minister highlights national unity, religious coexistence at Christmas event",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
         },
         {
           "source": "Jordan Times",
-          "title": "Wanted suspect sentenced to 20 years turns himself in — PSD",
+          "title": "Lower House passes 2026 amendments to Social Security Law",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -523,6 +518,13 @@
           "reason": "no security/geopolitics signal"
         },
         {
+          "source": "WAFA News",
+          "title": "Palestinian Police discusses with Italian Carabinieri ways to enhance bilateral cooperation",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
           "source": "Falastin al-Youm",
           "title": "Current Events",
           "sec": 0,
@@ -560,6 +562,13 @@
         {
           "source": "Anadolu Agency",
           "title": "Newly-appointed UN caretaker chief pledges 'consistency, stability and service'",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Daily Sabah",
+          "title": "Washington's eyes are on Central Asia",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -612,22 +621,30 @@
           "sec": 0,
           "off": 1,
           "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "TRT World",
+          "title": "Türkiye, Saudi Arabia eye joint defence production, deeper industry ties",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
         }
       ]
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 36,
+      "clusters": 37,
       "sizes": [
         7,
         4,
         3,
-        3,
         2,
         2,
         2,
         2,
-        2,
+        1,
+        1,
+        1,
         1,
         1,
         1,
@@ -765,50 +782,6 @@
         },
         {
           "selected_rank": 3,
-          "headline": "Iran hits Kuwaiti air base, Iranians killed in Iraq strike",
-          "rank_key": {
-            "outlets": 3,
-            "camps": 3,
-            "newest": "2026-12-23T15:15+00:00"
-          },
-          "outlet_names": [
-            "Gulf News",
-            "Jordan Times",
-            "The New Arab"
-          ],
-          "camps": [
-            "gulf",
-            "panarab",
-            "levant"
-          ],
-          "members": 3,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "The New Arab",
-            "title": "Iran hits Kuwaiti air base, Iranians killed in Iraq strike",
-            "title_source": "native",
-            "why": [
-              "names 1 of the story's dominant entities (kuwait)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "Jordan Times",
-                "title": "King holds talks with Kuwait emir",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "Gulf News",
-                "title": "Kuwait foils two terrorist plots, arrests Al Qaeda and Daesh suspects",
-                "rejected_by": "loaded/partisan wording"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": 4,
           "headline": "Israeli forces seize bulldozer in southern West Bank town",
           "rank_key": {
             "outlets": 2,
@@ -846,7 +819,7 @@
           }
         },
         {
-          "selected_rank": 5,
+          "selected_rank": 4,
           "headline": "Trump rules out immediate military action against Cuba as diplomatic efforts continue",
           "rank_key": {
             "outlets": 2,
@@ -883,35 +856,41 @@
           }
         },
         {
-          "selected_rank": null,
-          "headline": "Hezbollah supporters block Beirut roads as protests expand",
+          "selected_rank": 5,
+          "headline": "Iran hits Kuwaiti air base, Iranians killed in Iraq strike",
           "rank_key": {
             "outlets": 2,
             "camps": 2,
-            "newest": "2026-12-23T12:15+00:00"
+            "newest": "2026-12-22T11:43+00:00"
           },
           "outlet_names": [
-            "Al Arabiya",
-            "SANA"
+            "Gulf News",
+            "The New Arab"
           ],
           "camps": [
-            "panarab",
-            "levant"
+            "gulf",
+            "panarab"
           ],
           "members": 2,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Al Arabiya",
-            "title": "Hezbollah supporters block Beirut roads as protests expand",
+            "source": "The New Arab",
+            "title": "Iran hits Kuwaiti air base, Iranians killed in Iraq strike",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (hezbollah)",
+              "names 1 of the story's dominant entities (kuwait)",
               "mainstream outlet phrasing",
               "outlet's own English headline"
             ],
-            "passed_over": []
+            "passed_over": [
+              {
+                "source": "Gulf News",
+                "title": "Iran claims missile strike on US Patriot system in Kuwait after alleged Jask att",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
           }
         },
         {
@@ -995,6 +974,24 @@
         },
         {
           "selected_rank": null,
+          "headline": "A Christmas shadowed by war, far from home",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-23T21:05+00:00"
+          },
+          "outlet_names": [
+            "Daily Sabah"
+          ],
+          "camps": [
+            "turkish"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "Christmas ceasefire between Russia, Ukraine goes into effect",
           "rank_key": {
             "outlets": 1,
@@ -1031,6 +1028,24 @@
         },
         {
           "selected_rank": null,
+          "headline": "Kuwait foils two terrorist plots, arrests Al Qaeda and Daesh suspects",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-23T15:15+00:00"
+          },
+          "outlet_names": [
+            "Gulf News"
+          ],
+          "camps": [
+            "gulf"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "UN set for first caretaker secretary-general in 65 years after failing to agree on permanent leader",
           "rank_key": {
             "outlets": 1,
@@ -1042,24 +1057,6 @@
           ],
           "camps": [
             "levant"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "China weighs wider rare earth curbs to counter US chip restrictions",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-23T12:58+00:00"
-          },
-          "outlet_names": [
-            "Daily Sabah"
-          ],
-          "camps": [
-            "turkish"
           ],
           "members": 1,
           "qualified": false,
@@ -1103,17 +1100,17 @@
         },
         {
           "selected_rank": null,
-          "headline": "Genocide couldn't destroy Hind Rajab's voice",
+          "headline": "Hezbollah militia supporters block major roads in Beirut, Metn",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2026-12-23T12:13+00:00"
+            "newest": "2026-12-23T12:15+00:00"
           },
           "outlet_names": [
-            "Daily Sabah"
+            "SANA"
           ],
           "camps": [
-            "turkish"
+            "levant"
           ],
           "members": 1,
           "qualified": false,
@@ -1174,25 +1171,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "selected_rank": null,
-          "headline": "Iran, Afghanistan discuss strengthening mutual ties",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-23T07:56+00:00"
-          },
-          "outlet_names": [
-            "IRNA"
-          ],
-          "camps": [
-            "iranian"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "note": "16 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "18 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1210,7 +1189,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-23T21:37:22.575883+00:00",
+    "last_success": "2026-12-23T21:44:34.348014+00:00",
     "last_failure": null
   },
   "ok": true
