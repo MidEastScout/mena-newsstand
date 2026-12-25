@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:04:30.526014+00:00",
+  "updated": "2026-12-25T02:36:51.336749+00:00",
   "stages": {
     "fetch": {
       "items": 127,
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-25T02:02:16.104159+00:00"
+      "headlines_updated": "2026-12-25T02:34:19.258568+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 14,
+        "dropped_stale": 13,
         "dropped_no_english": 35,
-        "title_native": 78,
+        "title_native": 79,
         "in": 127,
-        "kept": 78
+        "kept": 79
       },
       "translator": {
         "configured": true,
@@ -223,12 +223,12 @@
         },
         {
           "source": "The New Arab",
-          "title": "Kataib Hezbollah commander, 3 Iranians killed in strike in Iraq",
+          "title": "Iran hits Kuwaiti air base, Iranians killed in Iraq strike",
           "reason": "stale (older than 48h)"
         },
         {
-          "source": "The New Arab",
-          "title": "Iran hits Kuwaiti air base, Iranians killed in Iraq strike",
+          "source": "Jordan Times",
+          "title": "Athletes run laps for days in world's weirdest race",
           "reason": "stale (older than 48h)"
         },
         {
@@ -244,11 +244,6 @@
         {
           "source": "Gulf News",
           "title": "US approves possible defence package sale to Saudi Arabia",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "Gulf News",
-          "title": "US disables ship accused of trying to breach Iran ports blockade",
           "reason": "stale (older than 48h)"
         },
         {
@@ -434,7 +429,7 @@
       ]
     },
     "relevance": {
-      "in": 78,
+      "in": 79,
       "kept": 58,
       "dropped": [
         {
@@ -447,6 +442,13 @@
         {
           "source": "Al Jazeera",
           "title": "5 , Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "The New Arab",
+          "title": "Eisenkot gifts Trump a sculpture built partly from Gaza's ruins",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -581,19 +583,18 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 34,
+      "clusters": 33,
       "sizes": [
         10,
         4,
         4,
         3,
         3,
+        3,
         2,
         2,
         2,
         2,
-        2,
-        1,
         1,
         1,
         1,
@@ -682,6 +683,46 @@
         },
         {
           "selected_rank": 2,
+          "headline": "Funeral bombing kills at least 14 mourners in northwestern Pakistan",
+          "rank_key": {
+            "outlets": 3,
+            "camps": 3,
+            "newest": "2026-12-24T12:57+00:00"
+          },
+          "outlet_names": [
+            "Gulf News",
+            "Mehr News",
+            "TRT World"
+          ],
+          "camps": [
+            "gulf",
+            "iranian",
+            "turkish"
+          ],
+          "members": 3,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Gulf News",
+            "title": "Funeral bombing kills at least 14 mourners in northwestern Pakistan",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (funeral)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "TRT World",
+                "title": "Terrorist attack at funeral in northwestern Pakistan kills at least 27",
+                "rejected_by": "loaded/partisan wording"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 3,
           "headline": "Iraq orders team to Iran, implying blame for tanker attacks",
           "rank_key": {
             "outlets": 3,
@@ -714,7 +755,7 @@
           }
         },
         {
-          "selected_rank": 3,
+          "selected_rank": 4,
           "headline": "Iraq denies reported strike on vehicles in Kataib Hezbollah stronghold",
           "rank_key": {
             "outlets": 3,
@@ -763,7 +804,7 @@
           }
         },
         {
-          "selected_rank": 4,
+          "selected_rank": 5,
           "headline": "Palestinian killed, others wounded in Israeli drone strike in central Gaza",
           "rank_key": {
             "outlets": 3,
@@ -807,7 +848,7 @@
           }
         },
         {
-          "selected_rank": 5,
+          "selected_rank": null,
           "headline": "Three oil tankers attacked off Iraq’s Basra port",
           "rank_key": {
             "outlets": 3,
@@ -871,44 +912,6 @@
                 "source": "Iran International",
                 "title": "EXCLUSIVE Slain chemist worked on Iran’s covert nuclear and missile programs",
                 "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": null,
-          "headline": "Funeral bombing kills at least 14 mourners in northwestern Pakistan",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 2,
-            "newest": "2026-12-24T12:14+00:00"
-          },
-          "outlet_names": [
-            "Gulf News",
-            "TRT World"
-          ],
-          "camps": [
-            "gulf",
-            "turkish"
-          ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Gulf News",
-            "title": "Funeral bombing kills at least 14 mourners in northwestern Pakistan",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (funeral)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "TRT World",
-                "title": "Terrorist attack at funeral in northwestern Pakistan kills at least 27",
-                "rejected_by": "loaded/partisan wording"
               }
             ]
           }
@@ -1087,6 +1090,42 @@
         },
         {
           "selected_rank": null,
+          "headline": "Iran says electronic warfare operation brought down US drone over Gulf",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-24T20:42+00:00"
+          },
+          "outlet_names": [
+            "Anadolu Agency"
+          ],
+          "camps": [
+            "turkish"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
+          "headline": "Trump to decide on possible Cuba military action within weeks",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-24T19:59+00:00"
+          },
+          "outlet_names": [
+            "Gulf News"
+          ],
+          "camps": [
+            "gulf"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "Syria completes release procedures for 64 Syrian prisoners transferred from Lebanon",
           "rank_key": {
             "outlets": 1,
@@ -1105,29 +1144,11 @@
         },
         {
           "selected_rank": null,
-          "headline": "Iran army unveils FPV MAV production line (+VIDEO)",
+          "headline": "Araghchi holds meeting with chairperson of Uzbekistan Senate",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2026-12-24T15:21+00:00"
-          },
-          "outlet_names": [
-            "Mehr News"
-          ],
-          "camps": [
-            "iranian"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "Diplomacy cannot succeed under threats, sanctions",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-24T13:49+00:00"
+            "newest": "2026-12-24T15:40+00:00"
           },
           "outlet_names": [
             "Mehr News"
@@ -1212,25 +1233,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "selected_rank": null,
-          "headline": "US congresswoman demands daily votes to end Iran war",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-24T06:39+00:00"
-          },
-          "outlet_names": [
-            "Mehr News"
-          ],
-          "camps": [
-            "iranian"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "note": "12 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "11 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1248,7 +1251,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-25T02:04:34.523335+00:00",
+    "last_success": "2026-12-25T02:36:53.625315+00:00",
     "last_failure": null
   },
   "ok": true
