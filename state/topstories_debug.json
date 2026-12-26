@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:08:12.928964+00:00",
+  "updated": "2026-12-26T00:22:26.398062+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -31,7 +31,7 @@
         "Middle East Eye": {
           "headlines": 5,
           "lang": "en",
-          "stale": false,
+          "stale": true,
           "error": null
         },
         "Al Arabiya": {
@@ -49,7 +49,7 @@
         "Al Mayadeen": {
           "headlines": 5,
           "lang": "ar",
-          "stale": false,
+          "stale": true,
           "error": null
         },
         "IRNA": {
@@ -67,13 +67,13 @@
         "Iran International": {
           "headlines": 5,
           "lang": "en",
-          "stale": false,
+          "stale": true,
           "error": null
         },
         "Jordan Times": {
           "headlines": 5,
           "lang": "en",
-          "stale": false,
+          "stale": true,
           "error": null
         },
         "L'Orient Today": {
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-26T00:06:11.009506+00:00"
+      "headlines_updated": "2026-12-26T00:20:44.216840+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 5,
+        "dropped_stale": 6,
         "dropped_no_english": 35,
-        "title_native": 86,
+        "title_native": 85,
         "in": 126,
-        "kept": 86
+        "kept": 85
       },
       "translator": {
         "configured": true,
@@ -193,12 +193,17 @@
         },
         {
           "source": "Al Arabiya",
-          "title": "Two oil tankers attacked off Iraq’s Basra port",
+          "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
           "reason": "stale (older than 48h)"
         },
         {
-          "source": "Al Arabiya",
-          "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+          "source": "The New Arab",
+          "title": "Three Palestinians killed in latest Israeli strikes on Gaza",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "The New Arab",
+          "title": "Israeli forces abduct five men in southwestern Syria",
           "reason": "stale (older than 48h)"
         },
         {
@@ -313,11 +318,6 @@
         },
         {
           "source": "Al-Akhbar",
-          "title": "فنلندا: صاروخ كروز روسي اخترق أجواءنا",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Al-Akhbar",
           "title": "عيسى بشأن احتمال تدخل عسكري أميركي في لبنان: نأمل ألا تصل الأمور إلى هذا الحدّ",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
@@ -334,6 +334,11 @@
         {
           "source": "Al-Akhbar",
           "title": "لابيد يعلن موعد افتتاح السفارة الإسرائيلية في الرباط",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Al-Akhbar",
+          "title": "الخطيب يدعو إلى حوار وطني ويحذّر من استبعاد المكوّن الشيعي",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -389,8 +394,8 @@
       ]
     },
     "relevance": {
-      "in": 86,
-      "kept": 56,
+      "in": 85,
+      "kept": 54,
       "dropped": [
         {
           "source": "Al Arabiya",
@@ -540,8 +545,8 @@
           "reason": "no security/geopolitics signal"
         },
         {
-          "source": "Gulf News",
-          "title": "Israel rethinks Iran strategy as Eisenkot questions 'regime change'",
+          "source": "Arab News",
+          "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -559,6 +564,13 @@
           "sec": 0,
           "off": 0,
           "reason": "disaster/accident with no conflict dimension"
+        },
+        {
+          "source": "Gulf News",
+          "title": "Israel rethinks Iran strategy as Eisenkot questions 'regime change'",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
         },
         {
           "source": "Hürriyet Daily News",
@@ -606,14 +618,15 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 35,
+      "clusters": 36,
       "sizes": [
         5,
         4,
         4,
-        4,
-        4,
-        4,
+        3,
+        3,
+        2,
+        2,
         2,
         2,
         1,
@@ -652,6 +665,57 @@
       "candidates": [
         {
           "selected_rank": 1,
+          "headline": "Russia-Ukraine Christmas ceasefire expires",
+          "rank_key": {
+            "outlets": 4,
+            "camps": 3,
+            "newest": "2026-12-25T21:12+00:00"
+          },
+          "outlet_names": [
+            "Al Arabiya",
+            "Anadolu Agency",
+            "Jordan Times",
+            "TRT World"
+          ],
+          "camps": [
+            "panarab",
+            "levant",
+            "turkish"
+          ],
+          "members": 4,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Anadolu Agency",
+            "title": "Russia-Ukraine Christmas ceasefire expires",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (ukraine)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Al Arabiya",
+                "title": "Ukraine Christmas truce starts after day of massive Russian attacks",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "Jordan Times",
+                "title": "Ukraine and Russia say Christmas truce largely holding",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "TRT World",
+                "title": "Russia, Ukraine trade accusations over Christmas ceasefire violations, exchange ",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 2,
           "headline": "Iran designates the Australian Navy as a ‘terrorist organization’",
           "rank_key": {
             "outlets": 4,
@@ -700,7 +764,7 @@
           }
         },
         {
-          "selected_rank": 2,
+          "selected_rank": 3,
           "headline": "Syria, Russia hold talks on future of Moscow's military presence",
           "rank_key": {
             "outlets": 3,
@@ -717,7 +781,7 @@
             "levant",
             "turkish"
           ],
-          "members": 4,
+          "members": 3,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -732,11 +796,6 @@
             ],
             "passed_over": [
               {
-                "source": "The New Arab",
-                "title": "Three killed after car explodes in Syrian capital Damascus",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
                 "source": "SANA",
                 "title": "Türkiye condemns deadly explosion in Damascus, expresses solidarity with Syria",
                 "rejected_by": "older than the story's newest wave"
@@ -745,151 +804,7 @@
           }
         },
         {
-          "selected_rank": 3,
-          "headline": "Israeli settlers attack Palestinian farmer ploughing his land in occupied West Bank",
-          "rank_key": {
-            "outlets": 3,
-            "camps": 3,
-            "newest": "2026-12-25T19:30+00:00"
-          },
-          "outlet_names": [
-            "Anadolu Agency",
-            "Middle East Eye",
-            "WAFA News"
-          ],
-          "camps": [
-            "panarab",
-            "levant",
-            "turkish"
-          ],
-          "members": 4,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Middle East Eye",
-            "title": "Israeli settlers attack Palestinian farmer ploughing his land in occupied West Bank",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (westbank)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "WAFA News",
-                "title": "Israeli planning committees to discuss plans for over 1,000 settlement units in ",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "Anadolu Agency",
-                "title": "11 Palestinians injured in Israeli occupiers’ attack, West Bank raid",
-                "rejected_by": "loaded/partisan wording"
-              }
-            ]
-          }
-        },
-        {
           "selected_rank": 4,
-          "headline": "Houthi attacks damage 121 houses in Yemen's Taiz since October",
-          "rank_key": {
-            "outlets": 3,
-            "camps": 3,
-            "newest": "2026-12-25T18:21+00:00"
-          },
-          "outlet_names": [
-            "Arab News",
-            "Middle East Eye",
-            "SANA"
-          ],
-          "camps": [
-            "gulf",
-            "panarab",
-            "levant"
-          ],
-          "members": 4,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Middle East Eye",
-            "title": "Houthi attacks damage 121 houses in Yemen's Taiz since October",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (yemen)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "Middle East Eye",
-                "title": "Attacks by Yemen's Houthis injure civilians in Taiz as clashes continue with Sau",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "SANA",
-                "title": "Houthi militia attacks injure eight civilians in Taiz, coalition reports airstri",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "Arab News",
-                "title": "Children among 21 civilians killed in Houthi attacks on Yemen’s Taiz, rights gro",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": 5,
-          "headline": "Russia-Ukraine Christmas ceasefire expires",
-          "rank_key": {
-            "outlets": 3,
-            "camps": 2,
-            "newest": "2026-12-25T21:12+00:00"
-          },
-          "outlet_names": [
-            "Anadolu Agency",
-            "Jordan Times",
-            "TRT World"
-          ],
-          "camps": [
-            "levant",
-            "turkish"
-          ],
-          "members": 4,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Anadolu Agency",
-            "title": "Russia-Ukraine Christmas ceasefire expires",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (ukraine)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "Jordan Times",
-                "title": "Ukraine and Russia say Christmas truce largely holding",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "TRT World",
-                "title": "Ukraine and Russia say Christmas truce holds despite violations",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "TRT World",
-                "title": "Russia, Ukraine trade accusations over Christmas ceasefire violations, exchange ",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": null,
           "headline": "Iran says 2 tankers hit mines, catch fire west of Strait of Hormuz",
           "rank_key": {
             "outlets": 3,
@@ -930,14 +845,128 @@
                 "rejected_by": "older than the story's newest wave"
               },
               {
-                "source": "IRNA",
-                "title": "Iran Army shoots down US MQM-170 drone over Strait of Hormuz",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
                 "source": "Mehr News",
                 "title": "Two more violating tankers catch fire in Strait of Hormuz",
                 "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 5,
+          "headline": "Israeli settlers attack Palestinian farmer ploughing his land in occupied West Bank",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2026-12-25T19:30+00:00"
+          },
+          "outlet_names": [
+            "Middle East Eye",
+            "WAFA News"
+          ],
+          "camps": [
+            "panarab",
+            "levant"
+          ],
+          "members": 2,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Middle East Eye",
+            "title": "Israeli settlers attack Palestinian farmer ploughing his land in occupied West Bank",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (westbank)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "WAFA News",
+                "title": "Israeli planning committees to discuss plans for over 1,000 settlement units in ",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": null,
+          "headline": "Houthi attacks damage 121 houses in Yemen's Taiz since October",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2026-12-25T18:21+00:00"
+          },
+          "outlet_names": [
+            "Middle East Eye",
+            "SANA"
+          ],
+          "camps": [
+            "panarab",
+            "levant"
+          ],
+          "members": 3,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Middle East Eye",
+            "title": "Houthi attacks damage 121 houses in Yemen's Taiz since October",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (yemen)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Middle East Eye",
+                "title": "Attacks by Yemen's Houthis injure civilians in Taiz as clashes continue with Sau",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "SANA",
+                "title": "Houthi militia attacks injure eight civilians in Taiz, coalition reports airstri",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": null,
+          "headline": "Funeral bombing kills at least 14 mourners in northwestern Pakistan",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2026-12-24T12:14+00:00"
+          },
+          "outlet_names": [
+            "Gulf News",
+            "TRT World"
+          ],
+          "camps": [
+            "gulf",
+            "turkish"
+          ],
+          "members": 2,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Gulf News",
+            "title": "Funeral bombing kills at least 14 mourners in northwestern Pakistan",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (funeral)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "TRT World",
+                "title": "Terrorist attack at funeral in northwestern Pakistan kills at least 27",
+                "rejected_by": "loaded/partisan wording"
               }
             ]
           }
@@ -1101,17 +1130,17 @@
         },
         {
           "selected_rank": null,
-          "headline": "Iraqis to protest outside Iran embassy over attacks on tankers",
+          "headline": "Ten Palestinians injured by tear gas during Israeli forces' raid on Nablus",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2026-12-25T12:01+00:00"
+            "newest": "2026-12-25T14:59+00:00"
           },
           "outlet_names": [
-            "The New Arab"
+            "WAFA News"
           ],
           "camps": [
-            "panarab"
+            "levant"
           ],
           "members": 1,
           "qualified": false,
@@ -1209,17 +1238,17 @@
         },
         {
           "selected_rank": null,
-          "headline": "US denies striking Iran-backed militia vehicles in Iraq as five die",
+          "headline": "Jordan condemns car bomb in Damascus, reaffirms solidarity",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2026-12-24T23:41+00:00"
+            "newest": "2026-12-24T20:57+00:00"
           },
           "outlet_names": [
-            "Gulf News"
+            "Jordan Times"
           ],
           "camps": [
-            "gulf"
+            "levant"
           ],
           "members": 1,
           "qualified": false,
@@ -1244,7 +1273,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-26T00:08:14.180004+00:00",
+    "last_success": "2026-12-26T00:22:30.817579+00:00",
     "last_failure": null
   },
   "ok": true
