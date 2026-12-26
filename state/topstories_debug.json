@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:15:58.231940+00:00",
+  "updated": "2026-12-26T06:24:05.880357+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -167,20 +167,20 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-26T06:13:22.926357+00:00"
+      "headlines_updated": "2026-12-26T06:21:45.550855+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 6,
+        "dropped_stale": 5,
         "dropped_no_english": 34,
-        "title_native": 86,
+        "title_native": 87,
         "in": 126,
-        "kept": 86
+        "kept": 87
       },
       "translator": {
         "configured": true,
         "region": "uaenorth",
-        "requested": 33,
+        "requested": 32,
         "translated": 0,
         "cached": 735,
         "error": "HTTP 401: {\"error\":{\"code\":401001,\"message\":\"The request is not authorized because credentials are missing or invalid.\"}}"
@@ -204,11 +204,6 @@
         {
           "source": "Jordan Times",
           "title": "Police say 88 wanted suspects arrested in nationwide raids",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "Jordan Times",
-          "title": "Athletes run laps for days in world's weirdest race",
           "reason": "stale (older than 48h)"
         },
         {
@@ -298,6 +293,11 @@
         },
         {
           "source": "Al Mayadeen",
+          "title": "سفير إيران في بغداد: الالتزام بالتفاهمات بين الحكومة والمقاومة ضمانة لاستقرار العراق",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Al Mayadeen",
           "title": "الجيش الإيراني: تعرض 4 ناقلات نفط لحرائق إثر اصطدامها بألغام في مضيق هرمز",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
@@ -309,11 +309,6 @@
         {
           "source": "Al Mayadeen",
           "title": "حرس الثورة: عدد ناقلات النفط المخالفة التي اصطدمت بألغام بمضيق هرمز اليوم يرتفع إلى 4",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Al Mayadeen",
-          "title": "كتائب حزب الله: استهدفنا القاعدة الأميركية في الكويت رداً على العدوان على العراق",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -389,8 +384,8 @@
       ]
     },
     "relevance": {
-      "in": 86,
-      "kept": 59,
+      "in": 87,
+      "kept": 60,
       "dropped": [
         {
           "source": "The New Arab",
@@ -402,6 +397,13 @@
         {
           "source": "IRNA",
           "title": "Ghalibaf: Iran-China ties must elevate from mere trade to joint value chains",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Mehr News",
+          "title": "US trapped in miscalculations in dealing with Iran",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -498,13 +500,6 @@
           "reason": "no security/geopolitics signal"
         },
         {
-          "source": "SANA",
-          "title": "Study finds social interaction boosts energy and reduces fatigue",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
           "source": "Syria Direct",
           "title": "Bowing to a King? How far will Syria go to defend Saudi Arabia?",
           "sec": 0,
@@ -585,19 +580,22 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 38,
+      "clusters": 41,
       "sizes": [
-        8,
+        5,
         4,
         4,
+        4,
         2,
         2,
         2,
         2,
         2,
         2,
-        2,
-        2,
+        1,
+        1,
+        1,
+        1,
         1,
         1,
         1,
@@ -634,6 +632,42 @@
       "candidates": [
         {
           "selected_rank": 1,
+          "headline": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
+          "rank_key": {
+            "outlets": 4,
+            "camps": 4,
+            "newest": "2026-12-25T20:37+00:00"
+          },
+          "outlet_names": [
+            "Arab News",
+            "Jordan Times",
+            "Mehr News",
+            "Middle East Eye"
+          ],
+          "camps": [
+            "gulf",
+            "panarab",
+            "iranian",
+            "levant"
+          ],
+          "members": 4,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Middle East Eye",
+            "title": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 2 of the story's dominant entities (hezbollah, kuwait)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": []
+          }
+        },
+        {
+          "selected_rank": 2,
           "headline": "Iran designates the Australian Navy as a ‘terrorist organization’",
           "rank_key": {
             "outlets": 4,
@@ -682,7 +716,7 @@
           }
         },
         {
-          "selected_rank": 2,
+          "selected_rank": 3,
           "headline": "Finland reports suspected airspace breach by Russian military plane",
           "rank_key": {
             "outlets": 4,
@@ -726,28 +760,27 @@
           }
         },
         {
-          "selected_rank": 3,
-          "headline": "Yet two violating tankers explode in w Hormuz after mines hit",
+          "selected_rank": 4,
+          "headline": "Four oil tankers hit by naval mines in Strait of Hormuz since early Friday",
           "rank_key": {
-            "outlets": 3,
+            "outlets": 2,
             "camps": 2,
-            "newest": "2026-12-26T05:52+00:00"
+            "newest": "2026-12-26T05:32+00:00"
           },
           "outlet_names": [
             "Anadolu Agency",
-            "IRNA",
-            "Mehr News"
+            "IRNA"
           ],
           "camps": [
             "iranian",
             "turkish"
           ],
-          "members": 8,
+          "members": 5,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Mehr News",
-            "title": "Yet two violating tankers explode in w Hormuz after mines hit",
+            "source": "IRNA",
+            "title": "Four oil tankers hit by naval mines in Strait of Hormuz since early Friday",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
@@ -767,20 +800,20 @@
                 "rejected_by": "older than the story's newest wave"
               },
               {
-                "source": "Mehr News",
-                "title": "Two more violating tankers catch fire in Strait of Hormuz",
+                "source": "Anadolu Agency",
+                "title": "Iran says 2 tankers hit mines, catch fire west of Strait of Hormuz",
                 "rejected_by": "older than the story's newest wave"
               },
               {
                 "source": "Anadolu Agency",
-                "title": "Iran says 2 tankers hit mines, catch fire west of Strait of Hormuz",
+                "title": "Iran says 2 tankers hit mines, catch fire east of Strait of Hormuz",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
           }
         },
         {
-          "selected_rank": 4,
+          "selected_rank": 5,
           "headline": "Story of Yemen: Divided lands, sectarian politics and rise of Houthis",
           "rank_key": {
             "outlets": 2,
@@ -815,38 +848,6 @@
                 "rejected_by": "older than the story's newest wave"
               }
             ]
-          }
-        },
-        {
-          "selected_rank": 5,
-          "headline": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 2,
-            "newest": "2026-12-25T20:03+00:00"
-          },
-          "outlet_names": [
-            "Arab News",
-            "Middle East Eye"
-          ],
-          "camps": [
-            "gulf",
-            "panarab"
-          ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Middle East Eye",
-            "title": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 2 of the story's dominant entities (hezbollah, kuwait)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": []
           }
         },
         {
@@ -925,7 +926,7 @@
           "rank_key": {
             "outlets": 2,
             "camps": 2,
-            "newest": "2026-12-24T21:10+00:00"
+            "newest": "2026-12-24T21:12+00:00"
           },
           "outlet_names": [
             "Arab News",
@@ -954,38 +955,6 @@
                 "rejected_by": "older than the story's newest wave"
               }
             ]
-          }
-        },
-        {
-          "selected_rank": null,
-          "headline": "Funeral bombing kills at least 14 mourners in northwestern Pakistan",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 2,
-            "newest": "2026-12-24T12:57+00:00"
-          },
-          "outlet_names": [
-            "Gulf News",
-            "Mehr News"
-          ],
-          "camps": [
-            "gulf",
-            "iranian"
-          ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Gulf News",
-            "title": "Funeral bombing kills at least 14 mourners in northwestern Pakistan",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (funeral)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": []
           }
         },
         {
@@ -1049,6 +1018,24 @@
             ],
             "passed_over": []
           }
+        },
+        {
+          "selected_rank": null,
+          "headline": "13 Killed, 7 injured in fire at nursing home in Brazil",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-26T06:17+00:00"
+          },
+          "outlet_names": [
+            "SANA"
+          ],
+          "camps": [
+            "levant"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
         },
         {
           "selected_rank": null,
@@ -1232,42 +1219,24 @@
         },
         {
           "selected_rank": null,
-          "headline": "Palestinian killed, others wounded in Israeli drone strike in central Gaza",
+          "headline": "IRGC sends Christmas message to Americans",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2026-12-25T09:09+00:00"
+            "newest": "2026-12-25T10:01+00:00"
           },
           "outlet_names": [
-            "WAFA News"
+            "Mehr News"
           ],
           "camps": [
-            "levant"
+            "iranian"
           ],
           "members": 1,
           "qualified": false,
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "selected_rank": null,
-          "headline": "Two Palestinians injured by Israeli gunfire during raid on Al-Bireh",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-25T07:13+00:00"
-          },
-          "outlet_names": [
-            "WAFA News"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "note": "15 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "19 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1285,7 +1254,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-26T06:16:03.957598+00:00",
+    "last_success": "2026-12-26T06:24:08.572803+00:00",
     "last_failure": null
   },
   "ok": true
