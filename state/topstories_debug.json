@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:59:17.623901+00:00",
+  "updated": "2026-12-27T22:31:08.709632+00:00",
   "stages": {
     "fetch": {
       "items": 127,
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-27T21:57:10.288524+00:00"
+      "headlines_updated": "2026-12-27T22:29:08.096282+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 10,
+        "dropped_stale": 9,
         "dropped_no_english": 34,
-        "title_native": 83,
+        "title_native": 84,
         "in": 127,
-        "kept": 83
+        "kept": 84
       },
       "translator": {
         "configured": true,
@@ -229,11 +229,6 @@
         {
           "source": "TRT World",
           "title": "Kiev under missile attack after Christmas truce between Russia, Ukraine ends",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "TRT World",
-          "title": "Türkiye's KAAN fighter jet moves closer to mass production",
           "reason": "stale (older than 48h)"
         },
         {
@@ -338,22 +333,22 @@
         },
         {
           "source": "Al-Akhbar",
+          "title": "هل حركات التحرّر ممكنة في عصر الذكاء الاصطناعي؟",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Al-Akhbar",
+          "title": "اشتعال الحدود الشرقية | إثيوبيا - السودان: وقوع المحظور",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Al-Akhbar",
           "title": "ترامب سيمنع المهاجرين الصوماليين من تحويل الأموال إلى بلادهم",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
           "source": "Al-Akhbar",
-          "title": "مجلس الأمن والدفاع السوداني يعلن إثيوبيا «دولة معتدية»",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Al-Akhbar",
-          "title": "وزير الرياضة الألماني متفائل باستضافة «أولمبياد 2036»",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Al-Akhbar",
-          "title": "سوني ألوكو... أول مدرب أفريقي في تاريخ «بريميرليغ»",
+          "title": "صنعاء تعلن عن 4 عمليات عسكرية طالت أهدافاً في الرياض وجدة وجيزان",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -409,8 +404,8 @@
       ]
     },
     "relevance": {
-      "in": 83,
-      "kept": 59,
+      "in": 84,
+      "kept": 60,
       "dropped": [
         {
           "source": "Al Jazeera",
@@ -442,13 +437,6 @@
         },
         {
           "source": "Jordan Times",
-          "title": "Cabinet approves amendments to associations, natural resources laws",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "Jordan Times",
           "title": "Fayez: Jordan will remain resilient in face of terrorism, extremism",
           "sec": 0,
           "off": 0,
@@ -457,6 +445,13 @@
         {
           "source": "Jordan Times",
           "title": "Gov’t launches strategic projects worth over $10billion — Prime Minister",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Jordan Times",
+          "title": "Ayla hosts more than 56 events, attracts 1.7 million visitors in 2026",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -584,18 +579,15 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 35,
+      "clusters": 32,
       "sizes": [
+        10,
         8,
-        8,
-        6,
-        4,
+        7,
+        3,
+        3,
         2,
         2,
-        1,
-        1,
-        1,
-        1,
         1,
         1,
         1,
@@ -632,12 +624,13 @@
           "selected_rank": 1,
           "headline": "Lebanon condemns Israeli strikes after Hezbollah chief killed",
           "rank_key": {
-            "outlets": 6,
+            "outlets": 7,
             "camps": 3,
             "newest": "2026-12-27T16:22+00:00"
           },
           "outlet_names": [
             "Al Arabiya",
+            "Al Jazeera",
             "Arab News",
             "Gulf News",
             "IRNA",
@@ -649,7 +642,7 @@
             "panarab",
             "iranian"
           ],
-          "members": 8,
+          "members": 10,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -664,6 +657,11 @@
             ],
             "passed_over": [
               {
+                "source": "Al Jazeera",
+                "title": "1 , Trump says he ‘liked’ and ‘signed off on’ killing of Hezbollah commander",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
                 "source": "Middle East Eye",
                 "title": "Hezbollah confirms chief of staff Bilal Abou Issa killed in Israeli strike",
                 "rejected_by": "older than the story's newest wave"
@@ -677,17 +675,69 @@
                 "source": "IRNA",
                 "title": "Hezbollah confirms martyrdom of commander in Israeli strike near Beirut",
                 "rejected_by": "loaded/partisan wording"
-              },
-              {
-                "source": "Mehr News",
-                "title": "Hezbollah confirms martyrdom of its chief of staff",
-                "rejected_by": "loaded/partisan wording"
               }
             ]
           }
         },
         {
           "selected_rank": 2,
+          "headline": "Lebanese army reopens Beirut airport road after Hezbollah militia supporters blocked it",
+          "rank_key": {
+            "outlets": 5,
+            "camps": 3,
+            "newest": "2026-12-27T19:23+00:00"
+          },
+          "outlet_names": [
+            "Al Arabiya",
+            "Arab News",
+            "L'Orient Today",
+            "SANA",
+            "The New Arab"
+          ],
+          "camps": [
+            "gulf",
+            "panarab",
+            "levant"
+          ],
+          "members": 7,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "SANA",
+            "title": "Lebanese army reopens Beirut airport road after Hezbollah militia supporters blocked it",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (hezbollah)",
+              "neutral-by-default outlet",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Al Arabiya",
+                "title": "Hezbollah supporters block Beirut airport roads as anti-govt protests resume",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "The New Arab",
+                "title": "Hezbollah blocks Beirut airport roads as protests resume",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "PROTEST Road closures resume in Beirut, Bekaa after Hezbollah military chief's f",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "Lebanon Hezbollah vows to continue protests after lifting airport road blockade ",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 3,
           "headline": "Saudi Arabia vows firm response after Houthi attack on Jeddah power station",
           "rank_key": {
             "outlets": 5,
@@ -744,94 +794,43 @@
           }
         },
         {
-          "selected_rank": 3,
-          "headline": "Lebanese army reopens Beirut airport road after Hezbollah militia supporters blocked it",
+          "selected_rank": 4,
+          "headline": "Finland confirms missile that violated its airspace was Russian Kh-101 cruise missile",
           "rank_key": {
-            "outlets": 4,
+            "outlets": 3,
             "camps": 2,
-            "newest": "2026-12-27T19:23+00:00"
+            "newest": "2026-12-27T20:43+00:00"
           },
           "outlet_names": [
             "Al Arabiya",
-            "L'Orient Today",
-            "SANA",
-            "The New Arab"
+            "Anadolu Agency",
+            "TRT World"
           ],
           "camps": [
             "panarab",
-            "levant"
+            "turkish"
           ],
-          "members": 6,
+          "members": 3,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "SANA",
-            "title": "Lebanese army reopens Beirut airport road after Hezbollah militia supporters blocked it",
+            "source": "Anadolu Agency",
+            "title": "Finland confirms missile that violated its airspace was Russian Kh-101 cruise missile",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (hezbollah)",
-              "neutral-by-default outlet",
+              "mainstream outlet phrasing",
               "outlet's own English headline"
             ],
             "passed_over": [
               {
                 "source": "Al Arabiya",
-                "title": "Hezbollah supporters block Beirut airport roads as anti-govt protests resume",
+                "title": "New airspace violation in Finland, object shot down earlier likely Russian cruis",
                 "rejected_by": "older than the story's newest wave"
               },
               {
-                "source": "The New Arab",
-                "title": "Hezbollah blocks Beirut airport roads as protests resume",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "L'Orient Today",
-                "title": "PROTEST Road closures resume in Beirut, Bekaa after Hezbollah military chief's f",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "L'Orient Today",
-                "title": "Lebanon Hezbollah vows to continue protests after lifting airport road blockade ",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": 4,
-          "headline": "Iran to unveil up to 25 nuclear achievements by 2028",
-          "rank_key": {
-            "outlets": 3,
-            "camps": 2,
-            "newest": "2026-12-27T09:30+00:00"
-          },
-          "outlet_names": [
-            "Al Jazeera",
-            "IRNA",
-            "Mehr News"
-          ],
-          "camps": [
-            "panarab",
-            "iranian"
-          ],
-          "members": 4,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Mehr News",
-            "title": "Iran to unveil up to 25 nuclear achievements by 2028",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (nuclear)",
-              "state/partisan outlet (last resort)",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "Al Jazeera",
-                "title": "1 , Trump questions Iran’s claims of ‘stronger than before’ nuclear activity",
+                "source": "TRT World",
+                "title": "Finland reports new suspected Russian plane violation following protest over dow",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -839,26 +838,25 @@
         },
         {
           "selected_rank": 5,
-          "headline": "Ethiopia rejects Sudan's accusations of supporting RSF attacks",
+          "headline": "US lawmakers warn Trump against 'unauthorized military action' in Cuba",
           "rank_key": {
             "outlets": 2,
-            "camps": 2,
-            "newest": "2026-12-26T15:10+00:00"
+            "camps": 1,
+            "newest": "2026-12-27T20:17+00:00"
           },
           "outlet_names": [
-            "Arab News",
-            "The New Arab"
+            "Anadolu Agency",
+            "TRT World"
           ],
           "camps": [
-            "gulf",
-            "panarab"
+            "turkish"
           ],
           "members": 2,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "The New Arab",
-            "title": "Ethiopia rejects Sudan's accusations of supporting RSF attacks",
+            "source": "Anadolu Agency",
+            "title": "US lawmakers warn Trump against 'unauthorized military action' in Cuba",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
@@ -870,30 +868,30 @@
         },
         {
           "selected_rank": null,
-          "headline": "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
+          "headline": "Iran to unveil up to 25 nuclear achievements by 2028",
           "rank_key": {
             "outlets": 2,
             "camps": 1,
-            "newest": "2026-12-26T16:09+00:00"
+            "newest": "2026-12-27T09:30+00:00"
           },
           "outlet_names": [
-            "Al Arabiya",
-            "Middle East Eye"
+            "IRNA",
+            "Mehr News"
           ],
           "camps": [
-            "panarab"
+            "iranian"
           ],
-          "members": 2,
+          "members": 3,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Middle East Eye",
-            "title": "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
+            "source": "Mehr News",
+            "title": "Iran to unveil up to 25 nuclear achievements by 2028",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (hezbollah)",
-              "mainstream outlet phrasing",
+              "names 1 of the story's dominant entities (nuclear)",
+              "state/partisan outlet (last resort)",
               "outlet's own English headline"
             ],
             "passed_over": []
@@ -937,24 +935,6 @@
         },
         {
           "selected_rank": null,
-          "headline": "One killed, others wounded in Israeli bombardment west of Jabalia camp",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-27T21:39+00:00"
-          },
-          "outlet_names": [
-            "WAFA News"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
           "headline": "World economy is being reshaped by security politics",
           "rank_key": {
             "outlets": 1,
@@ -963,24 +943,6 @@
           },
           "outlet_names": [
             "Daily Sabah"
-          ],
-          "camps": [
-            "turkish"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "Finland confirms missile that violated its airspace was Russian Kh-101 cruise missile",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-27T20:43+00:00"
-          },
-          "outlet_names": [
-            "Anadolu Agency"
           ],
           "camps": [
             "turkish"
@@ -1009,17 +971,17 @@
         },
         {
           "selected_rank": null,
-          "headline": "US urged Iran to hold direct talks 'within days' to avoid escalation: Report",
+          "headline": "Army chief, Syrian counterpart discuss military cooperation",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2026-12-27T20:14+00:00"
+            "newest": "2026-12-27T20:26+00:00"
           },
           "outlet_names": [
-            "Anadolu Agency"
+            "Jordan Times"
           ],
           "camps": [
-            "turkish"
+            "levant"
           ],
           "members": 1,
           "qualified": false,
@@ -1027,11 +989,11 @@
         },
         {
           "selected_rank": null,
-          "headline": "US lawmakers warn Trump against 'unauthorized military action' in Cuba",
+          "headline": "US urged Iran to hold direct talks 'within days' to avoid escalation: Report",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2026-12-27T18:36+00:00"
+            "newest": "2026-12-27T20:14+00:00"
           },
           "outlet_names": [
             "Anadolu Agency"
@@ -1116,7 +1078,43 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "17 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "selected_rank": null,
+          "headline": "100 arrested, 31 police injured as anti-government protests turn violent in Tel Aviv",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-27T12:38+00:00"
+          },
+          "outlet_names": [
+            "Gulf News"
+          ],
+          "camps": [
+            "gulf"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
+          "headline": "From Kalashnikovs to Kebabs",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-27T12:14+00:00"
+          },
+          "outlet_names": [
+            "Syria Direct"
+          ],
+          "camps": [
+            "levant"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "note": "14 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1134,7 +1132,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-27T21:59:20.558376+00:00",
+    "last_success": "2026-12-27T22:31:11.529767+00:00",
     "last_failure": null
   },
   "ok": true
