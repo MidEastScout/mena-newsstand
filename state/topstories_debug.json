@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:15:15.552829+00:00",
+  "updated": "2026-12-30T04:46:41.136137+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-30T04:13:08.631095+00:00"
+      "headlines_updated": "2026-12-30T04:44:52.651124+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 13,
+        "dropped_stale": 14,
         "dropped_no_english": 34,
-        "title_native": 79,
+        "title_native": 78,
         "in": 126,
-        "kept": 79
+        "kept": 78
       },
       "translator": {
         "configured": true,
@@ -209,6 +209,11 @@
         {
           "source": "The New Arab",
           "title": "Hundred arrested, 31 police injured in Israel's anti-gov riots",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "The New Arab",
+          "title": "Israeli forces kill 11, including child, in Gaza: civil defence",
           "reason": "stale (older than 48h)"
         },
         {
@@ -424,23 +429,9 @@
       ]
     },
     "relevance": {
-      "in": 79,
-      "kept": 52,
+      "in": 78,
+      "kept": 53,
       "dropped": [
-        {
-          "source": "Middle East Eye",
-          "title": "Israel to promote children's mental health at Unicef after killing nearly 22,000 children in Gaza",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "The New Arab",
-          "title": "Israel joins UNICEF board despite UN blacklist over child abuses",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
         {
           "source": "Mehr News",
           "title": "US seeking to cover up its failure on Iran by attacking Cuba",
@@ -620,17 +611,18 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 33,
+      "clusters": 34,
       "sizes": [
-        7,
+        6,
         4,
         4,
+        3,
         3,
         2,
         2,
         2,
         2,
-        2,
+        1,
         1,
         1,
         1,
@@ -666,12 +658,11 @@
           "selected_rank": 1,
           "headline": "Tanker struck by unknown projectile in Strait of Hormuz: UKMTO",
           "rank_key": {
-            "outlets": 6,
-            "camps": 4,
+            "outlets": 5,
+            "camps": 3,
             "newest": "2026-12-30T02:15+00:00"
           },
           "outlet_names": [
-            "Al Jazeera",
             "Anadolu Agency",
             "IRNA",
             "Mehr News",
@@ -679,12 +670,11 @@
             "TRT World"
           ],
           "camps": [
-            "panarab",
             "iranian",
             "levant",
             "turkish"
           ],
-          "members": 7,
+          "members": 6,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -698,11 +688,6 @@
               "outlet's own English headline"
             ],
             "passed_over": [
-              {
-                "source": "Al Jazeera",
-                "title": "4 , Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-                "rejected_by": "older than the story's newest wave"
-              },
               {
                 "source": "IRNA",
                 "title": "Iran condemns South Korea’s expanded naval mission near Hormuz as complicity in ",
@@ -767,6 +752,44 @@
         },
         {
           "selected_rank": 3,
+          "headline": "Two US F-16 fighter jets collide on ground at Arizona airport",
+          "rank_key": {
+            "outlets": 3,
+            "camps": 2,
+            "newest": "2026-12-29T23:55+00:00"
+          },
+          "outlet_names": [
+            "Al Jazeera",
+            "Anadolu Agency",
+            "TRT World"
+          ],
+          "camps": [
+            "panarab",
+            "turkish"
+          ],
+          "members": 3,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "TRT World",
+            "title": "Two US F-16 fighter jets collide on ground at Arizona airport",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Al Jazeera",
+                "title": "4 , Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 4,
           "headline": "Israel carries out more strikes in Lebanon a day after killing Hezbollah commander",
           "rank_key": {
             "outlets": 3,
@@ -815,7 +838,7 @@
           }
         },
         {
-          "selected_rank": 4,
+          "selected_rank": 5,
           "headline": "Gaza war death toll reaches 75,000, health ministry says",
           "rank_key": {
             "outlets": 3,
@@ -858,7 +881,7 @@
           }
         },
         {
-          "selected_rank": 5,
+          "selected_rank": null,
           "headline": "Saudi Arabia vows to defend its people against missile, drone attacks",
           "rank_key": {
             "outlets": 2,
@@ -879,37 +902,6 @@
           "representative": {
             "source": "Arab News",
             "title": "Saudi Arabia vows to defend its people against missile, drone attacks",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": []
-          }
-        },
-        {
-          "selected_rank": null,
-          "headline": "Cuba cuts diplomatic ties with US after strikes on Havana, seeks urgent UN talks",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 2,
-            "newest": "2026-12-28T18:07+00:00"
-          },
-          "outlet_names": [
-            "SANA",
-            "TRT World"
-          ],
-          "camps": [
-            "levant",
-            "turkish"
-          ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "TRT World",
-            "title": "Cuba cuts diplomatic ties with US after strikes on Havana, seeks urgent UN talks",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
@@ -989,11 +981,11 @@
         },
         {
           "selected_rank": null,
-          "headline": "Two F-16 fighter jets collide at Arizona’s Tucson International Airport",
+          "headline": "Tanker struck by unknown projectile at Saudi Arabia’s Jizan refinery: UKMTO",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2026-12-29T21:51+00:00"
+            "newest": "2026-12-30T04:34+00:00"
           },
           "outlet_names": [
             "Anadolu Agency"
@@ -1051,24 +1043,6 @@
           },
           "outlet_names": [
             "Daily Sabah"
-          ],
-          "camps": [
-            "turkish"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "'Arrogance, brutality': Iranian supreme leader slams US attack on Cuba",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-29T20:52+00:00"
-          },
-          "outlet_names": [
-            "Anadolu Agency"
           ],
           "camps": [
             "turkish"
@@ -1169,6 +1143,24 @@
         },
         {
           "selected_rank": null,
+          "headline": "Over 100 international law experts condemn US attack on Cuba as ‘act of aggression’",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-29T13:42+00:00"
+          },
+          "outlet_names": [
+            "Middle East Eye"
+          ],
+          "camps": [
+            "panarab"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "Advanced US drone discovered off coast of Qeshm: IRGC",
           "rank_key": {
             "outlets": 1,
@@ -1204,7 +1196,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "13 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "14 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1222,7 +1214,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-30T04:15:23.212617+00:00",
+    "last_success": "2026-12-30T04:46:48.419498+00:00",
     "last_failure": null
   },
   "ok": true
