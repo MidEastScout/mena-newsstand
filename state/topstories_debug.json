@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:10:33.210051+00:00",
+  "updated": "2026-12-31T00:41:37.887790+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -67,7 +67,7 @@
         "Iran International": {
           "headlines": 5,
           "lang": "en",
-          "stale": false,
+          "stale": true,
           "error": null
         },
         "Jordan Times": {
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-31T00:08:26.384783+00:00"
+      "headlines_updated": "2026-12-31T00:39:49.383924+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 12,
+        "dropped_stale": 10,
         "dropped_no_english": 35,
-        "title_native": 79,
+        "title_native": 81,
         "in": 126,
-        "kept": 79
+        "kept": 81
       },
       "translator": {
         "configured": true,
@@ -193,7 +193,7 @@
         },
         {
           "source": "Al Arabiya",
-          "title": "Trump warns of further action against Cuba as Rubio prepares talks with Havana",
+          "title": "Saudi-led coalition rejects Houthi claims of Sanaa palace strike",
           "reason": "stale (older than 48h)"
         },
         {
@@ -222,11 +222,6 @@
           "reason": "stale (older than 48h)"
         },
         {
-          "source": "Arab News",
-          "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-          "reason": "stale (older than 48h)"
-        },
-        {
           "source": "Gulf News",
           "title": "Trump says US action against Cuba is not over, warns of further steps",
           "reason": "stale (older than 48h)"
@@ -239,11 +234,6 @@
         {
           "source": "TRT World",
           "title": "Death toll in Gaza hits 75,000 as Israel kills at least 6 more Palestinians despite truce deal",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "TRT World",
-          "title": "US strikes Cuba, Trump threatens further military action",
           "reason": "stale (older than 48h)"
         },
         {
@@ -424,12 +414,19 @@
       ]
     },
     "relevance": {
-      "in": 79,
-      "kept": 55,
+      "in": 81,
+      "kept": 53,
       "dropped": [
         {
           "source": "Al Jazeera",
           "title": "1 , ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "Netanyahu refuses to vacate state-owned 'prime ministerial' apartment",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -442,11 +439,25 @@
           "reason": "no security/geopolitics signal"
         },
         {
+          "source": "Al Arabiya",
+          "title": "Netanyahu refuses to vacate prime minister’s residence in Jerusalem: Report",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
           "source": "The New Arab",
           "title": "UAE orders trial of flydubai co-pilot over crash plan in Israel",
           "sec": 0,
           "off": 0,
           "reason": "disaster/accident with no conflict dimension"
+        },
+        {
+          "source": "The New Arab",
+          "title": "Netanyahu refuses to leave Israel's prime ministerial residence",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
         },
         {
           "source": "IRNA",
@@ -594,13 +605,21 @@
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "TRT World",
+          "title": "UNIFIL concludes Lebanon mandate and begins one-year withdrawal process",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
         }
       ]
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 37,
+      "clusters": 32,
       "sizes": [
+        6,
         6,
         5,
         3,
@@ -608,12 +627,6 @@
         2,
         2,
         2,
-        2,
-        2,
-        1,
-        1,
-        1,
-        1,
         1,
         1,
         1,
@@ -647,11 +660,11 @@
       "candidates": [
         {
           "selected_rank": 1,
-          "headline": "One killed and dozens wounded in Houthi missile attack on Taiz, local authorities say",
+          "headline": "US calls for immediate lifting of Houthi siege on Yemen’s Taiz city",
           "rank_key": {
             "outlets": 5,
             "camps": 3,
-            "newest": "2026-12-30T21:55+00:00"
+            "newest": "2026-12-31T00:09+00:00"
           },
           "outlet_names": [
             "Al Arabiya",
@@ -669,8 +682,8 @@
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Middle East Eye",
-            "title": "One killed and dozens wounded in Houthi missile attack on Taiz, local authorities say",
+            "source": "Anadolu Agency",
+            "title": "US calls for immediate lifting of Houthi siege on Yemen’s Taiz city",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
@@ -681,7 +694,17 @@
             "passed_over": [
               {
                 "source": "Al Jazeera",
-                "title": "3 , Iran war updates: Houthis bomb Jazan, dozens wounded in Yemen’s Taiz",
+                "title": "4 , Iran war updates: Houthis bomb Jazan, dozens wounded in Yemen’s Taiz",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "Al Arabiya",
+                "title": "Houthi ballistic missile attack kills, injures civilians in Taiz, Yemeni militar",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "SANA",
+                "title": "Civilians killed and injured in Houthi missile attack on Taiz neighbourhood",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -689,37 +712,42 @@
         },
         {
           "selected_rank": 2,
-          "headline": "Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy",
+          "headline": "Navy ops. to expand beyond Hormuz to Oman Sea, Indian Ocean",
           "rank_key": {
             "outlets": 4,
             "camps": 3,
-            "newest": "2026-12-30T20:36+00:00"
+            "newest": "2026-12-30T16:06+00:00"
           },
           "outlet_names": [
-            "Anadolu Agency",
+            "Al Jazeera",
             "Arab News",
             "IRNA",
             "Mehr News"
           ],
           "camps": [
             "gulf",
-            "iranian",
-            "turkish"
+            "panarab",
+            "iranian"
           ],
           "members": 6,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Anadolu Agency",
-            "title": "Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy",
+            "source": "Mehr News",
+            "title": "Navy ops. to expand beyond Hormuz to Oman Sea, Indian Ocean",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
               "names 1 of the story's dominant entities (hormuz)",
-              "mainstream outlet phrasing",
+              "state/partisan outlet (last resort)",
               "outlet's own English headline"
             ],
             "passed_over": [
+              {
+                "source": "Al Jazeera",
+                "title": "2 , More tankers ablaze in Strait of Hormuz as Trump weighs new Iran strikes",
+                "rejected_by": "older than the story's newest wave"
+              },
               {
                 "source": "IRNA",
                 "title": "Army spox vows crushing response to any US adventure in Strait of Hormuz",
@@ -734,17 +762,67 @@
                 "source": "Mehr News",
                 "title": "Iran warns new Hormuz adventure to cost US more",
                 "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "Arab News",
-                "title": "Tanker hit by projectile during Strait of Hormuz transit, UKMTO says",
-                "rejected_by": "older than the story's newest wave"
               }
             ]
           }
         },
         {
           "selected_rank": 3,
+          "headline": "Israeli forces injure several civilians, abduct two in southern Syria incursion",
+          "rank_key": {
+            "outlets": 3,
+            "camps": 3,
+            "newest": "2026-12-30T21:59+00:00"
+          },
+          "outlet_names": [
+            "Anadolu Agency",
+            "L'Orient Today",
+            "Middle East Eye"
+          ],
+          "camps": [
+            "panarab",
+            "levant",
+            "turkish"
+          ],
+          "members": 6,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Anadolu Agency",
+            "title": "Israeli forces injure several civilians, abduct two in southern Syria incursion",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (syria)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "L'Orient Today",
+                "title": "Evening recap: Israel strikes a bus in Tripoli; anti-Hezbollah MPs call for 'sec",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "IN THE PRESS Did former Syrian military personnel join Hezbollah in Lebanon?",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "YEAR ASSESSMENT Apples, war, strategy: Agriculture Ministry’s 2026 report Alexan",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "FOCUS Hezbollah demonstrations further complicate IMF negotiations Mounir YOUNES",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 4,
           "headline": "Two Palestinians killed in Israeli strike on home in central Gaza",
           "rank_key": {
             "outlets": 3,
@@ -788,7 +866,7 @@
           }
         },
         {
-          "selected_rank": 4,
+          "selected_rank": 5,
           "headline": "New Year's ceasefire between Russia, Ukraine goes into effect",
           "rank_key": {
             "outlets": 2,
@@ -826,86 +904,6 @@
           }
         },
         {
-          "selected_rank": 5,
-          "headline": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 2,
-            "newest": "2026-12-30T17:00+00:00"
-          },
-          "outlet_names": [
-            "L'Orient Today",
-            "Middle East Eye"
-          ],
-          "camps": [
-            "panarab",
-            "levant"
-          ],
-          "members": 3,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Middle East Eye",
-            "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (hezbollah)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "L'Orient Today",
-                "title": "FOCUS Hezbollah caught in the vise of Israel, the US... and Syria",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "L'Orient Today",
-                "title": "FOCUS Hezbollah demonstrations further complicate IMF negotiations Mounir YOUNES",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": null,
-          "headline": "Trump saw Israeli intelligence suggesting Cuba threat: Report",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 2,
-            "newest": "2026-12-30T08:36+00:00"
-          },
-          "outlet_names": [
-            "Al Arabiya",
-            "Arab News"
-          ],
-          "camps": [
-            "gulf",
-            "panarab"
-          ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Al Arabiya",
-            "title": "Trump saw Israeli intelligence suggesting Cuba threat: Report",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "Arab News",
-                "title": "Trump was briefed on Israeli intelligence asserting Cuba had received drones fro",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
-        },
-        {
           "selected_rank": null,
           "headline": "Two US F-16 fighter jets collide on ground at Arizona airport",
           "rank_key": {
@@ -934,6 +932,48 @@
               "outlet's own English headline"
             ],
             "passed_over": []
+          }
+        },
+        {
+          "selected_rank": null,
+          "headline": "Israel extends military seizure order over 17.897 dunams of land south of Nablus until 2029",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 1,
+            "newest": "2026-12-30T21:56+00:00"
+          },
+          "outlet_names": [
+            "Jordan Times",
+            "WAFA News"
+          ],
+          "camps": [
+            "levant"
+          ],
+          "members": 3,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "WAFA News",
+            "title": "Israel extends military seizure order over 17.897 dunams of land south of Nablus until 2029",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (westbank)",
+              "neutral-by-default outlet",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Jordan Times",
+                "title": "Palestinians say Israeli troops kill teen in occupied West Bank",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "WAFA News",
+                "title": "Germany reaffirms support for two-state solution, urges Israel to halt colonist ",
+                "rejected_by": "loaded/partisan wording"
+              }
+            ]
           }
         },
         {
@@ -992,11 +1032,11 @@
         },
         {
           "selected_rank": null,
-          "headline": "Israeli forces injure several civilians, abduct two in southern Syria incursion",
+          "headline": "Cuba ready for constructive relations with US based on mutual respect: Envoy",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2026-12-30T21:59+00:00"
+            "newest": "2026-12-30T22:16+00:00"
           },
           "outlet_names": [
             "Anadolu Agency"
@@ -1005,24 +1045,6 @@
             "turkish"
           ],
           "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "Israel extends military seizure order over 17.897 dunams of land south of Nablus until 2029",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-30T21:56+00:00"
-          },
-          "outlet_names": [
-            "WAFA News"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 2,
           "qualified": false,
           "why_not": "only 1 outlet — needs 2"
         },
@@ -1118,6 +1140,24 @@
         },
         {
           "selected_rank": null,
+          "headline": "2026 year in review: Jordan sustains humanitarian efforts in Gaza, West Bank, Lebanon, Syria",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-30T16:15+00:00"
+          },
+          "outlet_names": [
+            "Jordan Times"
+          ],
+          "camps": [
+            "levant"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "Iraq says progress made at prime minister’s crisis talks with Iran-backed militia",
           "rank_key": {
             "outlets": 1,
@@ -1189,7 +1229,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "17 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "12 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1207,7 +1247,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T00:10:36.651731+00:00",
+    "last_success": "2026-12-31T00:41:43.731559+00:00",
     "last_failure": null
   },
   "ok": true
