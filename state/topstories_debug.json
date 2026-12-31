@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:03:58.777331+00:00",
+  "updated": "2026-12-31T05:36:17.487555+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -37,7 +37,7 @@
         "Al Arabiya": {
           "headlines": 5,
           "lang": "en",
-          "stale": false,
+          "stale": true,
           "error": null
         },
         "The New Arab": {
@@ -167,12 +167,12 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-31T05:01:57.091770+00:00"
+      "headlines_updated": "2026-12-31T05:33:44.352671+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 4,
-        "dropped_no_english": 35,
+        "dropped_stale": 6,
+        "dropped_no_english": 33,
         "title_native": 87,
         "in": 126,
         "kept": 87
@@ -180,15 +180,25 @@
       "translator": {
         "configured": true,
         "region": "uaenorth",
-        "requested": 35,
+        "requested": 33,
         "translated": 0,
         "cached": 735,
         "error": "HTTP 401: {\"error\":{\"code\":401001,\"message\":\"The request is not authorized because credentials are missing or invalid.\"}}"
       },
       "dropped": [
         {
-          "source": "The New Arab",
-          "title": "Palestinian death toll from the Gaza war has reached 75,000",
+          "source": "Al-Akhbar",
+          "title": "حزب الله يدين العدوان الأميركي على كوبا... ومطالبات دولية بوقف التصعيد",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "WAFA News",
+          "title": "Columbia University students denounce opening of global center in Tel Aviv",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "Falastin al-Youm",
+          "title": "حزب الله يدين العدوان الأميركي على كوبا ويدعو الدول الحرة إلى مواجهة الهيمنة الأميركية",
           "reason": "stale (older than 48h)"
         },
         {
@@ -327,11 +337,6 @@
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
-          "source": "Al-Akhbar",
-          "title": "نضال علاء الدين: ابنة شهيد، وزوجة شهيد، وشهيدة",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
           "source": "Al Manar",
           "title": "رواية السفير الإيراني في روسيا حول دور اللواء سليماني في أمن المنطقة 11:18",
           "reason": "no English text obtainable (title/translation/snippet)"
@@ -375,35 +380,23 @@
           "source": "Falastin al-Youm",
           "title": "عشرات المستوطنين يقتحمون المسجد الأقصى المبارك",
           "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Falastin al-Youm",
-          "title": "رابطة الدول المستقلة: هجمات واشنطن على كوبا انتهاك للقانون وندعو للحوار",
-          "reason": "no English text obtainable (title/translation/snippet)"
         }
       ]
     },
     "relevance": {
       "in": 87,
-      "kept": 58,
+      "kept": 57,
       "dropped": [
         {
           "source": "Al Jazeera",
-          "title": "2 , New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+          "title": "2 , ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
         },
         {
           "source": "Al Jazeera",
-          "title": "3 , ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "Middle East Eye",
-          "title": "Netanyahu refuses to vacate state-owned 'prime ministerial' apartment",
+          "title": "3 , New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -411,6 +404,13 @@
         {
           "source": "Middle East Eye",
           "title": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "Netanyahu refuses to vacate state-owned 'prime ministerial' apartment",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -431,7 +431,7 @@
         },
         {
           "source": "The New Arab",
-          "title": "Netanyahu refuses to leave Israel's prime ministerial residence",
+          "title": "US, Iran trade accusations over Thailand tourists",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -465,13 +465,6 @@
           "reason": "no security/geopolitics signal"
         },
         {
-          "source": "Jordan Times",
-          "title": "Malaysia PM appoints allies to key posts after coalition near-collapse",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
           "source": "Egypt Independent",
           "title": "ITIDA and JICA invite Egyptian startups to join SusHi Tech Tokyo 2027",
           "sec": 0,
@@ -494,17 +487,24 @@
         },
         {
           "source": "SANA",
-          "title": "Projectile sparks fire on vehicle carrier off Fujairah, UKMTO says",
+          "title": "Two Air National Guard F-16 jets collide at Arizona airport",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
         },
         {
           "source": "SANA",
-          "title": "Two Air National Guard F-16 jets collide at Arizona airport",
+          "title": "UKMTO says projectile hit tanker near Saudi Aramco’s Jazan refinery",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Arab News",
+          "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+          "sec": 0,
+          "off": 0,
+          "reason": "disaster/accident with no conflict dimension"
         },
         {
           "source": "Arab News",
@@ -521,6 +521,20 @@
           "reason": "no security/geopolitics signal"
         },
         {
+          "source": "Anadolu Agency",
+          "title": "UNIFIL concludes mandate in Lebanon, begins one-year withdrawal process",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Daily Sabah",
+          "title": "Bus crash in eastern Türkiye kills 23, injures 25",
+          "sec": 2,
+          "off": 0,
+          "reason": "disaster/accident with no conflict dimension"
+        },
+        {
           "source": "Daily Sabah",
           "title": "Who keeps world running at New Year's Eve?",
           "sec": 0,
@@ -530,13 +544,6 @@
         {
           "source": "Daily Sabah",
           "title": "AI in 2027: Decentralized capabilities, centralized control",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "Daily Sabah",
-          "title": "Snap to pay up to $500M to settle US states' child addiction claims",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -594,16 +601,18 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 38,
+      "clusters": 40,
       "sizes": [
-        8,
-        6,
-        3,
-        3,
+        5,
+        5,
+        4,
         2,
         2,
         2,
         2,
+        2,
+        2,
+        1,
         1,
         1,
         1,
@@ -643,32 +652,29 @@
       "candidates": [
         {
           "selected_rank": 1,
-          "headline": "US calls for immediate lifting of Houthi siege on Yemen’s Taiz city",
+          "headline": "One killed and dozens wounded in Houthi missile attack on Taiz, local authorities say",
           "rank_key": {
-            "outlets": 6,
-            "camps": 4,
-            "newest": "2026-12-31T02:46+00:00"
+            "outlets": 4,
+            "camps": 3,
+            "newest": "2026-12-30T21:55+00:00"
           },
           "outlet_names": [
             "Al Arabiya",
-            "Anadolu Agency",
             "Arab News",
             "Middle East Eye",
-            "SANA",
-            "TRT World"
+            "SANA"
           ],
           "camps": [
             "gulf",
             "panarab",
-            "levant",
-            "turkish"
+            "levant"
           ],
-          "members": 8,
+          "members": 4,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Anadolu Agency",
-            "title": "US calls for immediate lifting of Houthi siege on Yemen’s Taiz city",
+            "source": "Middle East Eye",
+            "title": "One killed and dozens wounded in Houthi missile attack on Taiz, local authorities say",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
@@ -678,23 +684,8 @@
             ],
             "passed_over": [
               {
-                "source": "Al Arabiya",
-                "title": "Houthi ballistic missile attack kills, injures civilians in Taiz, Yemeni militar",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "SANA",
-                "title": "Civilians killed and injured in Houthi missile attack on Taiz neighbourhood",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
                 "source": "Arab News",
                 "title": "Houthi missile kills civilians in Taiz as Yemeni forces press offensive",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "Anadolu Agency",
-                "title": "Houthi siege, military escalation forced 34,000 families to flee Yemen’s Taiz: Y",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -702,45 +693,6 @@
         },
         {
           "selected_rank": 2,
-          "headline": "Israel army says struck vehicle carrying Hezbollah weapons in north Lebanon",
-          "rank_key": {
-            "outlets": 3,
-            "camps": 2,
-            "newest": "2026-12-30T17:05+00:00"
-          },
-          "outlet_names": [
-            "Al Arabiya",
-            "L'Orient Today",
-            "Middle East Eye"
-          ],
-          "camps": [
-            "panarab",
-            "levant"
-          ],
-          "members": 3,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Al Arabiya",
-            "title": "Israel army says struck vehicle carrying Hezbollah weapons in north Lebanon",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (hezbollah)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "L'Orient Today",
-                "title": "IN THE PRESS Did former Syrian military personnel join Hezbollah in Lebanon?",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": 3,
           "headline": "Navy ops. to expand beyond Hormuz to Oman Sea, Indian Ocean",
           "rank_key": {
             "outlets": 3,
@@ -756,7 +708,7 @@
             "panarab",
             "iranian"
           ],
-          "members": 6,
+          "members": 5,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -794,7 +746,7 @@
           }
         },
         {
-          "selected_rank": 4,
+          "selected_rank": 3,
           "headline": "New Year's ceasefire between Russia, Ukraine goes into effect",
           "rank_key": {
             "outlets": 2,
@@ -826,6 +778,59 @@
               {
                 "source": "Egypt Independent",
                 "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": 4,
+          "headline": "Israel army says struck vehicle carrying Hezbollah weapons in north Lebanon",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2026-12-30T17:05+00:00"
+          },
+          "outlet_names": [
+            "Al Arabiya",
+            "L'Orient Today"
+          ],
+          "camps": [
+            "panarab",
+            "levant"
+          ],
+          "members": 5,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Al Arabiya",
+            "title": "Israel army says struck vehicle carrying Hezbollah weapons in north Lebanon",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (hezbollah)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "L'Orient Today",
+                "title": "Evening recap: Israel strikes a bus in Tripoli; anti-Hezbollah MPs call for 'sec",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "IN THE PRESS Did former Syrian military personnel join Hezbollah in Lebanon?",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "YEAR ASSESSMENT Apples, war, strategy: Agriculture Ministry’s 2026 report Alexan",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "FOCUS Hezbollah demonstrations further complicate IMF negotiations Mounir YOUNES",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -908,7 +913,38 @@
         },
         {
           "selected_rank": null,
-          "headline": "Israel extends military seizure order over 17.897 dunams of land south of Nablus until 2029",
+          "headline": "US calls for immediate lifting of Houthi siege on Yemen’s Taiz city",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 1,
+            "newest": "2026-12-31T02:26+00:00"
+          },
+          "outlet_names": [
+            "Anadolu Agency",
+            "TRT World"
+          ],
+          "camps": [
+            "turkish"
+          ],
+          "members": 2,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Anadolu Agency",
+            "title": "US calls for immediate lifting of Houthi siege on Yemen’s Taiz city",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (yemen)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": []
+          }
+        },
+        {
+          "selected_rank": null,
+          "headline": "Palestinians say Israeli troops kill teen in occupied West Bank",
           "rank_key": {
             "outlets": 2,
             "camps": 1,
@@ -921,25 +957,19 @@
           "camps": [
             "levant"
           ],
-          "members": 3,
+          "members": 2,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "WAFA News",
-            "title": "Israel extends military seizure order over 17.897 dunams of land south of Nablus until 2029",
+            "source": "Jordan Times",
+            "title": "Palestinians say Israeli troops kill teen in occupied West Bank",
             "title_source": "native",
             "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
               "names 1 of the story's dominant entities (westbank)",
-              "neutral-by-default outlet",
+              "mainstream outlet phrasing",
               "outlet's own English headline"
             ],
             "passed_over": [
-              {
-                "source": "Jordan Times",
-                "title": "Palestinians say Israeli troops kill teen in occupied West Bank",
-                "rejected_by": "older than the story's newest wave"
-              },
               {
                 "source": "WAFA News",
                 "title": "Germany reaffirms support for two-state solution, urges Israel to halt colonist ",
@@ -1022,6 +1052,24 @@
         },
         {
           "selected_rank": null,
+          "headline": "Cuba ready for constructive relations with US based on mutual respect: Envoy",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-30T22:16+00:00"
+          },
+          "outlet_names": [
+            "Anadolu Agency"
+          ],
+          "camps": [
+            "turkish"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "American Airlines jets cross Cuban airspace for first time since U.S. strikes",
           "rank_key": {
             "outlets": 1,
@@ -1076,6 +1124,24 @@
         },
         {
           "selected_rank": null,
+          "headline": "Araghchi: Attack on Minab was deliberate, carried out using American missiles and with a specific ob",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-30T20:28+00:00"
+          },
+          "outlet_names": [
+            "IRNA"
+          ],
+          "camps": [
+            "iranian"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "Türkiye's S-400 move paves way for renewed F-35 ties: US",
           "rank_key": {
             "outlets": 1,
@@ -1112,17 +1178,17 @@
         },
         {
           "selected_rank": null,
-          "headline": "Iraq says progress made at prime minister’s crisis talks with Iran-backed militia",
+          "headline": "2026 year in review: Jordan sustains humanitarian efforts in Gaza, West Bank, Lebanon, Syria",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2026-12-30T14:19+00:00"
+            "newest": "2026-12-30T16:15+00:00"
           },
           "outlet_names": [
-            "Arab News"
+            "Jordan Times"
           ],
           "camps": [
-            "gulf"
+            "levant"
           ],
           "members": 1,
           "qualified": false,
@@ -1165,43 +1231,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "selected_rank": null,
-          "headline": "Cuba’s Foreign Minister denounces “psychological war” on island",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-30T13:37+00:00"
-          },
-          "outlet_names": [
-            "Egypt Independent"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "Pope Leo calls for “urgent” US-Cuba dialogue in first comments since US attack on island",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-30T13:33+00:00"
-          },
-          "outlet_names": [
-            "Egypt Independent"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "note": "18 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "19 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1219,7 +1249,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T05:04:02.066000+00:00",
+    "last_success": "2026-12-31T05:36:20.216901+00:00",
     "last_failure": null
   },
   "ok": true
