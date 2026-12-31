@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:27:22.649251+00:00",
+  "updated": "2026-12-31T22:59:18.703028+00:00",
   "stages": {
     "fetch": {
       "items": 130,
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-31T22:25:17.297259+00:00"
+      "headlines_updated": "2026-12-31T22:56:33.496210+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 12,
+        "dropped_stale": 13,
         "dropped_no_english": 35,
-        "title_native": 83,
+        "title_native": 82,
         "in": 130,
-        "kept": 83
+        "kept": 82
       },
       "translator": {
         "configured": true,
@@ -188,7 +188,17 @@
       "dropped": [
         {
           "source": "Middle East Eye",
-          "title": "Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry",
+          "title": "Netanyahu refuses to vacate state-owned 'prime ministerial' apartment",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "The New Arab",
+          "title": "Netanyahu refuses to leave Israel's prime ministerial residence",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "Jordan Times",
+          "title": "Safadi, Omani counterpart discuss ties, regional developments",
           "reason": "stale (older than 48h)"
         },
         {
@@ -223,27 +233,22 @@
         },
         {
           "source": "Arab News",
+          "title": "Hezbollah supporters block Beirut roads as protests over seized explosives case continue",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "Arab News",
           "title": "Israeli forces demolish 5 warehouses, car wash in occupied West Bank",
           "reason": "stale (older than 48h)"
         },
         {
           "source": "Arab News",
-          "title": "Trump was briefed on Israeli intelligence asserting Cuba had received drones from Iran: sources",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "Arab News",
-          "title": "Hezbollah supporters block Beirut roads as protests over seized explosives case continue",
+          "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
           "reason": "stale (older than 48h)"
         },
         {
           "source": "Gulf News",
           "title": "Google confirms theft of code from two Gemini AI models in cyberattack; no customer data accessed",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "Gulf News",
-          "title": "Trump calls Cuba a ‘prison camp’ as he defends US military strikes",
           "reason": "stale (older than 48h)"
         },
         {
@@ -424,8 +429,8 @@
       ]
     },
     "relevance": {
-      "in": 83,
-      "kept": 64,
+      "in": 82,
+      "kept": 60,
       "dropped": [
         {
           "source": "Al Jazeera",
@@ -450,6 +455,13 @@
         },
         {
           "source": "The New Arab",
+          "title": "UAE orders trial of flydubai co-pilot over crash plan in Israel",
+          "sec": 0,
+          "off": 0,
+          "reason": "disaster/accident with no conflict dimension"
+        },
+        {
+          "source": "The New Arab",
           "title": "More than 65 feared killed by avalanche in Indian Kashmir",
           "sec": 1,
           "off": 0,
@@ -464,10 +476,17 @@
         },
         {
           "source": "The New Arab",
-          "title": "UAE orders trial of flydubai co-pilot over crash plan in Israel",
+          "title": "New Year tour bus crash in Turkey kills 23",
           "sec": 0,
           "off": 0,
           "reason": "disaster/accident with no conflict dimension"
+        },
+        {
+          "source": "Mehr News",
+          "title": "3 more violating oil tankers catch fire in east Hormuz",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
         },
         {
           "source": "Iran International",
@@ -503,6 +522,13 @@
           "sec": 0,
           "off": 0,
           "reason": "disaster/accident with no conflict dimension"
+        },
+        {
+          "source": "Anadolu Agency",
+          "title": "Trump names EPA chief Lee Zeldin acting US ambassador to UN",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
         },
         {
           "source": "Daily Sabah",
@@ -564,9 +590,9 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 43,
+      "clusters": 38,
       "sizes": [
-        6,
+        8,
         5,
         4,
         3,
@@ -575,11 +601,6 @@
         2,
         2,
         2,
-        2,
-        1,
-        1,
-        1,
-        1,
         1,
         1,
         1,
@@ -713,7 +734,7 @@
             "iranian",
             "turkish"
           ],
-          "members": 6,
+          "members": 8,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -739,7 +760,7 @@
               },
               {
                 "source": "Mehr News",
-                "title": "Yet another oil tanker hits mine in Strait of Hormuz",
+                "title": "Iran slams South Korea’s expanded naval mission near Hormuz",
                 "rejected_by": "older than the story's newest wave"
               },
               {
@@ -801,6 +822,39 @@
         },
         {
           "selected_rank": 5,
+          "headline": "Israeli occupation forces detain 43 Palestinians in West Bank raids",
+          "rank_key": {
+            "outlets": 3,
+            "camps": 2,
+            "newest": "2026-12-31T10:57+00:00"
+          },
+          "outlet_names": [
+            "Mehr News",
+            "SANA",
+            "WAFA News"
+          ],
+          "camps": [
+            "iranian",
+            "levant"
+          ],
+          "members": 3,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "SANA",
+            "title": "Israeli occupation forces detain 43 Palestinians in West Bank raids",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (westbank)",
+              "neutral-by-default outlet",
+              "outlet's own English headline"
+            ],
+            "passed_over": []
+          }
+        },
+        {
+          "selected_rank": null,
           "headline": "Israeli occupiers injure 2 Palestinians in attack near Nablus in West Bank",
           "rank_key": {
             "outlets": 2,
@@ -834,38 +888,6 @@
                 "rejected_by": "loaded/partisan wording"
               }
             ]
-          }
-        },
-        {
-          "selected_rank": null,
-          "headline": "Saudi-led coalition says Yemen's Houthis laying mines in Red Sea",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 2,
-            "newest": "2026-12-31T21:01+00:00"
-          },
-          "outlet_names": [
-            "Anadolu Agency",
-            "The New Arab"
-          ],
-          "camps": [
-            "panarab",
-            "turkish"
-          ],
-          "members": 3,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "The New Arab",
-            "title": "Saudi-led coalition says Yemen's Houthis laying mines in Red Sea",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (yemen)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": []
           }
         },
         {
@@ -933,37 +955,6 @@
         },
         {
           "selected_rank": null,
-          "headline": "Israeli occupation forces detain 43 Palestinians in West Bank raids",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 1,
-            "newest": "2026-12-31T10:01+00:00"
-          },
-          "outlet_names": [
-            "SANA",
-            "WAFA News"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "SANA",
-            "title": "Israeli occupation forces detain 43 Palestinians in West Bank raids",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (westbank)",
-              "neutral-by-default outlet",
-              "outlet's own English headline"
-            ],
-            "passed_over": []
-          }
-        },
-        {
-          "selected_rank": null,
           "headline": "Israel army says struck vehicle carrying Hezbollah weapons in north Lebanon",
           "rank_key": {
             "outlets": 2,
@@ -1013,24 +1004,6 @@
         },
         {
           "selected_rank": null,
-          "headline": "Trump confirms he was briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-31T21:29+00:00"
-          },
-          "outlet_names": [
-            "TRT World"
-          ],
-          "camps": [
-            "turkish"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
           "headline": "Gaza children march to thank Türkiye ahead of Istanbul rally",
           "rank_key": {
             "outlets": 1,
@@ -1060,6 +1033,24 @@
           ],
           "camps": [
             "turkish"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
+          "headline": "Army spokesperson: Iran will not tolerate a limited war; any aggression will be met with immediate a",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-31T18:11+00:00"
+          },
+          "outlet_names": [
+            "IRNA"
+          ],
+          "camps": [
+            "iranian"
           ],
           "members": 1,
           "qualified": false,
@@ -1139,24 +1130,6 @@
         },
         {
           "selected_rank": null,
-          "headline": "Iran's strategy is now to build a stronger country",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-31T10:18+00:00"
-          },
-          "outlet_names": [
-            "Mehr News"
-          ],
-          "camps": [
-            "iranian"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
           "headline": "Israeli forces demolish occupied home west of Bethlehem",
           "rank_key": {
             "outlets": 1,
@@ -1168,24 +1141,6 @@
           ],
           "camps": [
             "levant"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "Minab school attack among most tragic human tragedies in 2026",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-31T09:01+00:00"
-          },
-          "outlet_names": [
-            "Mehr News"
-          ],
-          "camps": [
-            "iranian"
           ],
           "members": 1,
           "qualified": false,
@@ -1210,7 +1165,43 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "21 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "selected_rank": null,
+          "headline": "Magnitude 6.8 earthquake strikes off Indonesia’s East Java coast, no tsunami threat",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-31T07:25+00:00"
+          },
+          "outlet_names": [
+            "TRT World"
+          ],
+          "camps": [
+            "turkish"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
+          "headline": "Trump mulling new attacks on Iran: Axios and NYT",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-31T01:45+00:00"
+          },
+          "outlet_names": [
+            "Gulf News"
+          ],
+          "camps": [
+            "gulf"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "note": "17 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1228,7 +1219,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T22:27:23.560833+00:00",
+    "last_success": "2026-12-31T22:59:23.318343+00:00",
     "last_failure": null
   },
   "ok": true
