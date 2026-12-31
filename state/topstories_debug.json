@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:45:01.622680+00:00",
+  "updated": "2026-12-31T01:54:25.485805+00:00",
   "stages": {
     "fetch": {
       "items": 126,
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2026-12-31T01:42:44.684268+00:00"
+      "headlines_updated": "2026-12-31T01:52:07.558440+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 10,
+        "dropped_stale": 9,
         "dropped_no_english": 35,
-        "title_native": 81,
+        "title_native": 82,
         "in": 126,
-        "kept": 81
+        "kept": 82
       },
       "translator": {
         "configured": true,
@@ -194,11 +194,6 @@
         {
           "source": "Al Arabiya",
           "title": "Trump warns of further action against Cuba as Rubio prepares talks with Havana",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "Al Arabiya",
-          "title": "Saudi-led coalition rejects Houthi claims of Sanaa palace strike",
           "reason": "stale (older than 48h)"
         },
         {
@@ -258,7 +253,7 @@
         },
         {
           "source": "Kan 11",
-          "title": "החות'ים איימו לתקוף את מגדל אל-מג'דול בריאד וקראו לפנות אותו",
+          "title": "דיווח בסוריה: צה\"ל עצר שני אנשים בכפר עאבדין, תושב נפצע מירי של חיל האוויר",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -333,7 +328,7 @@
         },
         {
           "source": "Al Mayadeen",
-          "title": "أطفال في مواجهة الترحيل...قرارات قضائية ترسم مصائر آلاف المهاجرين في أميركا",
+          "title": "النجباء: نحترم قرار الحكومة بانفكاكنا عن الحشد الشعبي وسنبقى جزءاً من محور المقاومة",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -414,8 +409,8 @@
       ]
     },
     "relevance": {
-      "in": 81,
-      "kept": 53,
+      "in": 82,
+      "kept": 54,
       "dropped": [
         {
           "source": "Al Jazeera",
@@ -453,13 +448,6 @@
           "reason": "no security/geopolitics signal"
         },
         {
-          "source": "The New Arab",
-          "title": "UAE orders trial of flydubai co-pilot over crash plan in Israel",
-          "sec": 0,
-          "off": 0,
-          "reason": "disaster/accident with no conflict dimension"
-        },
-        {
           "source": "IRNA",
           "title": "Aref calls for self-sufficiency in cybersecurity equipment",
           "sec": 0,
@@ -490,6 +478,13 @@
         {
           "source": "Jordan Times",
           "title": "Brazil's jobless rate falls to new low of 5%",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Jordan Times",
+          "title": "China tells firms to boost cybersecurity after AI hacking",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -617,16 +612,18 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 35,
+      "clusters": 37,
       "sizes": [
         5,
         5,
-        5,
+        4,
         3,
         2,
         2,
         2,
         2,
+        1,
+        1,
         1,
         1,
         1,
@@ -665,24 +662,22 @@
           "selected_rank": 1,
           "headline": "US calls for immediate lifting of Houthi siege on Yemen’s Taiz city",
           "rank_key": {
-            "outlets": 5,
-            "camps": 4,
+            "outlets": 4,
+            "camps": 3,
             "newest": "2026-12-31T00:09+00:00"
           },
           "outlet_names": [
             "Al Arabiya",
             "Anadolu Agency",
-            "Arab News",
             "Middle East Eye",
             "SANA"
           ],
           "camps": [
-            "gulf",
             "panarab",
             "levant",
             "turkish"
           ],
-          "members": 5,
+          "members": 4,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -704,11 +699,6 @@
               {
                 "source": "SANA",
                 "title": "Civilians killed and injured in Houthi missile attack on Taiz neighbourhood",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "Arab News",
-                "title": "Houthi missile kills civilians in Taiz as Yemeni forces press offensive",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -899,6 +889,43 @@
         },
         {
           "selected_rank": null,
+          "headline": "Trump saw Israeli intelligence suggesting Cuba threat: Report",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2026-12-30T08:36+00:00"
+          },
+          "outlet_names": [
+            "Al Arabiya",
+            "Arab News"
+          ],
+          "camps": [
+            "gulf",
+            "panarab"
+          ],
+          "members": 2,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Al Arabiya",
+            "title": "Trump saw Israeli intelligence suggesting Cuba threat: Report",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Arab News",
+                "title": "Trump was briefed on Israeli intelligence asserting Cuba had received drones fro",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": null,
           "headline": "Two US F-16 fighter jets collide on ground at Arizona airport",
           "rank_key": {
             "outlets": 2,
@@ -926,42 +953,6 @@
               "outlet's own English headline"
             ],
             "passed_over": []
-          }
-        },
-        {
-          "selected_rank": null,
-          "headline": "Palestinians say Israeli troops kill teen in occupied West Bank",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 1,
-            "newest": "2026-12-30T21:56+00:00"
-          },
-          "outlet_names": [
-            "Jordan Times",
-            "WAFA News"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Jordan Times",
-            "title": "Palestinians say Israeli troops kill teen in occupied West Bank",
-            "title_source": "native",
-            "why": [
-              "names 1 of the story's dominant entities (westbank)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "WAFA News",
-                "title": "Germany reaffirms support for two-state solution, urges Israel to halt colonist ",
-                "rejected_by": "loaded/partisan wording"
-              }
-            ]
           }
         },
         {
@@ -1031,6 +1022,24 @@
           ],
           "camps": [
             "turkish"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
+          "headline": "Germany reaffirms support for two-state solution, urges Israel to halt colonist violence and annexat",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2026-12-30T21:56+00:00"
+          },
+          "outlet_names": [
+            "WAFA News"
+          ],
+          "camps": [
+            "levant"
           ],
           "members": 1,
           "qualified": false,
@@ -1199,25 +1208,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "selected_rank": null,
-          "headline": "Tanker at Saudi refinery hit by drones: maritime agencies",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-30T11:56+00:00"
-          },
-          "outlet_names": [
-            "Gulf News"
-          ],
-          "camps": [
-            "gulf"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "note": "15 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "17 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1235,7 +1226,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T01:45:02.795339+00:00",
+    "last_success": "2026-12-31T01:54:25.841628+00:00",
     "last_failure": null
   },
   "ok": true
