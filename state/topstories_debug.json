@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:02:48.233711+00:00",
+  "updated": "2027-01-01T17:34:04.022966+00:00",
   "stages": {
     "fetch": {
       "items": 129,
@@ -37,7 +37,7 @@
         "Al Arabiya": {
           "headlines": 5,
           "lang": "en",
-          "stale": true,
+          "stale": false,
           "error": null
         },
         "The New Arab": {
@@ -79,7 +79,7 @@
         "L'Orient Today": {
           "headlines": 5,
           "lang": "en",
-          "stale": true,
+          "stale": false,
           "error": null
         },
         "Egypt Independent": {
@@ -157,7 +157,7 @@
         "Hürriyet Daily News": {
           "headlines": 5,
           "lang": "en",
-          "stale": true,
+          "stale": false,
           "error": null
         },
         "TRT World": {
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2027-01-01T17:00:47.199685+00:00"
+      "headlines_updated": "2027-01-01T17:32:08.609723+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 13,
+        "dropped_stale": 16,
         "dropped_no_english": 35,
-        "title_native": 81,
+        "title_native": 78,
         "in": 129,
-        "kept": 81
+        "kept": 78
       },
       "translator": {
         "configured": true,
@@ -187,6 +187,16 @@
       },
       "dropped": [
         {
+          "source": "Middle East Eye",
+          "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "Al Arabiya",
+          "title": "Israel army says struck vehicle carrying Hezbollah weapons in north Lebanon",
+          "reason": "stale (older than 48h)"
+        },
+        {
           "source": "Al Arabiya",
           "title": "Houthi ballistic missile attack kills, injures civilians in Taiz, Yemeni military says",
           "reason": "stale (older than 48h)"
@@ -194,11 +204,6 @@
         {
           "source": "Al Arabiya",
           "title": "UAE orders trial of flydubai co-pilot on hijacking, attempted murder charges",
-          "reason": "stale (older than 48h)"
-        },
-        {
-          "source": "The New Arab",
-          "title": "Israeli army strikes bus in Tripoli in northern Lebanon",
           "reason": "stale (older than 48h)"
         },
         {
@@ -247,6 +252,16 @@
           "reason": "stale (older than 48h)"
         },
         {
+          "source": "Arab News",
+          "title": "Iraq says progress made at prime minister’s crisis talks with Iran-backed militia",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "Arab News",
+          "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+          "reason": "stale (older than 48h)"
+        },
+        {
           "source": "Gulf News",
           "title": "Iran war: US, Israel hold closed-door talks as Trump weighs next move",
           "reason": "stale (older than 48h)"
@@ -273,7 +288,7 @@
         },
         {
           "source": "Kan 11",
-          "title": "גבר בן 42 נורה סמוך למחסום שועפאט, מצבו קשה",
+          "title": "צה\"ל על התקיפות בעזה: חיסלנו לפחות חמישה מחבלים, בהם צלף שפשט לישראל ב-7 באוקטובר",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -429,7 +444,7 @@
       ]
     },
     "relevance": {
-      "in": 81,
+      "in": 78,
       "kept": 54,
       "dropped": [
         {
@@ -538,13 +553,6 @@
           "reason": "no security/geopolitics signal"
         },
         {
-          "source": "SANA",
-          "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
           "source": "Arab News",
           "title": "Dozens feared dead after avalanche buries Kashmir village amid heaviest snowfall in decades",
           "sec": 1,
@@ -552,22 +560,8 @@
           "reason": "disaster/accident with no conflict dimension"
         },
         {
-          "source": "Arab News",
-          "title": "Iran says 13 ships hit mines near Hormuz over past two nights",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
           "source": "Gulf News",
           "title": "Trump accuses Iran of ‘misbehaving’ as Tehran copies his ‘locked and loaded’ warning",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "Gulf News",
-          "title": "UAE petrol, diesel prices for January 2027 announced",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -627,16 +621,16 @@
       "method": "heuristic",
       "clusters": 35,
       "sizes": [
+        6,
         5,
         4,
-        4,
         3,
         3,
         2,
         2,
         2,
-        2,
-        2,
+        1,
+        1,
         1,
         1,
         1,
@@ -671,33 +665,35 @@
       "candidates": [
         {
           "selected_rank": 1,
-          "headline": "Two more defiant tankers catch fire in Strait of Hormuz",
+          "headline": "Strait of Hormuz shipping traffic remains 75% below pre-conflict levels",
           "rank_key": {
-            "outlets": 3,
-            "camps": 3,
-            "newest": "2026-12-31T20:27+00:00"
+            "outlets": 4,
+            "camps": 4,
+            "newest": "2027-01-01T13:17+00:00"
           },
           "outlet_names": [
             "Al Jazeera",
+            "Gulf News",
             "IRNA",
             "TRT World"
           ],
           "camps": [
+            "gulf",
             "panarab",
             "iranian",
             "turkish"
           ],
-          "members": 5,
+          "members": 6,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "IRNA",
-            "title": "Two more defiant tankers catch fire in Strait of Hormuz",
+            "source": "Gulf News",
+            "title": "Strait of Hormuz shipping traffic remains 75% below pre-conflict levels",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
               "names 1 of the story's dominant entities (hormuz)",
-              "state/partisan outlet (last resort)",
+              "mainstream outlet phrasing",
               "outlet's own English headline"
             ],
             "passed_over": [
@@ -712,8 +708,13 @@
                 "rejected_by": "older than the story's newest wave"
               },
               {
-                "source": "TRT World",
-                "title": "Iran says seven more oil tankers catch fire after hitting mines in Strait of Hor",
+                "source": "IRNA",
+                "title": "Six more violating tankers suffer explosions, catch fire in Strait of Hormuz",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "IRNA",
+                "title": "Two more defiant tankers catch fire in Strait of Hormuz",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -721,51 +722,6 @@
         },
         {
           "selected_rank": 2,
-          "headline": "Hezbollah supporters block Beirut roads in fresh disarmament protest",
-          "rank_key": {
-            "outlets": 3,
-            "camps": 3,
-            "newest": "2026-12-31T18:11+00:00"
-          },
-          "outlet_names": [
-            "Arab News",
-            "L'Orient Today",
-            "Middle East Eye"
-          ],
-          "camps": [
-            "gulf",
-            "panarab",
-            "levant"
-          ],
-          "members": 3,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Middle East Eye",
-            "title": "Hezbollah supporters block Beirut roads in fresh disarmament protest",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (hezbollah)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "Arab News",
-                "title": "Hezbollah supporters block Beirut roads in fresh disarmament protest",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "L'Orient Today",
-                "title": "HEZBOLLAH PROTESTS Roads leading to BDL reopen as Haykal visits Berri",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": 3,
           "headline": "Gaza sees deadliest day under Eisenkot as Israeli strikes kill 18",
           "rank_key": {
             "outlets": 3,
@@ -798,56 +754,7 @@
           }
         },
         {
-          "selected_rank": 4,
-          "headline": "Israeli forces block Palestinians from reaching homes west of Hebron",
-          "rank_key": {
-            "outlets": 3,
-            "camps": 2,
-            "newest": "2027-01-01T11:15+00:00"
-          },
-          "outlet_names": [
-            "Anadolu Agency",
-            "SANA",
-            "WAFA News"
-          ],
-          "camps": [
-            "levant",
-            "turkish"
-          ],
-          "members": 4,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "WAFA News",
-            "title": "Israeli forces block Palestinians from reaching homes west of Hebron",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (westbank)",
-              "neutral-by-default outlet",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "WAFA News",
-                "title": "Israeli forces surround Palestinian home west of Jenin following infiltration by",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "SANA",
-                "title": "Israeli occupation forces detain 43 Palestinians in West Bank raids",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "Anadolu Agency",
-                "title": "Israeli occupiers injure 2 Palestinian children, loot home in occupied West Bank",
-                "rejected_by": "loaded/partisan wording"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": 5,
+          "selected_rank": 3,
           "headline": "Lebanese army says 24 security personnel injured during protests in Beirut",
           "rank_key": {
             "outlets": 2,
@@ -878,7 +785,7 @@
           }
         },
         {
-          "selected_rank": null,
+          "selected_rank": 4,
           "headline": "Russia, Ukraine trade accusations of New Year truce violations as ceasefire enters final day",
           "rank_key": {
             "outlets": 2,
@@ -886,11 +793,11 @@
             "newest": "2027-01-01T11:35+00:00"
           },
           "outlet_names": [
-            "SANA",
-            "TRT World"
+            "TRT World",
+            "The New Arab"
           ],
           "camps": [
-            "levant",
+            "panarab",
             "turkish"
           ],
           "members": 2,
@@ -906,63 +813,32 @@
               "mainstream outlet phrasing",
               "outlet's own English headline"
             ],
-            "passed_over": []
-          }
-        },
-        {
-          "selected_rank": null,
-          "headline": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 2,
-            "newest": "2027-01-01T05:21+00:00"
-          },
-          "outlet_names": [
-            "Arab News",
-            "The New Arab"
-          ],
-          "camps": [
-            "gulf",
-            "panarab"
-          ],
-          "members": 3,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "The New Arab",
-            "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
             "passed_over": [
               {
                 "source": "The New Arab",
-                "title": "Trump mulls major new strikes on Iran as Tehran vows retaliation",
+                "title": "Ukrainian forces helped Sudan's RSF capture El-Fasher: report",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
           }
         },
         {
-          "selected_rank": null,
+          "selected_rank": 5,
           "headline": "Saudi Arabia strongly condemns Israeli attacks on southern Syria",
           "rank_key": {
             "outlets": 2,
             "camps": 2,
-            "newest": "2026-12-31T11:56+00:00"
+            "newest": "2027-01-01T06:57+00:00"
           },
           "outlet_names": [
             "Al Arabiya",
-            "L'Orient Today"
+            "SANA"
           ],
           "camps": [
             "panarab",
             "levant"
           ],
-          "members": 2,
+          "members": 3,
           "qualified": true,
           "why_not": null,
           "representative": {
@@ -970,15 +846,72 @@
             "title": "Saudi Arabia strongly condemns Israeli attacks on southern Syria",
             "title_source": "native",
             "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
               "names 1 of the story's dominant entities (syria)",
               "mainstream outlet phrasing",
               "outlet's own English headline"
             ],
             "passed_over": [
               {
+                "source": "SANA",
+                "title": "Türkiye condemns Israeli attacks in Syria, calls for Israeli withdrawal",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "SANA",
+                "title": "Muslim World League condemns Israeli aggression in southern Syria",
+                "rejected_by": "loaded/partisan wording"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": null,
+          "headline": "Hezbollah supporters block Beirut roads in fresh disarmament protest",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2026-12-31T18:11+00:00"
+          },
+          "outlet_names": [
+            "L'Orient Today",
+            "Middle East Eye"
+          ],
+          "camps": [
+            "panarab",
+            "levant"
+          ],
+          "members": 5,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Middle East Eye",
+            "title": "Hezbollah supporters block Beirut roads in fresh disarmament protest",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (hezbollah)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
                 "source": "L'Orient Today",
-                "title": "ANALYSIS Understanding Israel’s strategic calculations in the Tripoli strike",
+                "title": "REFERENCE POINT 4 key political issues facing Lebanon in 2027",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "HEZBOLLAH PROTESTS Roads leading to BDL reopen as Haykal visits Berri",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "YEAR ASSESSMENT Apples, war, strategy: Agriculture Ministry’s 2026 report Alexan",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "L'Orient Today",
+                "title": "FOCUS Hezbollah demonstrations further complicate IMF negotiations Mounir YOUNES",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -1017,34 +950,63 @@
         },
         {
           "selected_rank": null,
-          "headline": "Hezbollah denies weapons on bus hit by Israel",
+          "headline": "Israeli forces block Palestinians from reaching homes west of Hebron",
           "rank_key": {
             "outlets": 2,
             "camps": 1,
-            "newest": "2026-12-30T19:02+00:00"
+            "newest": "2027-01-01T11:15+00:00"
           },
           "outlet_names": [
-            "Al Arabiya",
-            "Middle East Eye"
+            "SANA",
+            "WAFA News"
           ],
           "camps": [
-            "panarab"
+            "levant"
           ],
-          "members": 2,
+          "members": 3,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Middle East Eye",
-            "title": "Hezbollah denies weapons on bus hit by Israel",
+            "source": "WAFA News",
+            "title": "Israeli forces block Palestinians from reaching homes west of Hebron",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (hezbollah)",
-              "mainstream outlet phrasing",
+              "names 1 of the story's dominant entities (westbank)",
+              "neutral-by-default outlet",
               "outlet's own English headline"
             ],
-            "passed_over": []
+            "passed_over": [
+              {
+                "source": "WAFA News",
+                "title": "Israeli forces detain 11 Palestinians, detain others in raid on town south of He",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
+                "source": "SANA",
+                "title": "Israeli occupation forces detain 43 Palestinians in West Bank raids",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
           }
+        },
+        {
+          "selected_rank": null,
+          "headline": "Israeli forces fire toward farmland, advance with tanks in southeastern Syria",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2027-01-01T14:58+00:00"
+          },
+          "outlet_names": [
+            "Anadolu Agency"
+          ],
+          "camps": [
+            "turkish"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
         },
         {
           "selected_rank": null,
@@ -1156,6 +1118,42 @@
         },
         {
           "selected_rank": null,
+          "headline": "Iran denies US claim it provided military aid to Cuba",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2027-01-01T10:04+00:00"
+          },
+          "outlet_names": [
+            "The New Arab"
+          ],
+          "camps": [
+            "panarab"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
+          "headline": "2026: The year Trump’s calculations about Iran were all wrong",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2027-01-01T07:48+00:00"
+          },
+          "outlet_names": [
+            "Mehr News"
+          ],
+          "camps": [
+            "iranian"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
           "headline": "Tehran to host ministerial meeting of six regional states: FM spokesperson",
           "rank_key": {
             "outlets": 1,
@@ -1192,14 +1190,14 @@
         },
         {
           "selected_rank": null,
-          "headline": "$475 million in Iran-linked cryptocurrency seized, funds used to compensate attack victims: US",
+          "headline": "Donald Trump says Iran strikes not imminent as Tehran seeks regional talks",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2027-01-01T03:06+00:00"
+            "newest": "2027-01-01T05:21+00:00"
           },
           "outlet_names": [
-            "Gulf News"
+            "Arab News"
           ],
           "camps": [
             "gulf"
@@ -1209,61 +1207,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "selected_rank": null,
-          "headline": "Ukrainian forces helped Sudan's RSF capture El-Fasher: report",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-31T18:05+00:00"
-          },
-          "outlet_names": [
-            "The New Arab"
-          ],
-          "camps": [
-            "panarab"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "South Pars restoration shows Iran’s engineering capability",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-31T17:23+00:00"
-          },
-          "outlet_names": [
-            "Mehr News"
-          ],
-          "camps": [
-            "iranian"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "Israeli forces demolish occupied home west of Bethlehem",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2026-12-31T15:04+00:00"
-          },
-          "outlet_names": [
-            "WAFA News"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "note": "13 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "15 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1281,7 +1225,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2027-01-01T17:02:53.795674+00:00",
+    "last_success": "2027-01-01T17:34:09.669752+00:00",
     "last_failure": null
   },
   "ok": true
