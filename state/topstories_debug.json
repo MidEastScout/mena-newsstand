@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:46:15.078991+00:00",
+  "updated": "2027-01-01T23:18:05.082160+00:00",
   "stages": {
     "fetch": {
       "items": 127,
@@ -37,7 +37,7 @@
         "Al Arabiya": {
           "headlines": 5,
           "lang": "en",
-          "stale": false,
+          "stale": true,
           "error": null
         },
         "The New Arab": {
@@ -167,30 +167,25 @@
           "error": null
         }
       },
-      "headlines_updated": "2027-01-01T22:43:14.731123+00:00"
+      "headlines_updated": "2027-01-01T23:15:28.944163+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 15,
-        "dropped_no_english": 33,
-        "title_native": 79,
+        "dropped_stale": 14,
+        "dropped_no_english": 32,
+        "title_native": 81,
         "in": 127,
-        "kept": 79
+        "kept": 81
       },
       "translator": {
         "configured": true,
         "region": "uaenorth",
-        "requested": 33,
+        "requested": 32,
         "translated": 0,
         "cached": 735,
         "error": "HTTP 401: {\"error\":{\"code\":401001,\"message\":\"The request is not authorized because credentials are missing or invalid.\"}}"
       },
       "dropped": [
-        {
-          "source": "Middle East Eye",
-          "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
-          "reason": "stale (older than 48h)"
-        },
         {
           "source": "Al Arabiya",
           "title": "Israel army says struck vehicle carrying Hezbollah weapons in north Lebanon",
@@ -198,7 +193,12 @@
         },
         {
           "source": "The New Arab",
-          "title": "UAE orders trial of flydubai co-pilot over crash plan in Israel",
+          "title": "Israeli army strikes bus in Tripoli in northern Lebanon",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "Al Mayadeen",
+          "title": "تركيا تعلن نقل منظومات \"إس-400\" الروسية إلى خارج أراضيها وتبلغ واشنطن بالخطوة",
           "reason": "stale (older than 48h)"
         },
         {
@@ -252,11 +252,6 @@
           "reason": "stale (older than 48h)"
         },
         {
-          "source": "Arab News",
-          "title": "Iraq says progress made at prime minister’s crisis talks with Iran-backed militia",
-          "reason": "stale (older than 48h)"
-        },
-        {
           "source": "Gulf News",
           "title": "Iran war: US, Israel hold closed-door talks as Trump weighs next move",
           "reason": "stale (older than 48h)"
@@ -273,17 +268,17 @@
         },
         {
           "source": "Kan 11",
+          "title": "דיווח: ישראל ניסתה לחסל את מוג'תבא חמינאי",
+          "reason": "no English text obtainable (title/translation/snippet)"
+        },
+        {
+          "source": "Kan 11",
           "title": "דיווחים באיראן: 3 פיצוצים נשמעו בעיר משהד שבצפון-מזרח המדינה",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
           "source": "Kan 11",
           "title": "חשד לרצח באום אל-פחם: גבר נורה למוות, המשטרה פתחה בחקירה",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Kan 11",
-          "title": "דיווחים באיראן: נוכחות משמעותית של כוחות הביטחון של המשטר ברחובות",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -333,7 +328,7 @@
         },
         {
           "source": "Channel 13",
-          "title": "בכיר ביטחוני: \"לישראל אין שיקול דעת ביציאה למלחמה באיראן\"",
+          "title": "כוננות שיא: דיווחים על פיצוצים באיראן, מטוסי קרב נצפו בסוריה",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -354,11 +349,6 @@
         {
           "source": "Al Mayadeen",
           "title": "كشمير: الثلوج الكثيفة تعرقل إنقاذ ضحايا انهيار ثلجي أودى بحياة 65 شخصاً على الأقل",
-          "reason": "no English text obtainable (title/translation/snippet)"
-        },
-        {
-          "source": "Al Mayadeen",
-          "title": "تقرير: كيف واجه ملايين الأميركيين سياسات ترامب خلال عام 2026؟",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -429,7 +419,7 @@
       ]
     },
     "relevance": {
-      "in": 79,
+      "in": 81,
       "kept": 56,
       "dropped": [
         {
@@ -441,7 +431,7 @@
         },
         {
           "source": "Al Jazeera",
-          "title": "4 , Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+          "title": "5 , Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -465,6 +455,13 @@
           "title": "Sudan: Ukraine helped genocidal paramilitaries capture el-Fasher, report reveals",
           "sec": 0,
           "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "Egypt refers exiled actor Amr Waked and others to terrorism trial",
+          "sec": 0,
+          "off": 1,
           "reason": "no security/geopolitics signal"
         },
         {
@@ -519,6 +516,13 @@
         {
           "source": "Egypt Independent",
           "title": "AI helped discover a hidden world in our solar system. It may be just the beginning",
+          "sec": 0,
+          "off": 0,
+          "reason": "no security/geopolitics signal"
+        },
+        {
+          "source": "SANA",
+          "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -597,19 +601,18 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 31,
+      "clusters": 30,
       "sizes": [
         5,
         5,
         5,
         5,
-        4,
+        3,
+        3,
         3,
         3,
         2,
         2,
-        1,
-        1,
         1,
         1,
         1,
@@ -739,11 +742,11 @@
         },
         {
           "selected_rank": 3,
-          "headline": "Saudi Arabia strongly condemns Israeli attacks on southern Syria",
+          "headline": "Türkiye condemns Israeli attacks in Syria, calls for Israeli withdrawal",
           "rank_key": {
             "outlets": 3,
             "camps": 3,
-            "newest": "2027-01-01T06:57+00:00"
+            "newest": "2026-12-31T20:02+00:00"
           },
           "outlet_names": [
             "Al Arabiya",
@@ -755,33 +758,29 @@
             "iranian",
             "levant"
           ],
-          "members": 4,
+          "members": 3,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Al Arabiya",
-            "title": "Saudi Arabia strongly condemns Israeli attacks on southern Syria",
+            "source": "SANA",
+            "title": "Türkiye condemns Israeli attacks in Syria, calls for Israeli withdrawal",
             "title_source": "native",
             "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
               "names 1 of the story's dominant entities (syria)",
-              "mainstream outlet phrasing",
+              "neutral-by-default outlet",
               "outlet's own English headline"
             ],
             "passed_over": [
               {
+                "source": "Al Arabiya",
+                "title": "Saudi Arabia strongly condemns Israeli attacks on southern Syria",
+                "rejected_by": "older than the story's newest wave"
+              },
+              {
                 "source": "Mehr News",
                 "title": "Arab League urges UNSC to stop Israeli attacks on Syria",
                 "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "SANA",
-                "title": "Türkiye condemns Israeli attacks in Syria, calls for Israeli withdrawal",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "SANA",
-                "title": "Muslim World League condemns Israeli aggression in southern Syria",
-                "rejected_by": "loaded/partisan wording"
               }
             ]
           }
@@ -818,7 +817,7 @@
             "passed_over": [
               {
                 "source": "Iran International",
-                "title": "4 Trump weighs renewed strikes on Iran, Israel puts military on high alert",
+                "title": "3 Trump weighs renewed strikes on Iran, Israel puts military on high alert",
                 "rejected_by": "older than the story's newest wave"
               },
               {
@@ -937,6 +936,43 @@
               {
                 "source": "TRT World",
                 "title": "Russia, Ukraine trade accusations of New Year truce violations as ceasefire ente",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": null,
+          "headline": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2027-01-01T05:21+00:00"
+          },
+          "outlet_names": [
+            "Arab News",
+            "The New Arab"
+          ],
+          "camps": [
+            "gulf",
+            "panarab"
+          ],
+          "members": 3,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "The New Arab",
+            "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "The New Arab",
+                "title": "Trump mulls major new strikes on Iran as Tehran vows retaliation",
                 "rejected_by": "older than the story's newest wave"
               }
             ]
@@ -1159,11 +1195,11 @@
         },
         {
           "selected_rank": null,
-          "headline": "Donald Trump says Iran strikes not imminent as Tehran seeks regional talks",
+          "headline": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2027-01-01T05:21+00:00"
+            "newest": "2026-12-31T23:52+00:00"
           },
           "outlet_names": [
             "Arab News"
@@ -1177,17 +1213,17 @@
         },
         {
           "selected_rank": null,
-          "headline": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+          "headline": "Army spokesperson: Iran will not tolerate a limited war; any aggression will be met with immediate a",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2027-01-01T00:48+00:00"
+            "newest": "2026-12-31T18:11+00:00"
           },
           "outlet_names": [
-            "The New Arab"
+            "IRNA"
           ],
           "camps": [
-            "panarab"
+            "iranian"
           ],
           "members": 1,
           "qualified": false,
@@ -1195,11 +1231,11 @@
         },
         {
           "selected_rank": null,
-          "headline": "18 Pakistani soldiers killed in clashes with militants",
+          "headline": "Ukrainian forces helped Sudan's RSF capture El-Fasher: report",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2026-12-31T20:08+00:00"
+            "newest": "2026-12-31T18:05+00:00"
           },
           "outlet_names": [
             "The New Arab"
@@ -1212,7 +1248,7 @@
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "11 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "9 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1230,7 +1266,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2027-01-01T22:46:17.635645+00:00",
+    "last_success": "2027-01-01T23:18:07.638295+00:00",
     "last_failure": null
   },
   "ok": true
