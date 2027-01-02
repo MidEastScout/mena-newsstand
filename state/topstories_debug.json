@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T07:42:18.241933+00:00",
+  "updated": "2027-01-02T08:15:55.587929+00:00",
   "stages": {
     "fetch": {
       "items": 130,
@@ -167,15 +167,15 @@
           "error": null
         }
       },
-      "headlines_updated": "2027-01-02T07:37:56.313898+00:00"
+      "headlines_updated": "2027-01-02T08:11:57.059943+00:00"
     },
     "normalize": {
       "stats": {
-        "dropped_stale": 16,
+        "dropped_stale": 17,
         "dropped_no_english": 33,
-        "title_native": 81,
+        "title_native": 80,
         "in": 130,
-        "kept": 81
+        "kept": 80
       },
       "translator": {
         "configured": true,
@@ -198,7 +198,12 @@
         },
         {
           "source": "Al Arabiya",
-          "title": "Houthi ballistic missile attack kills, injures civilians in Taiz, Yemeni military says",
+          "title": "At least 60 feared dead in Indian Kashmir avalanche: Chief minister",
+          "reason": "stale (older than 48h)"
+        },
+        {
+          "source": "Al Arabiya",
+          "title": "Saudi-led coalition intercepts Houthi cruise missiles and drones, vows response",
           "reason": "stale (older than 48h)"
         },
         {
@@ -208,12 +213,12 @@
         },
         {
           "source": "Mehr News",
-          "title": "Iran army vows decisive response to any aggression",
+          "title": "Seven tankers catch fire after striking mines east of Hormuz",
           "reason": "stale (older than 48h)"
         },
         {
           "source": "Mehr News",
-          "title": "3 more violating oil tankers catch fire in east Hormuz",
+          "title": "Iran army vows decisive response to any aggression",
           "reason": "stale (older than 48h)"
         },
         {
@@ -278,7 +283,7 @@
         },
         {
           "source": "Kan 11",
-          "title": "מד\"א: גבר כבן 70 נכווה ונפצע בינוני במזרח ירושלים, ככל הנראה כתוצאה מרסיסים",
+          "title": "נשיא לבנון עאון: \"לא לפתוח חזיתות שאינן משרתות את האינטרסים של המדינה\"",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -338,7 +343,7 @@
         },
         {
           "source": "Channel 13",
-          "title": "מלחמה מול איראן: עשרות שיגורים לישראל, הבונקר של חמינאי הותקף",
+          "title": "מלחמה מול איראן: עשרות שיגורים לישראל; ארה\"ב תקפה בהר המכוש",
           "reason": "no English text obtainable (title/translation/snippet)"
         },
         {
@@ -434,8 +439,8 @@
       ]
     },
     "relevance": {
-      "in": 81,
-      "kept": 62,
+      "in": 80,
+      "kept": 63,
       "dropped": [
         {
           "source": "Middle East Eye",
@@ -447,20 +452,6 @@
         {
           "source": "Middle East Eye",
           "title": "Istanbul Gaza march: Thousands rally for Palestine on New Year's Day",
-          "sec": 0,
-          "off": 0,
-          "reason": "no security/geopolitics signal"
-        },
-        {
-          "source": "Al Arabiya",
-          "title": "At least 60 feared dead in Indian Kashmir avalanche: Chief minister",
-          "sec": 1,
-          "off": 0,
-          "reason": "disaster/accident with no conflict dimension"
-        },
-        {
-          "source": "Mehr News",
-          "title": "Seven tankers catch fire after striking mines east of Hormuz",
           "sec": 0,
           "off": 0,
           "reason": "no security/geopolitics signal"
@@ -574,13 +565,13 @@
     },
     "cluster": {
       "method": "heuristic",
-      "clusters": 42,
+      "clusters": 43,
       "sizes": [
         5,
+        4,
         3,
         3,
         3,
-        3,
         2,
         2,
         2,
@@ -588,7 +579,8 @@
         2,
         2,
         2,
-        2,
+        1,
+        1,
         1,
         1,
         1,
@@ -668,45 +660,40 @@
         },
         {
           "selected_rank": 2,
-          "headline": "US, Israel launch fresh strikes on Iran, target supreme leader",
+          "headline": "Iran calls for emergency UN Security Council meeting over US-Israeli strikes",
           "rank_key": {
-            "outlets": 3,
+            "outlets": 4,
             "camps": 3,
-            "newest": "2027-01-02T06:13+00:00"
+            "newest": "2027-01-02T05:24+00:00"
           },
           "outlet_names": [
-            "Al Jazeera",
-            "Daily Sabah",
-            "Iran International"
+            "Anadolu Agency",
+            "Gulf News",
+            "IRNA",
+            "Mehr News"
           ],
           "camps": [
-            "panarab",
+            "gulf",
             "iranian",
             "turkish"
           ],
-          "members": 3,
+          "members": 4,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Daily Sabah",
-            "title": "US, Israel launch fresh strikes on Iran, target supreme leader",
+            "source": "Anadolu Agency",
+            "title": "Iran calls for emergency UN Security Council meeting over US-Israeli strikes",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (khamenei)",
               "mainstream outlet phrasing",
               "outlet's own English headline"
             ],
             "passed_over": [
               {
-                "source": "Al Jazeera",
-                "title": "2 , US and Israel attack Iran again: What we know so far",
-                "rejected_by": "older than the story's newest wave"
-              },
-              {
-                "source": "Iran International",
-                "title": "4 Iranians mock state TV's 'new image' of unseen leader as AI-made",
-                "rejected_by": "older than the story's newest wave"
+                "source": "Mehr News",
+                "title": "Bagheri Kani martyred in US-Israeli attacks on Iran",
+                "rejected_by": "loaded/partisan wording"
               }
             ]
           }
@@ -789,66 +776,30 @@
         },
         {
           "selected_rank": 5,
-          "headline": "Iran's parliament speaker vows revenge, 'devastating blows' amid US-Israeli strikes",
+          "headline": "US, Israel launch fresh strikes on Iran, target supreme leader",
           "rank_key": {
             "outlets": 2,
             "camps": 2,
-            "newest": "2027-01-02T05:34+00:00"
+            "newest": "2027-01-02T07:54+00:00"
           },
           "outlet_names": [
-            "Anadolu Agency",
-            "IRNA"
-          ],
-          "camps": [
-            "iranian",
-            "turkish"
-          ],
-          "members": 2,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "Anadolu Agency",
-            "title": "Iran's parliament speaker vows revenge, 'devastating blows' amid US-Israeli strikes",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "mainstream outlet phrasing",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "IRNA",
-                "title": "Iran vows revenge for blood of its martyred compatriots: Parliament Speaker Ghal",
-                "rejected_by": "loaded/partisan wording"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": null,
-          "headline": "Iran calls for emergency UN Security Council meeting over US-Israeli strikes",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 2,
-            "newest": "2027-01-02T04:46+00:00"
-          },
-          "outlet_names": [
-            "Anadolu Agency",
+            "Daily Sabah",
             "Gulf News"
           ],
           "camps": [
             "gulf",
             "turkish"
           ],
-          "members": 2,
+          "members": 3,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Anadolu Agency",
-            "title": "Iran calls for emergency UN Security Council meeting over US-Israeli strikes",
+            "source": "Daily Sabah",
+            "title": "US, Israel launch fresh strikes on Iran, target supreme leader",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
+              "names 1 of the story's dominant entities (khamenei)",
               "mainstream outlet phrasing",
               "outlet's own English headline"
             ],
@@ -857,26 +808,63 @@
         },
         {
           "selected_rank": null,
-          "headline": "Iran war: US reportedly strikes Pickaxe Mountain nuclear site",
+          "headline": "Iran’s response to US-Israeli attacks will be ‘crushing’: Iranian president",
           "rank_key": {
             "outlets": 2,
             "camps": 2,
-            "newest": "2027-01-02T01:59+00:00"
+            "newest": "2027-01-02T07:49+00:00"
           },
           "outlet_names": [
             "Al Jazeera",
-            "Gulf News"
+            "Anadolu Agency"
           ],
           "camps": [
-            "gulf",
-            "panarab"
+            "panarab",
+            "turkish"
           ],
           "members": 2,
           "qualified": true,
           "why_not": null,
           "representative": {
-            "source": "Gulf News",
-            "title": "Iran war: US reportedly strikes Pickaxe Mountain nuclear site",
+            "source": "Anadolu Agency",
+            "title": "Iran’s response to US-Israeli attacks will be ‘crushing’: Iranian president",
+            "title_source": "native",
+            "why": [
+              "passed every gate (neutral, current, fresh, not a stub)",
+              "mainstream outlet phrasing",
+              "outlet's own English headline"
+            ],
+            "passed_over": [
+              {
+                "source": "Al Jazeera",
+                "title": "1 , Iran vows ‘crushing response’ to new wave of US-Israel air attacks",
+                "rejected_by": "older than the story's newest wave"
+              }
+            ]
+          }
+        },
+        {
+          "selected_rank": null,
+          "headline": "IAEA seeks information from Iran following reported attack on nuclear facility",
+          "rank_key": {
+            "outlets": 2,
+            "camps": 2,
+            "newest": "2027-01-02T07:35+00:00"
+          },
+          "outlet_names": [
+            "Al Jazeera",
+            "Anadolu Agency"
+          ],
+          "camps": [
+            "panarab",
+            "turkish"
+          ],
+          "members": 2,
+          "qualified": true,
+          "why_not": null,
+          "representative": {
+            "source": "Anadolu Agency",
+            "title": "IAEA seeks information from Iran following reported attack on nuclear facility",
             "title_source": "native",
             "why": [
               "passed every gate (neutral, current, fresh, not a stub)",
@@ -971,48 +959,11 @@
         },
         {
           "selected_rank": null,
-          "headline": "Three Palestinians killed in Israeli strikes on central and southern Gaza",
-          "rank_key": {
-            "outlets": 2,
-            "camps": 1,
-            "newest": "2027-01-01T17:46+00:00"
-          },
-          "outlet_names": [
-            "SANA",
-            "WAFA News"
-          ],
-          "camps": [
-            "levant"
-          ],
-          "members": 3,
-          "qualified": true,
-          "why_not": null,
-          "representative": {
-            "source": "WAFA News",
-            "title": "Three Palestinians killed in Israeli strikes on central and southern Gaza",
-            "title_source": "native",
-            "why": [
-              "passed every gate (neutral, current, fresh, not a stub)",
-              "names 1 of the story's dominant entities (gaza)",
-              "neutral-by-default outlet",
-              "outlet's own English headline"
-            ],
-            "passed_over": [
-              {
-                "source": "WAFA News",
-                "title": "15 Palestinians killed in Israeli attacks across Gaza",
-                "rejected_by": "older than the story's newest wave"
-              }
-            ]
-          }
-        },
-        {
-          "selected_rank": null,
-          "headline": "Israeli forces tighten movement restrictions across West Bank amid U.S-Israeli attack on Iran",
+          "headline": "Explosions heard in occupied Jerusalem as Iran launches missiles toward Israel",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2027-01-02T07:06+00:00"
+            "newest": "2027-01-02T08:07+00:00"
           },
           "outlet_names": [
             "WAFA News"
@@ -1020,17 +971,17 @@
           "camps": [
             "levant"
           ],
-          "members": 2,
+          "members": 1,
           "qualified": false,
           "why_not": "only 1 outlet — needs 2"
         },
         {
           "selected_rank": null,
-          "headline": "Israeli, US military chiefs discuss joint operations against Iran amid rising regional tensions",
+          "headline": "Asia-Pacific countries call for de-escalation after fresh US-Israeli attacks on Iran",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2027-01-02T07:03+00:00"
+            "newest": "2027-01-02T07:55+00:00"
           },
           "outlet_names": [
             "Anadolu Agency"
@@ -1044,17 +995,35 @@
         },
         {
           "selected_rank": null,
-          "headline": "India urges nationals in UAE to remain ‘vigilant’ amid regional tensions",
+          "headline": "Iran bans oil tanker docking in Persian Gulf, Sea of Oman after US-Israeli attacks",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2027-01-02T07:01+00:00"
+            "newest": "2027-01-02T07:05+00:00"
           },
           "outlet_names": [
-            "Anadolu Agency"
+            "IRNA"
           ],
           "camps": [
-            "turkish"
+            "iranian"
+          ],
+          "members": 1,
+          "qualified": false,
+          "why_not": "only 1 outlet — needs 2"
+        },
+        {
+          "selected_rank": null,
+          "headline": "Saudi Arabia calls for end of escalation as US-Israel launch large-scale attack on Iran",
+          "rank_key": {
+            "outlets": 1,
+            "camps": 1,
+            "newest": "2027-01-02T06:55+00:00"
+          },
+          "outlet_names": [
+            "Arab News"
+          ],
+          "camps": [
+            "gulf"
           ],
           "members": 1,
           "qualified": false,
@@ -1134,35 +1103,17 @@
         },
         {
           "selected_rank": null,
-          "headline": "Kuwait and Saudi Arabia condemn Iranian attacks, assert right to self-defense",
+          "headline": "Trump announces attacks on Iran using ‘Mother of All Bombs’",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2027-01-02T06:06+00:00"
+            "newest": "2027-01-02T06:02+00:00"
           },
           "outlet_names": [
             "SANA"
           ],
           "camps": [
             "levant"
-          ],
-          "members": 1,
-          "qualified": false,
-          "why_not": "only 1 outlet — needs 2"
-        },
-        {
-          "selected_rank": null,
-          "headline": "Iranian embassies in Azerbaijan, Uruguay affirm Iran’s right to self-defense",
-          "rank_key": {
-            "outlets": 1,
-            "camps": 1,
-            "newest": "2027-01-02T05:54+00:00"
-          },
-          "outlet_names": [
-            "IRNA"
-          ],
-          "camps": [
-            "iranian"
           ],
           "members": 1,
           "qualified": false,
@@ -1206,24 +1157,24 @@
         },
         {
           "selected_rank": null,
-          "headline": "Saudi Arabia calls for end of escalation as US-Israel launch large-scale attack on Iran",
+          "headline": "Israel PM says US concluded Iran diplomacy had 'run its course'",
           "rank_key": {
             "outlets": 1,
             "camps": 1,
-            "newest": "2027-01-02T02:34+00:00"
+            "newest": "2027-01-02T02:05+00:00"
           },
           "outlet_names": [
-            "Arab News"
+            "Jordan Times"
           ],
           "camps": [
-            "gulf"
+            "levant"
           ],
           "members": 1,
           "qualified": false,
           "why_not": "only 1 outlet — needs 2"
         },
         {
-          "note": "20 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
+          "note": "22 further single-outlet clusters omitted (cannot qualify; see the cluster stage for the full count)"
         }
       ]
     },
@@ -1241,7 +1192,7 @@
   },
   "health": {
     "consecutive_failures": 0,
-    "last_success": "2027-01-02T07:42:20.909731+00:00",
+    "last_success": "2027-01-02T08:15:58.556324+00:00",
     "last_failure": null
   },
   "ok": true
